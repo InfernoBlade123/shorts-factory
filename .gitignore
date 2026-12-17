@@ -1,0 +1,11 @@
+.venv/
+.models/
+out/
+__pycache__/
+.pytest_cache/
+renderer/node_modules/
+renderer/out/
+renderer/public/props.json
+*.client_secret*.json
+client_secret*.json
+.env

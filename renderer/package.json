@@ -1,0 +1,26 @@
+{
+  "name": "renderer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/three": "^4.0.550",
+    "react": "19.2",
+    "react-dom": "19.2",
+    "remotion": "^4.0.550",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.187.0",
+    "typescript": "5.9"
+  }
+}
