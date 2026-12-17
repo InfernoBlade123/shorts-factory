@@ -1,0 +1,67 @@
+name: Publish
+
+# Runs a few times a day. If one of the slots in config/publish.json is due, it posts the
+# next finished episode to every platform switched on there, then records it in state/posted.json.
+# The cron hours (UTC) cover the default slots 12:00 and 19:00 New York time in both summer
+# and winter. If you change the slots, change these hours too.
+on:
+  schedule:
+    - cron: "7 16,17,23,0 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Post now even if no slot is due"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Dry run (contact no platform, change nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Post
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOT_PAT: ${{ secrets.BOT_PAT }}
+          MEDIA_REPO: ${{ vars.MEDIA_REPO }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          flags=""
+          [ "${{ inputs.force }}" = "true" ] && flags="$flags --force"
+          [ "${{ inputs.dry_run }}" = "true" ] && flags="$flags --dry-run"
+          python -m pipeline.publish.run $flags
+
+      - name: Save what was posted
+        if: always()
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add state/posted.json
+          git diff --cached --quiet || (git commit -m "Record posts" && git push)

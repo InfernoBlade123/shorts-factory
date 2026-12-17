@@ -1,0 +1,69 @@
+name: Produce videos
+
+# Renders any episode in episodes/queue that has no finished video yet,
+# then puts <id>.mp4 + <id>.txt on the "renders" release page.
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/queue/**", "show/characters.json", "renderer/src/**", "pipeline/**"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Re-render one episode id (leave blank for all new ones)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: produce
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REMOTION_GL: swangle
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: renderer/package-lock.json
+
+      - name: Install ffmpeg and emoji font
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: .models
+          key: kokoro-v1.0-int8
+
+      - name: Download voice model (first run only)
+        run: |
+          mkdir -p .models
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f .models/kokoro-v1.0.int8.onnx ] || curl -sSfL -o .models/kokoro-v1.0.int8.onnx $base/kokoro-v1.0.int8.onnx
+          [ -f .models/voices-v1.0.bin ] || curl -sSfL -o .models/voices-v1.0.bin $base/voices-v1.0.bin
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          cd renderer && npm ci && npx remotion browser ensure
+
+      - name: Check episodes
+        run: python -m pipeline.validate
+
+      - name: Render and upload
+        run: python -m pipeline.produce ${{ inputs.episode }}

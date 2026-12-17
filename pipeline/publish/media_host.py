@@ -13,8 +13,13 @@ RENDERS_TAG = "renders"
 IG_TAG = "ig-media"
 
 
-def _gh(*args: str, check: bool = True) -> subprocess.CompletedProcess:
-    return subprocess.run(["gh", *args], capture_output=True, text=True, check=check)
+def _gh(*args: str, check: bool = True, bot: bool = False) -> subprocess.CompletedProcess:
+    """Run the GitHub CLI. bot=True uses BOT_PAT (needed to write to another repo or to secrets)."""
+    env = {**os.environ, "GH_TOKEN": os.environ["BOT_PAT"]} if bot and os.environ.get("BOT_PAT") else None
+    res = subprocess.run(["gh", *args], capture_output=True, text=True, env=env)
+    if check and res.returncode != 0:
+        raise RuntimeError(f"gh {args[0]} {args[1] if len(args) > 1 else ''} failed: {res.stderr.strip()[:300]}")
+    return res
 
 
 def _repo() -> str:
@@ -41,29 +46,38 @@ def fetch_video(ep_id: str, dest: Path) -> Path:
     return dest / f"{ep_id}.mp4"
 
 
-def ensure_release(tag: str, repo: str, notes: str) -> None:
-    if _gh("release", "view", tag, "-R", repo, check=False).returncode != 0:
-        _gh("release", "create", tag, "-R", repo, "--title", tag, "--notes", notes)
+def ensure_release(tag: str, repo: str, notes: str, bot: bool = False) -> None:
+    if _gh("release", "view", tag, "-R", repo, check=False, bot=bot).returncode != 0:
+        _gh("release", "create", tag, "-R", repo, "--title", tag, "--notes", notes, bot=bot)
 
 
 def upload_render(files: list[Path]) -> None:
+    local = os.environ.get("LOCAL_RENDERS")
+    if local:
+        import shutil
+
+        Path(local).mkdir(parents=True, exist_ok=True)
+        for f in files:
+            if Path(f).resolve() != (Path(local) / Path(f).name).resolve():
+                shutil.copy(f, Path(local) / Path(f).name)
+        return
     ensure_release(RENDERS_TAG, _repo(), "Finished videos + posting text. Download from here for manual scheduling.")
     _gh("release", "upload", RENDERS_TAG, "-R", _repo(), "--clobber", *[str(f) for f in files])
 
 
 def publish_public(video: Path, media_repo: str) -> str:
-    ensure_release(IG_TAG, media_repo, "Temporary public copies for Instagram. Removed after posting.")
-    _gh("release", "upload", IG_TAG, "-R", media_repo, "--clobber", str(video))
+    ensure_release(IG_TAG, media_repo, "Temporary public copies for Instagram. Removed after posting.", bot=True)
+    _gh("release", "upload", IG_TAG, "-R", media_repo, "--clobber", str(video), bot=True)
     return f"https://github.com/{media_repo}/releases/download/{IG_TAG}/{video.name}"
 
 
 def remove_public(name: str, media_repo: str) -> None:
-    _gh("release", "delete-asset", IG_TAG, name, "-R", media_repo, "-y", check=False)
+    _gh("release", "delete-asset", IG_TAG, name, "-R", media_repo, "-y", check=False, bot=True)
 
 
 def save_secret(name: str, value: str) -> bool:
-    """Store a rotated token back into GitHub secrets (needs SECRETS_PAT). Never prints the value."""
-    pat = os.environ.get("SECRETS_PAT")
+    """Store a rotated token back into GitHub secrets (needs BOT_PAT). Never prints the value."""
+    pat = os.environ.get("BOT_PAT")
     if not pat or not value:
         return False
     env = {**os.environ, "GH_TOKEN": pat}

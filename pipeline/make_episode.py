@@ -6,7 +6,6 @@ Use --props-only to stop after writing the timeline (handy for previewing in Rem
 import argparse
 import json
 import os
-import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -62,10 +61,9 @@ def make(path: Path, props_only: bool = False) -> Path:
         raise SystemExit(f"{ep['id']} is {tl['audio']['totalSeconds']:.1f}s — over the 60 s limit; shorten the lines")
     props = work / "props.json"
     props.write_text(json.dumps(tl), encoding="utf-8")
-    (RENDERER / "public").mkdir(exist_ok=True)
-    shutil.copy(props, RENDERER / "public" / "props.json")
     if props_only:
         print(f"  timeline written: {props}")
+        print(f"  preview it: cd renderer && npx remotion studio --props={props}")
         return props
 
     print("[3/5] audio mix", flush=True)

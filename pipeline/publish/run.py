@@ -38,7 +38,7 @@ def _tiktok(video, texts, pcfg, dry_run):
     r = tiktok.post_tiktok(video, texts, creds, mode=pcfg.get("mode", "draft"), dry_run=dry_run)
     new = r.get("refresh_token")
     if new and new != creds.get("refresh_token") and not media_host.save_secret("TIKTOK_REFRESH_TOKEN", new):
-        print("  ! TikTok issued a new refresh token but SECRETS_PAT is not set to save it")
+        print("  ! TikTok issued a new refresh token but BOT_PAT is not set to save it")
     return {"id": r["id"], "status": r.get("status"), "mode": r.get("mode")}
 
 
