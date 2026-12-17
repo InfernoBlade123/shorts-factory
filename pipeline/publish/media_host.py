@@ -11,6 +11,7 @@ from pathlib import Path
 
 RENDERS_TAG = "renders"
 IG_TAG = "ig-media"
+RENDERS_NOTES = "Finished videos + posting text. Download from here for manual scheduling."
 
 
 def _gh(*args: str, check: bool = True, bot: bool = False) -> subprocess.CompletedProcess:
@@ -61,7 +62,7 @@ def upload_render(files: list[Path]) -> None:
             if Path(f).resolve() != (Path(local) / Path(f).name).resolve():
                 shutil.copy(f, Path(local) / Path(f).name)
         return
-    ensure_release(RENDERS_TAG, _repo(), "Finished videos + posting text. Download from here for manual scheduling.")
+    ensure_release(RENDERS_TAG, _repo(), RENDERS_NOTES)
     _gh("release", "upload", RENDERS_TAG, "-R", _repo(), "--clobber", *[str(f) for f in files])
 
 

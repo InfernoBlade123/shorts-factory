@@ -3,7 +3,9 @@
 
 python -m pipeline.produce            # all new episodes
 python -m pipeline.produce ep003-x    # force (re)render of one episode
+python -m pipeline.produce --plan     # print todo=<JSON list> for the workflow's job matrix
 """
+import json
 import sys
 
 from .make_episode import make
@@ -12,6 +14,9 @@ from .publish import media_host
 
 
 def main(argv: list[str]) -> int:
+    plan = bool(argv) and argv[0] == "--plan"
+    if plan:
+        argv = argv[1:]
     queued = sorted(p.stem for p in QUEUE.glob("*.json"))
     if argv and argv[0]:
         todo = [e for e in argv if e in queued]
@@ -22,6 +27,11 @@ def main(argv: list[str]) -> int:
     else:
         done = set(media_host.list_rendered())
         todo = [e for e in queued if e not in done]
+    if plan:  # one render job per episode; make the release now so parallel uploads don't race
+        if todo:
+            media_host.ensure_release(media_host.RENDERS_TAG, media_host._repo(), media_host.RENDERS_NOTES)
+        print(f"todo={json.dumps(todo)}")
+        return 0
     if not todo:
         print("Nothing new to render.")
         return 0
