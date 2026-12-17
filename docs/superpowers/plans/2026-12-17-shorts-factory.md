@@ -13,7 +13,7 @@ Node 22, Remotion 4.0.550, @remotion/three, @react-three/fiber 9, three, ffmpeg.
 **Spec:** `docs/superpowers/specs/2026-12-17-shorts-factory-design.md`
 
 ## Global Constraints
-- Video: 1080×1920, 30 fps, H.264 + AAC, loudness −14 LUFS.
+- Video: 1080×1920, 30 fps, H.264 + AAC, loudness target −14 LUFS (linear two-pass; lands −14…−16 when peaks limit gain).
 - Max episode length 60 s (fits all three platforms' short formats).
 - Every YouTube upload: `selfDeclaredMadeForKids=false`. Every post text ends with the
   episode's hashtags; YouTube description contains `#shorts`.
