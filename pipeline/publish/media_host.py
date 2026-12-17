@@ -1,0 +1,72 @@
+"""Where finished videos live: GitHub Releases (free, not counted against repo storage).
+
+- Release "renders" in this repo holds <id>.mp4 + <id>.txt (posting pack) for every episode.
+- Instagram needs a public link, so before an Instagram post the video is put on release
+  "ig-media" of MEDIA_REPO (a public repo; can be this repo if it is public) and removed after.
+Set LOCAL_RENDERS=<folder> to use a local folder instead (testing / running on your own PC).
+"""
+import os
+import subprocess
+from pathlib import Path
+
+RENDERS_TAG = "renders"
+IG_TAG = "ig-media"
+
+
+def _gh(*args: str, check: bool = True) -> subprocess.CompletedProcess:
+    return subprocess.run(["gh", *args], capture_output=True, text=True, check=check)
+
+
+def _repo() -> str:
+    return os.environ.get("GITHUB_REPOSITORY", "")
+
+
+def list_rendered() -> list[str]:
+    local = os.environ.get("LOCAL_RENDERS")
+    if local:
+        return sorted(p.stem for p in Path(local).glob("*.mp4"))
+    res = _gh("release", "view", RENDERS_TAG, "-R", _repo(), "--json", "assets",
+              "-q", ".assets[].name", check=False)
+    if res.returncode != 0:
+        return []  # no renders yet
+    return sorted(n[:-4] for n in res.stdout.split() if n.endswith(".mp4"))
+
+
+def fetch_video(ep_id: str, dest: Path) -> Path:
+    local = os.environ.get("LOCAL_RENDERS")
+    if local:
+        return Path(local) / f"{ep_id}.mp4"
+    dest.mkdir(parents=True, exist_ok=True)
+    _gh("release", "download", RENDERS_TAG, "-R", _repo(), "-p", f"{ep_id}.mp4", "-D", str(dest), "--clobber")
+    return dest / f"{ep_id}.mp4"
+
+
+def ensure_release(tag: str, repo: str, notes: str) -> None:
+    if _gh("release", "view", tag, "-R", repo, check=False).returncode != 0:
+        _gh("release", "create", tag, "-R", repo, "--title", tag, "--notes", notes)
+
+
+def upload_render(files: list[Path]) -> None:
+    ensure_release(RENDERS_TAG, _repo(), "Finished videos + posting text. Download from here for manual scheduling.")
+    _gh("release", "upload", RENDERS_TAG, "-R", _repo(), "--clobber", *[str(f) for f in files])
+
+
+def publish_public(video: Path, media_repo: str) -> str:
+    ensure_release(IG_TAG, media_repo, "Temporary public copies for Instagram. Removed after posting.")
+    _gh("release", "upload", IG_TAG, "-R", media_repo, "--clobber", str(video))
+    return f"https://github.com/{media_repo}/releases/download/{IG_TAG}/{video.name}"
+
+
+def remove_public(name: str, media_repo: str) -> None:
+    _gh("release", "delete-asset", IG_TAG, name, "-R", media_repo, "-y", check=False)
+
+
+def save_secret(name: str, value: str) -> bool:
+    """Store a rotated token back into GitHub secrets (needs SECRETS_PAT). Never prints the value."""
+    pat = os.environ.get("SECRETS_PAT")
+    if not pat or not value:
+        return False
+    env = {**os.environ, "GH_TOKEN": pat}
+    res = subprocess.run(["gh", "secret", "set", name, "-R", _repo()], input=value, text=True,
+                         capture_output=True, env=env)
+    return res.returncode == 0

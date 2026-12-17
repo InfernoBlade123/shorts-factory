@@ -1,0 +1,10 @@
+{
+  "timezone": "America/New_York",
+  "slots": ["12:00", "19:00"],
+  "window_hours": 3,
+  "platforms": {
+    "youtube": {"enabled": false, "privacy": "public"},
+    "tiktok": {"enabled": false, "mode": "draft"},
+    "instagram": {"enabled": false, "graph_version": "v24.0"}
+  }
+}
