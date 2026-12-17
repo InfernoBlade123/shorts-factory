@@ -324,6 +324,12 @@
         "sound": {
          "type": "string",
          "pattern": "^[a-z_]+$"
+        },
+        "label": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 14,
+         "description": "a big red word that pops up over their head and stays for the rest of the beat"
         }
        }
       }

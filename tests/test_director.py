@@ -34,7 +34,30 @@ def test_shot_lengths_suit_the_style(episode):
     t = [words[s["cue"]]["t"] for s in story["shots"]] + [words[-1]["end"]]
     lengths = [b - a for a, b in zip(t, t[1:])]
     assert min(lengths) >= 0.35
-    assert 1.1 < sum(lengths) / len(lengths) < 2.0
+    assert 0.75 < sum(lengths) / len(lengths) < 1.3  # the 2026-12 reference cuts about every 0.7 s
+
+
+def test_pace_setting_lengthens_shots(episode):
+    from pipeline.director import direct
+    from pipeline.paths import SFX
+    _, words = story_for(episode)
+    fast = direct(episode, words, str(SFX), "audio/x.wav", pace=1.0)
+    slow = direct(episode, words, str(SFX), "audio/x.wav", pace=1.8)
+    assert len(slow["shots"]) < len(fast["shots"])
+
+
+def test_label_event_floats_a_word_over_the_subject(episode):
+    import copy
+    from pipeline.director import direct
+    from pipeline.paths import SFX
+    ep = copy.deepcopy(episode)
+    beat = next(b for b in ep["beats"] if b.get("who") and b.get("shot", "medium") in ("medium", "close"))
+    word = beat["say"].split()[1].strip(".,!?")
+    beat.setdefault("events", []).append({"word": word, "label": "Hello"})
+    _, words = story_for(episode)
+    story = direct(ep, words, str(SFX), "audio/x.wav")
+    labels = [v for s in story["shots"] for v in s.get("vfx", []) if v["type"] == "label"]
+    assert labels and labels[0]["text"] == "Hello" and labels[0]["pos"][1] > 5
 
 
 def test_picture_is_vertical(episode):

@@ -4,9 +4,10 @@
 // Motion blur: the engine is drawn at N sub-frame times and the 2D canvas keeps their running average, which gives
 // the stepped multi-sample smear measured on the reference. Supersampling: the 2D copy downsamples the GL canvas.
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { AbsoluteFill, continueRender, delayRender, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Engine } from "../engine/Engine";
 import "../engine/programs";
+import { LABEL_FONT } from "../engine/vfx";
 
 export const CanvasHost: React.FC<{ program: string; props?: Record<string, unknown>; scale?: number }> = ({ program, props, scale = 2 }) => {
   const frame = useCurrentFrame();
@@ -15,8 +16,19 @@ export const CanvasHost: React.FC<{ program: string; props?: Record<string, unkn
   const out = useRef<HTMLCanvasElement>(null);
   const engine = useRef<Engine | null>(null);
   const [info, setInfo] = useState("");
+  const [fontReady, setFontReady] = useState(false);
+
+  // words drawn inside the 3D scene (labels over heads) need their font before the engine builds any shot
+  useEffect(() => {
+    const h = delayRender("label font");
+    new FontFace(LABEL_FONT, `url(${staticFile("fonts/Poppins-Bold.ttf")})`).load()
+      .then((f) => { (document.fonts as unknown as { add: (f: FontFace) => void }).add(f); })
+      .catch((err) => console.error("[engine] label font failed to load", err))
+      .finally(() => { setFontReady(true); continueRender(h); });
+  }, []);
 
   useEffect(() => {
+    if (!fontReady) return;
     const c = document.createElement("canvas");
     glCanvas.current = c;
     const e = new Engine(c, width, height, program, props ?? {}, scale);
@@ -26,7 +38,7 @@ export const CanvasHost: React.FC<{ program: string; props?: Record<string, unkn
     if (/swiftshader|llvmpipe|software/i.test(e.info.renderer)) console.error("[engine] SOFTWARE RENDERER in use");
     setInfo(s);
     return () => { e.dispose(); engine.current = null; };
-  }, [width, height, program, scale]);
+  }, [width, height, program, scale, fontReady]);
 
   useLayoutEffect(() => {
     const e = engine.current, g = out.current?.getContext("2d");

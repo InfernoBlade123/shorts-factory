@@ -13,7 +13,9 @@ def schema() -> dict:
         "n": {"type": "integer", "minimum": 1, "description": "which occurrence of the word (default 1)"},
         "who": {"type": "string", "description": "who it happens to (default: the subject)"},
         "face": {"enum": FACES}, "gesture": {"enum": GESTURES}, "fx": {"enum": EVENT_FX},
-        "shake": {"enum": SHAKES}, "sound": sound}}
+        "shake": {"enum": SHAKES}, "sound": sound,
+        "label": {"type": "string", "minLength": 1, "maxLength": 14,
+                  "description": "a big red word that pops up over their head and stays for the rest of the beat"}}}
     beat = {"type": "object", "required": ["say", "at"], "additionalProperties": False, "properties": {
         "say": {"type": "string", "minLength": 1, "maxLength": 400, "description": "narration; '/' forces an extra cut"},
         "at": {"type": "string", "description": "a key of places"},

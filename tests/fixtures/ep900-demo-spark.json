@@ -295,6 +295,13 @@
    "others": "deadpan",
    "fx": [
     "handflame"
+   ],
+   "events": [
+    {
+     "word": "Matchstick",
+     "who": "me",
+     "label": "Matchstick"
+    }
    ]
   },
   {
@@ -310,6 +317,11 @@
     {
      "word": "everyone",
      "face": "blank"
+    },
+    {
+     "word": "Matchstick",
+     "who": "me",
+     "label": "Matchstick"
     }
    ]
   },

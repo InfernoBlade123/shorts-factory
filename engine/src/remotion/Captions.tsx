@@ -27,13 +27,31 @@ export const useCaptionFont = () => {
   return ready;
 };
 
-export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
+// Phrase captions, measured on the newer reference (2026-12 screen recording): capitals, letters about 2.7 % of the
+// frame height, a heavy black rim, centred and wrapped within 88 % of the width, first line at 70 % of the height.
+const PhraseCaption: React.FC<{ text: string; width: number; height: number }> = ({ text, width, height }) => {
+  const size = height * 0.027, rim = height * 0.0045, s = height * 0.0017;
+  const base: React.CSSProperties = {
+    position: "absolute", left: width * 0.06, width: width * 0.88, textAlign: "center", whiteSpace: "normal",
+    top: height * 0.7 - size, fontFamily: FONT, fontSize: size, lineHeight: 1.22, fontWeight: 700, letterSpacing: size * 0.01,
+    WebkitTextStroke: `${rim * 2}px #000`, paintOrder: "stroke fill",
+  };
+  return (
+    <>
+      <div style={{ ...base, color: "#000", transform: `translate(${s}px, ${s * 1.4}px)` }}>{text}</div>
+      <div style={{ ...base, color: "#FFFFFF" }}>{text}</div>
+    </>
+  );
+};
+
+export const Captions: React.FC<{ captions: Caption[]; style?: "word" | "phrase" }> = ({ captions, style = "word" }) => {
   const frame = useCurrentFrame();
   const { height, width } = useVideoConfig();
   const ready = useCaptionFont();
   let word: string | null = null;
   for (const c of captions) if (c.f <= frame) word = c.w; else break;
   if (!ready || word === null) return null;
+  if (style === "phrase") return <PhraseCaption text={word} width={width} height={height} />;
   const k = height / 960, size = CAPTION_TUNE.xHeight * EM_PER_XHEIGHT * k;
   const base: React.CSSProperties = {
     position: "absolute", left: 0, width, textAlign: "center", whiteSpace: "nowrap",

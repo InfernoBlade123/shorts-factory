@@ -161,7 +161,8 @@ def prepare(path: Path) -> tuple[dict, Path, Path]:
     (work / "script.txt").write_text(script, encoding="utf-8")
 
     print("[3/6] shots", flush=True)
-    story = direct(ep, words["words"], str(SFX), f"audio/{ep['id']}.wav")
+    story = direct(ep, words["words"], str(SFX), f"audio/{ep['id']}.wav", pace=show.get("shot_seconds", 1.0),
+                   captions=show.get("captions", "phrase"))
     (project / "story.json").write_text(json.dumps(story, indent=1), encoding="utf-8")
     (project / "cast.json").write_text(json.dumps(ep["cast"], indent=1), encoding="utf-8")
     run(["npx", "tsx", "scripts/build-video.ts", f"projects/{ep['id']}"], cwd=ENGINE)

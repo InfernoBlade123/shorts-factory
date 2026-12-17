@@ -39,8 +39,12 @@ For each beat choose:
   `transition`, `clock_tick`, `money` …: see `engine/sfx/usage.md`), `whip: true` for a fast arrival.
 - `events`: things that happen ON a word of the beat: a face change, a gesture, a camera shake, a sound
   (`"pop"` picks a varied pop), a cloud or hand flame popping in or going out.
+  `"label": "Hello"` pops a big red word over someone's head (≤14 characters) and keeps it there for the
+  rest of the beat: what they keep saying, a nickname, "????" when they're lost, "+1" for points. Use it
+  for the episode's running gag or key word, 2 to 6 times an episode, not on every beat.
 - `/` inside `say` forces an extra cut there (use it before a punchline or a sound word).
-The director already cuts on every sentence, keeps faces moving, adds pops on face changes, whooshes on
+The director already cuts about once a second (close-ups, low angles, overhead and extreme close-ups
+in between), shows phrase captions, keeps faces moving, adds pops on face changes, whooshes on
 whips, rain/fire/crowd sounds, and set dressing. Don't over-specify.
 
 ## Step 4: check

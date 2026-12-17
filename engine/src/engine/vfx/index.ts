@@ -444,3 +444,43 @@ vfx.add("props", (p) => {
   }
   return { object: g, update: () => {} };
 });
+
+// ---------------------------------------------------------------- label (a word floating over a character's head)
+// The reference's signature device: a big red word with a white rim pops in above someone ("Dog", "Hello", "????").
+// Drawn on a canvas in the caption font (CanvasHost loads it before the engine starts), always faces the camera and
+// is never hidden behind the set. pos = world point under the word's centre, size = letter height in studs.
+export const LABEL_FONT = "LabelFont";
+vfx.add("label", (p, seed) => {
+  const text = String(p.text ?? "?").slice(0, 24), size = p.size ?? 0.75, color = p.color ?? "#e00000";
+  const H = 160, c = document.createElement("canvas"), g0 = c.getContext("2d")!;
+  const font = `700 ${H}px ${LABEL_FONT}, "DejaVu Sans", sans-serif`;
+  g0.font = font;
+  const pad = H * 0.22, w = Math.ceil(g0.measureText(text).width + pad * 2);
+  c.width = w; c.height = Math.ceil(H * 1.5);
+  const g = c.getContext("2d")!;
+  g.font = font; g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
+  const x = w / 2, y = c.height / 2 + H * 0.06;
+  g.fillStyle = "rgba(0,0,0,0.35)"; g.fillText(text, x + H * 0.04, y + H * 0.05); // soft drop shadow
+  g.lineWidth = H * 0.13; g.strokeStyle = "#ffffff"; g.strokeText(text, x, y);
+  g.fillStyle = color; g.fillText(text, x, y);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, fog: false, toneMapped: false });
+  mat.rotation = (hash01(seed, 7) - 0.5) * 0.2; // a slight tilt, never the same twice
+  mat.color.setScalar(0.62); // keeps the red under the bloom threshold, so it reads as solid paint, not neon
+  const s = new THREE.Sprite(mat);
+  s.renderOrder = 999;
+  const aspect = c.width / c.height, k = Math.min(size * 1.5, (p.maxWidth ?? 4.4) / aspect); // long words shrink to fit
+  s.position.set(...((p.pos ?? [0, 6.4, 0]) as [number, number, number]));
+  const appear = (p.appear as number | undefined) ?? -1000, vanish = (p.vanish as number | undefined) ?? Infinity;
+  return {
+    object: s,
+    update: (f) => {
+      const a = Math.min(1, Math.max(0, (f - appear) / 6)), v = Math.min(1, Math.max(0, (f - vanish) / 5));
+      const pop = a < 1 ? a * (1 + 0.5 * Math.sin(a * Math.PI)) : 1, bob = 1 + 0.03 * Math.sin((f + seed) / 9);
+      const sc = pop * (1 - v) * bob;
+      s.visible = sc > 0.001;
+      s.scale.set(k * aspect * sc, k * sc, 1);
+    },
+  };
+});

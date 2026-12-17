@@ -34,6 +34,7 @@ FX = ["rain", "embers", "cloud", "flames", "steam", "smoke", "erupt", "spark", "
 HAND_FX = {"spark": 0.5, "handflame": 0.9, "handflames": 0.75}
 HAND = (-1.5, 1.8, 3.2)  # right palm, arm held forward and down (reachForward): local x, z and height
 EVENT_FX = ["cloud", "pour", "vanish", "jet", "flame", "flameout"]
+LABEL_Y = 6.5  # height of a floating word's centre: just above a standing character's head
 SHAKES = ["impact", "rumble", "tremble"]
 BUILTIN_SOUNDS = ["hit", "whoosh"]
 
@@ -214,8 +215,9 @@ def crowds_for(set_id: str, anchor, mood: str, seed: int, lane: bool = False) ->
 
 
 # ------------------------------------------------------------------ cuts
-def plan_cuts(beats_words: list[tuple[int, int]], forced: set[int], words: list[dict]) -> list[int]:
-    """word indices where shots start: every beat, every '/', every sentence, and long sentences split in two"""
+def plan_cuts(beats_words: list[tuple[int, int]], forced: set[int], words: list[dict], pace: float = 1.0) -> list[int]:
+    """word indices where shots start: every beat, every '/', every sentence, and long sentences split into pieces of
+    about `pace` seconds (the 2026-12 reference cuts every 0.65 s at the median; 1.0 keeps more of each framing)"""
     t = lambda i: words[i]["t"]
     cuts = set(forced)
     for b0, b1 in beats_words:
@@ -231,7 +233,8 @@ def plan_cuts(beats_words: list[tuple[int, int]], forced: set[int], words: list[
         out.append(c)
         end_t = words[e]["t"] if e < len(words) else words[-1]["end"]
         dur = end_t - t(c)
-        pieces = max(1, round(dur / 1.8)) if dur > 2.6 else 1
+        pieces = max(1, round(dur / pace)) if dur > pace * 1.5 else 1
+        pieces = min(pieces, (e - c) // 2)
         if pieces > 1 and e - c >= 4:
             for k in range(1, pieces):
                 goal = t(c) + dur * k / pieces
@@ -303,6 +306,14 @@ class Director:
             fx, fz = ax, az
         if kind == "close":
             return cam([fx, 4.7, fz], [fx + 1.6 * s, 4.8, fz + 8.0], push=0.05, whip=whip, shake=shake, drift=drift * 0.3)
+        # angles the newer reference cuts to between the usual framings (chosen by the director, not by episodes)
+        if kind == "xclose":  # the face fills the frame
+            return cam([fx, 4.75, fz], [fx + 0.9 * s, 4.85, fz + 5.4], push=0.03, whip=whip, shake=shake, drift=drift * 0.15)
+        if kind == "low":  # from about knee height, looking up at the face
+            return cam([fx, 4.6, fz], [fx + 2.4 * s, 1.5, fz + 7.8], push=0.08, whip=whip, shake=shake, drift=drift * 0.3)
+        if kind == "high":  # from above, looking down on the scene
+            up = 11.5 if st["outdoor"] else 8.0
+            return cam([fx, 3.4, fz], [fx + 2.5 * s, up, fz + 8.0], push=0.1, whip=whip, shake=shake, drift=drift * 0.5)
         if kind == "medium":
             return cam([fx, 4.0, fz], [fx + 3.0 * s, 4.4, fz + 12.0], push=0.2, whip=whip, shake=shake, drift=drift)
         if kind == "group" and len(people) > 1:
@@ -347,12 +358,13 @@ class Director:
         if time == "rain" and "rain" not in fx_list:
             fx_list = fx_list + ["rain"]
 
-        seq = {"wide": ["wide", "medium", "close", "medium"], "medium": ["medium", "close", "medium", "close"],
-               "close": ["close", "medium", "close"], "reveal": ["reveal", "medium", "close", "medium"],
-               "group": ["group", "close", "close", "group"], "empty": ["empty", "wide"],
+        seq = {"wide": ["wide", "medium", "high", "close", "low", "medium"],
+               "medium": ["medium", "close", "high", "xclose", "low", "medium"],
+               "close": ["close", "xclose", "medium", "low"], "reveal": ["reveal", "medium", "xclose", "close", "low"],
+               "group": ["group", "close", "low", "close", "group"], "empty": ["empty", "wide"],
                "walk": ["walk"], "run": ["run"]}[shot_kind]
         if len(who) > 1 and shot_kind in ("medium", "close", "wide"):
-            seq = [seq[0], "close", "group", "close"]
+            seq = [seq[0], "close", "group", "xclose", "low", "close"]  # overhead shots lose a group: single beats only
 
         events = []
         for ev in beat.get("events", []):
@@ -364,7 +376,7 @@ class Director:
             e = my_cuts[k + 1] if k + 1 < len(my_cuts) else b1
             kind = seq[k] if k < len(seq) else seq[1 + (k - 1) % (len(seq) - 1)] if len(seq) > 1 else seq[0]
             focus = 0
-            if kind == "close" and len(who) > 1:
+            if kind in ("close", "xclose", "low") and len(who) > 1:
                 focus = (k // 2) % len(who) if shot_kind == "group" else (k // 2) % len(who)
             new_place = k == 0 and prev_place is not None and prev_place != beat["at"]
             whip = None
@@ -453,6 +465,13 @@ class Director:
                             a["faces"] = [{"f": 0, "v": ev["face"]}]
                         if ev.get("gesture") and ev["gesture"] not in ("pointUp", "wave"):
                             a["clips"] = [{"clip": ev["gesture"], "at": -10}]
+                # a word floats over their head for the rest of the beat; not in a close shot of somebody else
+                tight = not moving and kind in ("close", "xclose", "low")
+                if ev.get("label") and idx is not None and people and not (tight and focus != idx):
+                    x, z, _ = people[idx]
+                    y = LABEL_Y - (0.4 if kind == "xclose" else 0)
+                    vfx.append({"type": "label", "text": ev["label"], "pos": [x, y, z],
+                                **({"appear": local} if wi >= c else {})})
                 if ev.get("fx") in ("flame", "flameout") and idx is not None and people:
                     x, z, yaw = people[idx]
                     mine = [v for v in vfx if v.get("_hand") and v.get("_who") == idx]
@@ -646,7 +665,7 @@ def check_episode(ep: dict) -> list[str]:
     return errs
 
 
-def direct(ep: dict, words: list[dict], sfx_dir: str, audio: str) -> dict:
+def direct(ep: dict, words: list[dict], sfx_dir: str, audio: str, pace: float = 1.0, captions: str = "phrase") -> dict:
     """the engine's story.json for this episode"""
     errs = check_episode(ep)
     if errs:
@@ -654,14 +673,14 @@ def direct(ep: dict, words: list[dict], sfx_dir: str, audio: str) -> dict:
     ranges, forced = beat_ranges(ep)
     if ranges[-1][1] != len(words):
         raise EpisodeError(f"the beats have {ranges[-1][1]} words but the narration has {len(words)}")
-    cuts = plan_cuts(ranges, forced, words)
+    cuts = plan_cuts(ranges, forced, words, pace)
     d = Director(ep, words, sfx_dir)
     prev = None
     for bi, (beat, (b0, b1)) in enumerate(zip(ep["beats"], ranges)):
         d.beat_shots(bi, beat, b0, b1, cuts, prev)
         prev = beat["at"]
     d.faces_alive()
-    story = {"audio": audio, "names": ep.get("names", []), "sfx": ep.get("loud", []), "endHoldFrames": 32,
+    story = {"audio": audio, "names": ep.get("names", []), "sfx": ep.get("loud", []), "endHoldFrames": 32, "captionStyle": captions,
              "width": W, "height": H, "shots": d.shots}
     for s in story["shots"]:  # the volcano erupts in any shot whose beat asks for it
         bi = int(s["id"].split("_b")[1]) - 1

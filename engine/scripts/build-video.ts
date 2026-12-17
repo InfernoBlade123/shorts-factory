@@ -42,7 +42,26 @@ const captionText = (spoken: string) => {
   if (low === "i" || low.startsWith("i'")) return "I" + low.slice(1);
   return low;
 };
-const captions = words.map((w, i) => ({ w: captionText(w.w), f: frameOf(i) })).filter((c) => c.w);
+// "phrase" captions (the newer reference): 2-6 words in capitals, kept with their punctuation, a new phrase after a
+// sentence or clause ends, after a pause, or once a line is full. "word" captions: one lowercase word at a time.
+const captionStyle: "word" | "phrase" = story.captionStyle === "phrase" ? "phrase" : "word";
+const phraseCaptions = () => {
+  const out: { w: string; f: number }[] = [];
+  let cur: string[] = [], f0 = 0;
+  words.forEach((w, i) => {
+    const t = w.w.replace(/[“”]/g, '"').replace(/’/g, "'").toUpperCase();
+    if (!t.replace(/[^\p{L}\p{N}]/gu, "")) return;
+    if (!cur.length) f0 = frameOf(i);
+    cur.push(t);
+    const next = words[i + 1], len = cur.join(" ").length;
+    const pause = next ? next.t - w.end : 9, end = /[.!?:;]["']?$/.test(t), clause = /[,—–]["']?$/.test(t);
+    const fits = next ? len + 1 + next.w.length <= 30 : false;
+    if (!next || end || pause > 0.45 || (clause && cur.length >= 3) || cur.length >= 6 || !fits) { out.push({ w: cur.join(" "), f: f0 }); cur = []; }
+  });
+  return out;
+};
+const captions = captionStyle === "phrase" ? phraseCaptions()
+  : words.map((w, i) => ({ w: captionText(w.w), f: frameOf(i) })).filter((c) => c.w);
 if (captions.length && captions[0].f > 0) captions[0].f = Math.min(captions[0].f, 2); // nothing blank at the start
 
 // caption-only sound words sit in the pause after a spoken word
@@ -110,7 +129,7 @@ const castPath = path.join(dir, "cast.json");
 const cast = fs.existsSync(castPath) ? JSON.parse(fs.readFileSync(castPath, "utf8")) : undefined;
 const file = shotsFile.parse({ fps: FPS, width: story.width ?? 720, height: story.height ?? 960, shots, cast });
 for (const s of file.shots) for (const a of s.actors) if (cast && !cast[a.character]) throw new Error(`shot ${s.id}: character "${a.character}" is not in cast.json (${Object.keys(cast).join(", ")})`);
-fs.writeFileSync(path.join(dir, "final.json"), JSON.stringify({ shots: file, captions, audio: story.audio }, null, 1));
+fs.writeFileSync(path.join(dir, "final.json"), JSON.stringify({ shots: file, captions, captionStyle, audio: story.audio }, null, 1));
 sounds.sort((a, b) => a.t - b.t);
 fs.writeFileSync(path.join(dir, "sounds.json"), JSON.stringify(sounds, null, 1));
 const lens = shots.map((s: any) => s.frames / FPS);
