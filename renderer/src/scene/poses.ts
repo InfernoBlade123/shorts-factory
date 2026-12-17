@@ -5,7 +5,7 @@ import type {CastMember, Emotion, Line, Timeline} from '../types';
  * positive z-rotation swings armR outward, negative swings armL outward;
  * negative x-rotation swings an arm forward toward the camera. */
 export const castX = (count: number): number[] =>
-  count === 1 ? [0] : count === 2 ? [-1.1, 1.1] : [-1.8, 0, 1.8];
+  count === 1 ? [0] : count === 2 ? [-1.25, 1.25] : [-2.3, 0, 2.3];
 
 /** Line being spoken now, else the most recent one (keeps shots stable in gaps). */
 export const currentLine = (lines: Line[], frame: number): Line | undefined => {

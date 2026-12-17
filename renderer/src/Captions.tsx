@@ -26,8 +26,9 @@ export const Captions: React.FC<{tl: Timeline}> = ({tl}) => {
   return (
     <div style={{position: 'absolute', top: '64%', width: '100%', textAlign: 'center', padding: '0 70px', boxSizing: 'border-box'}}>
       {speaker ? (
-        <div style={{fontFamily, fontSize: 46, color: speaker.colors.shirt, ...outline(8), marginBottom: 10}}>
-          {speaker.name}
+        <div style={{display: 'inline-block', fontFamily, fontSize: 44, color: '#fff', background: speaker.colors.shirt,
+          border: '5px solid #000', borderRadius: 18, padding: '6px 22px 0', marginBottom: 14, ...outline(6)}}>
+          {speaker.name.toUpperCase()}
         </div>
       ) : null}
       <div style={{fontFamily, fontSize: 96, lineHeight: 1.1, color: '#fff', ...outline(14)}}>
