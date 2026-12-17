@@ -1,5 +1,6 @@
 // Post chain: scene (HDR, linear, MSAA x4) -> selective bloom -> tone map + sRGB -> display-space grade.
 // No vignette, grain, chromatic aberration or depth of field: the reference has none.
+import { QUALITY } from "../core/quality";
 import * as THREE from "three";
 import { EffectComposer } from "three/examples/jsm/postprocessing/EffectComposer.js";
 import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
@@ -91,12 +92,12 @@ export function makePipeline(
 ): EffectComposer {
   applyToneMapping(gl, post);
 
-  const target = new THREE.WebGLRenderTarget(width, height, { type: THREE.HalfFloatType, samples: 4 });
+  const target = new THREE.WebGLRenderTarget(width, height, { type: THREE.HalfFloatType, samples: QUALITY.msaa });
   const composer = new EffectComposer(gl, target);
   composer.setPixelRatio(1);
   composer.setSize(width, height);
   composer.addPass(new RenderPass(scene, camera));
-  if (post.ao && post.ao.intensity > 0) {
+  if (post.ao && post.ao.intensity > 0 && QUALITY.aoSamples > 0) {
     // The pass builds its sampling-noise texture from Math.random, which differs in every render tab. Feed it a
     // seeded generator while it is constructed so every tab gets the same texture.
     const realRandom = Math.random;
@@ -122,8 +123,13 @@ export function makePipeline(
       });
     };
     pass._restoreVisibility = () => { hidden.forEach((o) => (o.visible = true)); hidden.length = 0; };
-    ao.updateGtaoMaterial({ radius: post.ao.radius, distanceExponent: 1, thickness: 1, scale: 1, samples: 16 });
+    ao.updateGtaoMaterial({ radius: post.ao.radius, distanceExponent: 1, thickness: 1, scale: 1, samples: QUALITY.aoSamples });
     ao.blendIntensity = post.ao.intensity;
+    if (QUALITY.aoScale !== 1) {
+      // compute the occlusion on a smaller grid (it is soft anyway); the blend samples it back up
+      const setSize = ao.setSize.bind(ao);
+      ao.setSize = (w: number, h: number) => setSize(Math.max(1, Math.round(w * QUALITY.aoScale)), Math.max(1, Math.round(h * QUALITY.aoScale)));
+    }
     composer.addPass(ao);
   }
   if (post.bloom.strength > 0) {

@@ -1,5 +1,6 @@
 // The reel program: renders a list of shots (shots.json) back to back. Each shot gets its own stage (scene, camera,
 // post chain), built the first time one of its frames is requested. Everything is a pure function of the frame.
+import { QUALITY } from "../core/quality";
 import * as THREE from "three";
 import cast from "../../../data/cast.json";
 import { castFile } from "../../schema/cast";
@@ -20,7 +21,7 @@ import type { Mouth } from "../avatar/faces";
 const STRIDE: Record<string, number> = { walk: 4.6, runLeaning: 6.5 }; // studs covered by one loop of the clip
 const TALK: Mouth[] = ["bigD", "smallD", "o", "smallD"];                 // mouth shapes cycled while a word is spoken, 3 frames each
 
-const SAMPLES = 8; // the reference smears into about 8 discrete ghost copies
+const SAMPLES = QUALITY.blurSamples; // the reference smears into about 8 discrete ghost copies
 const BLUR_DEG = 0.45, BLUR_MOVE = 0.35; // per-frame camera turn (deg) / travel (studs) above which a frame is blurred
 
 type Built = { stage: Stage; spec: ShotSpec; start: number; update: (local: number) => void; seed: number };

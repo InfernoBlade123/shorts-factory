@@ -42,8 +42,13 @@ def loudnorm_filter(wav: Path, target: float = -14.0) -> str:
         return base
 
 
+# the engine reads REMOTION_* variables when Remotion bundles it (engine/src/engine/core/quality.ts):
+# ambient occlusion on a half-size grid looks the same and halves software render time
+os.environ.setdefault("REMOTION_AO_SCALE", "0.5")
+
+
 def remotion_flags() -> list[str]:
-    flags = ["--timeout=120000"]
+    flags = ["--timeout=900000"]  # a motion-blurred frame is drawn 8 times; software GL can take minutes
     if os.environ.get("REMOTION_BROWSER"):
         flags.append(f"--browser-executable={os.environ['REMOTION_BROWSER']}")
     if os.environ.get("REMOTION_GL"):
