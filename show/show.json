@@ -3,6 +3,17 @@
   "speed": 1.0,
   "max_seconds": 175,
   "music_bed_db": 7,
+  "pad_bed_db": 11,
+  "duck_db": 4,
+  "voice_fx": "clean",
   "captions": "phrase",
-  "shot_seconds": 1.0
+  "shot_seconds": 1.0,
+  "length": "2min",
+  "lengths": {
+    "_note": "Story length presets. 'length' above is the default; an episode can set its own \"length\". words = the target band at 188 words a minute; limit = what validate accepts.",
+    "short": {"seconds": "30-45", "words": [95, 140], "limit": [80, 165], "beats": "8-14", "parts": "premise, one example, the turn, the twist, a one-line coda"},
+    "1min": {"seconds": "62-75", "words": [195, 235], "limit": [190, 260], "beats": "16-22", "parts": "all 12 parts, each about half as long; TikTok pays only over 1 minute"},
+    "2min": {"seconds": "120-140", "words": [370, 435], "limit": [150, 470], "beats": "30-40", "parts": "all 12 parts (show/bible.md)"},
+    "3min": {"seconds": "150-175", "words": [470, 540], "limit": [440, 548], "beats": "40-50", "parts": "all 12 parts with a second complication; Shorts cap is 3 minutes"}
+  }
 }

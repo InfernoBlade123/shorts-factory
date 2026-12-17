@@ -21,7 +21,7 @@ from .director import direct, script_of
 from .episode import check_cast, load_episode, load_show, validate_episode
 from .music import user_track
 from .narrate import narrate
-from .paths import ENGINE, OUT, SFX
+from .paths import ENGINE, OUT, RECORDINGS, SFX
 from .posttext import posting_pack
 from .voice import SR
 
@@ -133,6 +133,16 @@ def join_parts(parts: list[Path], video: Path, total: int) -> None:
         raise RuntimeError(f"joined video has {got.stdout.strip()} frames, expected {total}")
 
 
+# a phone recording: rumble off, gentle noise reduction, silence trimmed at the start (the script starts at once)
+RECORDING_CLEANUP = "highpass=f=70,afftdn=nf=-28,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08"
+RECORDING_TYPES = (".wav", ".m4a", ".mp3", ".flac", ".ogg")
+
+
+def recording_for(episode_id: str, folder: Path = RECORDINGS) -> Path | None:
+    """the owner's own narration for this episode, if they recorded one (episodes/voice/<id>.<ext>)"""
+    return next((folder / f"{episode_id}{ext}" for ext in RECORDING_TYPES if (folder / f"{episode_id}{ext}").exists()), None)
+
+
 def prepare(path: Path) -> tuple[dict, Path, Path]:
     """everything up to the engine's final.json; returns (episode, work dir, engine project dir)"""
     show = load_show()
@@ -146,16 +156,22 @@ def prepare(path: Path) -> tuple[dict, Path, Path]:
     project.mkdir(parents=True, exist_ok=True)
 
     script = script_of(ep)
-    voice, speed = ep.get("voice", show["voice"]), ep.get("speed", show["speed"])
-    print(f"[1/6] narration for {ep['id']} ({voice} at {speed}x)", flush=True)
-    audio, words = narrate(script, voice, speed)
     wav = work / "narration.wav"
-    sf.write(wav, audio, SR)
+    recording = recording_for(ep["id"])
+    if recording:  # the owner's own voice: cleaned up, then timed by whisper
+        print(f"[1/6] narration for {ep['id']}: recording {recording.name}", flush=True)
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(recording), "-af", RECORDING_CLEANUP, "-ac", "1", "-ar", "48000", str(wav)])
+        print("[2/6] word times", flush=True)
+        words, source = align.from_recording(wav, script, work), "whisper (recording)"
+    else:
+        voice, speed = ep.get("voice", show["voice"]), ep.get("speed", show["speed"])
+        print(f"[1/6] narration for {ep['id']} ({voice} at {speed}x)", flush=True)
+        audio, words = narrate(script, voice, speed)
+        sf.write(wav, audio, SR)
+        print("[2/6] word times", flush=True)
+        words, source = align.refine(wav, script, words, work) if os.environ.get("ALIGN") == "whisper" else (words, "estimate")
     if words["speech_end"] > show["max_seconds"]:
         raise SystemExit(f"{ep['id']} runs {words['speech_end']:.0f} s, over the {show['max_seconds']} s limit; shorten it")
-
-    print("[2/6] word times", flush=True)
-    words, source = align.refine(wav, script, words, work) if os.environ.get("ALIGN") == "whisper" else (words, "estimate")
     print(f"  {len(words['words'])} words from {source}; speech ends at {words['speech_end']:.2f} s", flush=True)
     (project / "words.json").write_text(json.dumps(words, indent=1), encoding="utf-8")
     (work / "script.txt").write_text(script, encoding="utf-8")
@@ -196,7 +212,9 @@ def make(path: Path) -> Path:
     track = user_track(mood, ep["id"]) if mood not in ("pad", "none") else None
     if track:
         cmd += ["--music", str(track)]
-    cmd += ["--bed-db", "200" if mood == "none" else str(show.get("music_bed_db", 7))]
+    # the synthesised pad is a stand-in, so it sits lower than a real track (show.json pad_bed_db)
+    bed = 200 if mood == "none" else show.get("music_bed_db", 7) if track else show.get("pad_bed_db", 11)
+    cmd += ["--bed-db", str(bed), "--duck-db", str(show.get("duck_db", 4)), "--voice-fx", show.get("voice_fx", "clean")]
     run(cmd, cwd=ENGINE)
 
     print("[5/6] 3D render", flush=True)

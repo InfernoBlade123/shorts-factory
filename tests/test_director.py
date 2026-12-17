@@ -101,3 +101,16 @@ def test_long_sentence_is_split(episode):
     cuts = plan_cuts([(0, len(words))], set(), words)
     assert len(cuts) >= 2
     assert all(round(words[c]["t"] * FPS) >= 0 for c in cuts)
+
+
+def test_world_ambience_plays_only_when_its_file_exists(episode, tmp_path):
+    import shutil
+    words = fake_words(script_of(episode))
+    types = lambda story: {x["type"] for s in story["shots"] for x in s.get("sfx", [])}
+    assert "amb_day" not in types(direct(episode, words, str(SFX), "audio/x.wav"))
+    for f in SFX.glob("*.wav"):
+        shutil.copy(f, tmp_path / f.name)
+    shutil.copy(SFX / "click.wav", tmp_path / "amb_day.wav")
+    shutil.copy(SFX / "click.wav", tmp_path / "amb_night.wav")
+    got = types(direct(episode, words, str(tmp_path), "audio/x.wav"))
+    assert {"amb_day", "amb_night"} & got

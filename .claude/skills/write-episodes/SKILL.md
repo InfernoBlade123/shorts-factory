@@ -13,6 +13,9 @@ You are the writers' room. You write the story and a short beat list; code does 
    (never repeat a premise), `show/cast.json` (character library) and `schema/episode.schema.json`.
 2. Look at `tests/fixtures/ep900-demo-spark.json`: a complete, working example of the format.
 3. How many: the number the owner asked for, else 3.
+   How long: the preset the owner named ("one-minute", "short", "3 minutes"), else `show/show.json`
+   `"length"`. The presets (words, beats, which parts) are in `show/show.json` → `"lengths"` and
+   `docs/formats.md`. For any preset other than the default, put `"length": "<preset>"` in the episode.
 4. Next id = highest `epNNN` in `episodes/queue/` and `show/used-ideas.md` + 1, three digits, plus a short
    kebab-case slug: `ep002-the-quiet-bell`. File name = `<id>.json`.
 
@@ -21,11 +24,12 @@ Offer 6 to 10 titles, each with a one-line premise and its reframe (the twist). 
 If the owner already said "just write them", pick the strongest yourself.
 
 ## Step 2: write the script
-Write the whole story as plain text first (370 to 435 words), following the 12 parts and the voice rules.
+Write the whole story as plain text first (370 to 435 words for `2min`; other presets: their `words`
+band), following the 12 parts and the voice rules.
 Check it reads aloud well: short sentences, sound words as their own sentence, names spelled simply.
 
 ## Step 3: turn it into beats
-Split the script into about 30 to 40 beats. A beat is one to three sentences that happen in one place with
+Split the script into beats (30 to 40 for `2min`; other presets: their `beats`). A beat is one to three sentences that happen in one place with
 the same people. Joining every beat's `say` with spaces must give back the script exactly.
 For each beat choose:
 - `at`: a place key. Define 4 to 8 places at the top (`set` + `time`). Follow the light arc:
@@ -49,13 +53,22 @@ whips, rain/fire/crowd sounds, and set dressing. Don't over-specify.
 
 ## Step 4: check
 1. `python -m pipeline.validate episodes/queue/<new files>` and fix every error. It prints the word count
-   and estimated length; aim for 120 to 140 s.
-2. Optional but useful: `python -m pipeline.make_episode episodes/queue/<id>.json --board` renders one
+   and estimated length; aim for the preset's running time (120 to 140 s for `2min`).
+2. Hook and text checks (free, local; the tools came from MIT skill packs in `.claude/skills/`):
+   - `python3 -I .claude/skills/yt-script/hookscore.py --hook "<first sentence>"` for the opening line.
+     It is tuned for creator videos, so read it as a hint: the bible's "In this world, …" premise always
+     scores low on STAKES; rewrite only if the verdict is WEAK **and** the line has no picture in it.
+     Write the first line in two or three versions and keep the best-scoring one that still fits the bible.
+   - Save the script to a file and run `python3 -I .claude/skills/ig-human/detect.py <file>`. Fix any
+     FINGERPRINT (em dashes, curly quotes; write `...` instead of the `…` character, it still gets the longer
+     pause) and SLOP hits. Low SPECIFICITY is normal for
+     fiction; low BURSTINESS means the sentences are too even: vary them as the bible says.
+3. Optional but useful: `python -m pipeline.make_episode episodes/queue/<id>.json --board` renders one
    still per shot to `out/<id>/board.jpg`. Look at it and fix staging (faces hidden, empty frames).
-3. `python engine/scripts/script_check.py out/<id>/script.txt` (after a board or render) checks the shape
+4. `python engine/scripts/script_check.py out/<id>/script.txt` (after a board or render) checks the shape
    and that no five-word run is copied from the reference scripts.
 
-4. Reviews (see `AGENT_WORKFLOW.md`, phase B-C): run the `story-critic` and `packaging-expert` subagents
+5. Reviews (see `AGENT_WORKFLOW.md`, phase B-C): run the `story-critic` and `packaging-expert` subagents
    in parallel on the new files, apply the fixes you agree with, re-validate. Skip only if the owner
    said to save usage.
 

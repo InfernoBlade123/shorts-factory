@@ -47,3 +47,13 @@ How to place them:
 | `crowd_panic` | 11.73 s | background layer (give it `dur`) | Crowd Screaming |
 | `crowd_cheer` | 5.13 s | background layer (give it `dur`) | Short Crowd Cheer 2.flac |
 | `hiss` | 3.0 s | single event | Steam.wav |
+
+## Optional slots (used as soon as a file with this name is in `engine/sfx/`; see `docs/audio.md`)
+| Sound | Kind | Where it plays |
+|---|---|---|
+| `amb_day` | background layer, added by the director | every day / golden shot, very low |
+| `amb_night` | background layer, added by the director | every dusk / night shot, very low |
+| `hit` | single event | replaces the synthesised impact thump |
+| `whoosh` | single event | replaces the synthesised whoosh |
+| `ding`, `gasp_crowd`, `record_scratch`, `heartbeat` | single events | only where a beat or event names them (`"sound": "ding"`) |
+Only name a sound in an episode if its file exists here; a missing file is skipped silently.

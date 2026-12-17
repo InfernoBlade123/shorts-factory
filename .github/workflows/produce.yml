@@ -6,7 +6,7 @@ name: Produce videos
 on:
   push:
     branches: [main]
-    paths: ["episodes/queue/**", "show/**", "engine/src/**", "engine/scripts/**", "engine/sfx/**", "pipeline/**"]
+    paths: ["episodes/queue/**", "episodes/voice/**", "assets/music/**", "show/**", "engine/src/**", "engine/scripts/**", "engine/sfx/**", "pipeline/**"]
   workflow_dispatch:
     inputs:
       episode:

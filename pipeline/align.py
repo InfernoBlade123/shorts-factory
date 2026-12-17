@@ -42,3 +42,20 @@ def refine(wav: Path, script: str, estimate: dict, workdir: Path) -> tuple[dict,
             b[i]["t"] = round(b[i - 1]["t"] + 0.02, 3)
     got["speech_end"] = max(got["speech_end"], b[-1]["end"])
     return got, "whisper"
+
+
+def from_recording(wav: Path, script: str, workdir: Path) -> dict:
+    """word times for a narration a person recorded (no Kokoro estimate to fall back on, so whisper is required)"""
+    if not available():
+        raise SystemExit("a recorded narration needs faster-whisper for word times: pip install faster-whisper")
+    txt, out = workdir / "script.txt", workdir / "words_whisper.json"
+    txt.write_text(script, encoding="utf-8")
+    subprocess.run([sys.executable, str(ENGINE / "scripts" / "align.py"), str(wav), str(txt), str(out)],
+                   check=True, timeout=3600)
+    got = json.loads(out.read_text(encoding="utf-8"))
+    b = got["words"]
+    for i in range(1, len(b)):  # times must keep increasing
+        if b[i]["t"] <= b[i - 1]["t"]:
+            b[i]["t"] = round(b[i - 1]["t"] + 0.02, 3)
+    got["speech_end"] = max(got.get("speech_end", 0), b[-1]["end"])
+    return got

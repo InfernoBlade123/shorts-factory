@@ -29,6 +29,7 @@ SHOTS = ["wide", "medium", "close", "reveal", "group", "walk", "run", "empty"]
 SETS = ["fireStreet", "waterStreet", "tabletPlaza", "kitchen", "nightField", "fireCourtyard", "waterCourtyard",
         "volcano", "aerialKingdoms"]
 TIMES = ["day", "dusk", "night", "rain", "golden"]
+AMBIENCE = {"day": "amb_day", "golden": "amb_day", "dusk": "amb_night", "night": "amb_night", "rain": "rain_light"}
 MOODS = ["none", "calm", "worried", "panic", "cheer", "stunned"]
 FX = ["rain", "embers", "cloud", "flames", "steam", "smoke", "erupt", "spark", "handflame", "handflames"]
 HAND_FX = {"spark": 0.5, "handflame": 0.9, "handflames": 0.75}
@@ -492,7 +493,7 @@ class Director:
             vfx = [{k2: v2 for k2, v2 in v.items() if not k2.startswith("_")} for v in vfx] + props_for(set_id)
             if vfx:
                 shot["vfx"] = vfx
-            sfx += self.layers([v for v in vfx if v["type"] != "props"], mood)
+            sfx += self.layers([v for v in vfx if v["type"] != "props"], mood, time)
             sfx = [x for x in sfx if self.has_sound(x["type"])]
             s = {"id": f"{len(self.shots) + 1:03d}_b{bi + 1}", "cue": c, "set": set_id, "look": look,
                  "shadow": copy.deepcopy(st["shadow"]), **shot}
@@ -589,8 +590,10 @@ class Director:
                 extra["size"] = 3.0
         return self.cloud(x, z, idx=idx, **extra)
 
-    def layers(self, vfx, mood) -> list[dict]:
+    def layers(self, vfx, mood, time: str = "day") -> list[dict]:
         out, kinds = [], {v["type"] for v in vfx}
+        # a quiet bed of the world itself (birds by day, crickets at night), only if the file is in engine/sfx
+        out.append({"type": AMBIENCE.get(time, "amb_day"), "at": 0, "dur": "shot", "gain": -6})
         if "rain" in kinds:
             out.append({"type": "rain_heavy", "at": 0, "dur": "shot", "gain": 0})
         if "flame" in kinds:

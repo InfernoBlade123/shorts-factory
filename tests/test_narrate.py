@@ -38,3 +38,11 @@ def test_narrate_gives_one_time_per_word_in_order():
     assert [w["w"] for w in words] == tokens("In this world, fire is free. Me? I got a spark.")
     assert all(words[i]["t"] < words[i + 1]["t"] for i in range(len(words) - 1))
     assert abs(data["speech_end"] - len(audio) / SR) < 0.5
+
+
+def test_punch_lines_get_a_longer_pause():
+    from pipeline.narrate import SENTENCE_GAP, pause_after
+    assert pause_after("Brin from next door got a flame so big, he has to sleep outside.") == SENTENCE_GAP
+    assert pause_after("Pop.") > SENTENCE_GAP
+    assert pause_after("Was it me?") > SENTENCE_GAP
+    assert pause_after("And then\u2026") > pause_after("Pop.")

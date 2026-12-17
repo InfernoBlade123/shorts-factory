@@ -42,6 +42,15 @@
     "none"
    ]
   },
+  "length": {
+   "enum": [
+    "short",
+    "1min",
+    "2min",
+    "3min"
+   ],
+   "description": "length preset from show/show.json; default is show.json 'length'"
+  },
   "names": {
    "type": "array",
    "items": {

@@ -94,19 +94,30 @@ def word_times(sentence: str, audio: np.ndarray) -> list[tuple[float, float]]:
     return _spread(words, 0.0, dur)
 
 
+def pause_after(sentence: str, gap: float = SENTENCE_GAP) -> float:
+    """the silence after a sentence: a beat longer after a punch (a fragment of 3 words or fewer, like "Pop."
+    or "Mud. Miles of it."), a shout or a question, so the line lands and its sound effect has room"""
+    if sentence.rstrip("\"\u201d'").endswith("\u2026") or sentence.rstrip().endswith("..."):
+        return gap * 2.0
+    if len(tokens(sentence)) <= 3 or sentence.rstrip("\"\u201d'").endswith(("!", "?")):
+        return gap * 1.5
+    return gap
+
+
 def narrate(script: str, voice: str, speed: float = 1.0, gap: float = SENTENCE_GAP,
             lead_in: float = 0.08) -> tuple[np.ndarray, dict]:
     """returns (audio at 24 kHz, {"speech_end", "words": [{"w", "t", "end"}]})"""
     pieces = [np.zeros(int(lead_in * SR), np.float32)]
-    words, t = [], lead_in
+    words, t, pause = [], lead_in, gap
     for s in sentences(script):
         audio, _ = synthesize_line(s, voice, speed)
         audio = trim(audio)
         for w, (a, b) in zip(tokens(s), word_times(s, audio)):
             words.append({"w": w, "t": round(t + a, 3), "end": round(t + b, 3)})
-        pieces += [audio, np.zeros(int(gap * SR), np.float32)]
-        t += len(audio) / SR + gap
-    speech_end = round(t - gap, 3)
+        pause = pause_after(s, gap)
+        pieces += [audio, np.zeros(int(pause * SR), np.float32)]
+        t += len(audio) / SR + pause
+    speech_end = round(t - pause, 3)
     expected = tokens(script)
     assert [x["w"] for x in words] == expected, "word list does not match the script"
     return np.concatenate(pieces), {"speech_end": speech_end, "words": words}

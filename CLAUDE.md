@@ -25,6 +25,11 @@ If you change the director's vocabulary, run `python -m pipeline.schema_gen`.
 - `pipeline/publish/` — youtube.py, tiktok.py, instagram.py, schedule.py, run.py, media_host.py
 - `.github/workflows/` — produce.yml (render on push; "demo" input), publish.yml (post at slots), tests.yml
 - `config/publish.json` — which platforms are on, timezone, slots; `state/posted.json` — what's posted
+- `docs/formats.md` — length presets (show.json `length`/`lengths`) and other video formats (cinematic-film);
+  `docs/audio.md` — the mix, voice options, sound files to add; `episodes/voice/<id>.m4a` — owner's own narration
+- `.claude/skills/` — write-episodes (ours) + MIT packs: yt-script/hookscore.py, yt-package/title.py,
+  yt-retention/retention.py, ig-human/detect.py+humanize.py, yt-seo, yt-viral, ig-caption, ig-reel,
+  cinematic-film (second format). Run their scripts with `python3 -I`.
 
 ## Rules
 - No credentials in the repo; GitHub secrets only. Never print token values. The repo is public.

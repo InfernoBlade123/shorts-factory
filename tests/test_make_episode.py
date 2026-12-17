@@ -47,3 +47,11 @@ def test_bitrate_keeps_long_videos_under_the_upload_limit():
         kbps = int(make_episode.video_rate(seconds)[1].rstrip("k"))
         assert kbps <= 3500
         assert (kbps + 160) * seconds / 8000 < 62  # MB, video + audio
+
+
+def test_an_owner_recording_is_found_by_episode_id(tmp_path):
+    from pipeline.make_episode import recording_for
+    assert recording_for("ep001-x", tmp_path) is None
+    (tmp_path / "ep001-x.m4a").write_bytes(b"")
+    assert recording_for("ep001-x", tmp_path) == tmp_path / "ep001-x.m4a"
+    assert recording_for("ep002-y", tmp_path) is None

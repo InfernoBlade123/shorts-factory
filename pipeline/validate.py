@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 from .director import script_of
-from .episode import check_cast, load_episode, validate_episode
+from .episode import check_cast, length_preset, load_episode, validate_episode
 from .narrate import sentences, tokens
 from .paths import ENGINE, OUT
 
@@ -37,7 +37,7 @@ def main(argv: list[str]) -> int:
             script = script_of(ep)
             n = len(tokens(script))
             print(f"✓ {f}  ({n} words, {len(sentences(script))} sentences, {len(ep['beats'])} beats, "
-                  f"about {n / WPM * 60:.0f} s)")
+                  f"about {n / WPM * 60:.0f} s, length '{length_preset(ep)[0]}')")
     if not engine_ready:
         print("(characters not checked: run `npm ci` in engine/ first)")
     return 1 if bad else 0

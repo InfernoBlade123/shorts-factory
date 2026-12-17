@@ -31,6 +31,16 @@ Roles the original 15-agent plan listed, and where they live instead:
 - Platform strategist + SEO expert → `packaging-expert`.
 - Niche strategist + trend scout + opportunity analyst → `trend-scout`.
 
+## Free tools the team uses (no credits)
+Local scripts from the MIT skill packs in `.claude/skills/`, run with `python3 -I`:
+- `yt-script/hookscore.py`: hook score for an episode's first line (main session and `story-critic`).
+- `ig-human/detect.py`: AI-text fingerprint and sentence rhythm of a script (main session, `story-critic`).
+- `yt-package/title.py`: title lint and ranking before any paid title score (`packaging-expert`).
+- `yt-retention/retention.py`: drop-off points from a YouTube Studio retention CSV the owner exports, a
+  free alternative to vidIQ's retention call (`analytics-analyst`).
+- `yt-viral`, `yt-seo`, `ig-caption`, `ig-reel`: methods (SKILL.md) for trend digging, descriptions,
+  Instagram captions; used as references, not as separate steps.
+
 ## Phases
 
 ### A. Research (monthly, ~25 vidIQ credits)

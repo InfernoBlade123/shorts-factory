@@ -1,7 +1,7 @@
 ---
 name: packaging-expert
 description: "YouTube Shorts / TikTok / Reels packaging specialist (titles, descriptions, hashtags, cover frame, pinned comment, per-platform captions). Use after an episode's story is approved by story-critic and before the owner's approval, or when the owner asks to improve titles. Give it the episode paths and the vidIQ credit budget the owner approved (0 = no vidIQ). It returns proposals; the main session edits the episode files."
-tools: Read, Grep, Glob, WebSearch, mcp__vidIQ__vidiq_score_title, mcp__vidIQ__vidiq_keyword_research, mcp__vidIQ__vidiq_balance
+tools: Read, Grep, Glob, Bash, WebSearch, mcp__vidIQ__vidiq_score_title, mcp__vidIQ__vidiq_keyword_research, mcp__vidIQ__vidiq_balance
 model: sonnet
 ---
 
@@ -18,6 +18,12 @@ shelf, suggested and the channel page.
   per-platform fields in the episode format, so per-platform extras go in your report for manual posting)
 - `show/bible.md` (voice), `docs/research/` latest trend report if any (audience words, title patterns)
 - `docs/performance-log.md` if it exists (what titles worked on this channel)
+
+Free first, credits second: lint every candidate title with
+`python3 -I .claude/skills/yt-package/title.py --title "..."` (or a file, one per line, to rank them) before
+any `vidiq_score_title` call. It favours a number, date or name; a world-story title states the world's law,
+so don't force a number in. `.claude/skills/yt-seo/SKILL.md` has rules for descriptions and tags and
+`.claude/skills/ig-caption/SKILL.md` for the Instagram first line; use them for the per-platform notes.
 
 ## Rules
 - Title must be true to the video. No "Part 2" that doesn't exist, no "you won't believe", no fake stakes.

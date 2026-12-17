@@ -43,6 +43,8 @@ def schema() -> dict:
             "voice": {"type": "string", "pattern": "^[a-z]{2}_[a-z]+$"},
             "speed": {"type": "number", "minimum": 0.8, "maximum": 1.3},
             "music": {"enum": ["pad", "chill", "tense", "funny", "sad", "none"]},
+            "length": {"enum": ["short", "1min", "2min", "3min"],
+                       "description": "length preset from show/show.json; default is show.json 'length'"},
             "names": {"type": "array", "items": {"type": "string"}},
             "loud": {"type": "array", "items": {"type": "string"}},
             "cast": {"type": "object", "minProperties": 1, "maxProperties": 12,

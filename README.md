@@ -95,14 +95,18 @@ Test with **Actions → Publish → Run workflow** and tick "Dry run", then once
 
 ## Changing the look
 - How stories are written: `show/bible.md` and `.claude/skills/write-episodes/SKILL.md`.
+- Episode length: `show/show.json` `"length"` (`short` 30–45 s, `1min`, `2min`, `3min`), or per episode.
+  Other kinds of video (the cinematic explainer format): `docs/formats.md`.
 - Narrator voice and speed: `show/show.json` (`voice`, `speed`), or per episode (`"voice"`).
   Voices: am_puck (default), af_heart, af_bella, af_nicole, am_adam, am_michael, am_onyx, bf_emma,
-  bm_george, and more.
+  bm_george, and more. **Your own voice:** save a recording as `episodes/voice/<episode id>.m4a`.
+- Audio options, mix settings and the list of sound files worth adding: `docs/audio.md`.
 - Characters: `show/cast.json` is a library; each episode carries its own `cast`.
 - How beats become shots (camera, cuts, crowds, sounds): `pipeline/director.py`.
 - The 3D engine (characters, faces, sets, lighting, effects, captions): `engine/src/`.
-- Sound effects: `engine/sfx/` (see `engine/sfx/usage.md`). Rain, fire, thunder, splash, pop, drip and hiss
-  sounds are used automatically when their files are there (e.g. `engine/sfx/rain_heavy.wav`).
+- Sound effects: `engine/sfx/` (see `engine/sfx/usage.md`). Rain, fire, thunder, splash, pop, drip, hiss and
+  day/night ambience (`amb_day`, `amb_night`) are used automatically when their files are there
+  (e.g. `engine/sfx/rain_heavy.wav`); a `hit.wav` or `whoosh.wav` replaces the synthesised one.
 - Music: by default a soft generated pad. To use your own royalty-free tracks, put them in
   `assets/music/<mood>/` (`chill`, `funny`, `tense`, `sad`) and set `"music": "<mood>"` in an episode.
 
@@ -116,6 +120,12 @@ Five Claude subagents check and research around the pipeline (they never replace
 approve), `video-inspector` (checks a storyboard or video), `analytics-analyst` (monthly review). They run
 only when a step calls for them or you ask, e.g. "inspect ep004 with video-inspector". The full flow, costs
 and approval gates are in `AGENT_WORKFLOW.md`.
+
+Skill packs in `.claude/skills/` (MIT, each folder keeps its LICENSE): `yt-script` (hook scorer),
+`yt-package` (title linter), `yt-seo`, `yt-viral`, `yt-retention` (reads a YouTube Studio retention CSV,
+free), `ig-human` (finds AI-sounding text), `ig-caption`, `ig-reel` from Jake Schincariol's
+youtube-agent-skill and instagram-agent-skill; `cinematic-film` from Moh4696/cinematic-skill
+(a second video format, `docs/formats.md`). The local scripts are free and run without network.
 
 ## Render time
 GitHub's free machines have no graphics card, so every frame is drawn in software. The episode maker splits
@@ -150,6 +160,8 @@ Optional, for exact word timing: `pip install faster-whisper` and set `ALIGN=whi
 - `crowd_cheer.wav`, `crowd_panic.wav`: CC0 recordings from freesound.org (see `engine/sfx/credits.json`).
 - Poppins Bold font: SIL Open Font License (`engine/public/fonts/OFL-Poppins.txt`).
 - Narration: Kokoro TTS (Apache 2.0).
+- Skill packs in `.claude/skills/yt-*`, `ig-*`: MIT, © 2026 Jake Schincariol; `cinematic-film`: MIT,
+  © 2026 exploraX. Licence texts are in each folder.
 
 ## When something breaks
 GitHub emails you when a workflow fails. Open **Actions**, click the red run, and read the last lines.

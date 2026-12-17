@@ -7,3 +7,5 @@ __pycache__/
 client_secret*.json
 .env
 node_modules/
+films/*/out/
+films/*/audio/

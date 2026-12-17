@@ -11,4 +11,5 @@ OUT = ROOT / "out"
 ENGINE = ROOT / "engine"
 SFX = ENGINE / "sfx"
 MUSIC_DIR = ROOT / "assets" / "music"
+RECORDINGS = ROOT / "episodes" / "voice"  # the owner's own narration: <episode id>.wav/.m4a/.mp3
 MODELS = Path(os.environ.get("KOKORO_DIR", ROOT / ".models"))

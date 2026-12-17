@@ -19,6 +19,15 @@ passes untouched is suspicious: look harder.
 
 Run `python -m pipeline.validate <files>` to get word counts and estimated seconds (the narrator reads
 about 188 words a minute; target 120-140 s, hard limit 175 s). Approximate timestamps from word position.
+An episode with `"length"` uses that preset's band from `show/show.json` → `lengths` instead of 120-140 s.
+
+Free text tools (local scripts from MIT skill packs; run them, quote their numbers, judge for yourself):
+- `python3 -I .claude/skills/yt-script/hookscore.py --hook "<first sentence>"`: hook score 0-100. It is
+  tuned for creator videos; the bible's "In this world, ..." premise always scores low on STAKES. Flag it only
+  when the verdict is WEAK and the line also has no picture in it.
+- Write the narration to a temp file and run `python3 -I .claude/skills/ig-human/detect.py <file>`: report
+  FINGERPRINT and SLOP hits (always fix), and BURSTINESS under about 45 (sentences too even). Ignore low
+  SPECIFICITY for fiction.
 
 ## What to check, per episode
 **Hook (0-3 s):** does the first sentence state a strange world rule or a stake in under 12 words?
