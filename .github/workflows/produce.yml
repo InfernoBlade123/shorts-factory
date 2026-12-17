@@ -28,7 +28,6 @@ concurrency:
 env:
   GH_TOKEN: ${{ github.token }}
   REMOTION_GL: swangle
-  REMOTION_CONCURRENCY: "4"
   ALIGN: whisper
 
 jobs:

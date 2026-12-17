@@ -48,8 +48,8 @@ def remotion_flags() -> list[str]:
         flags.append(f"--browser-executable={os.environ['REMOTION_BROWSER']}")
     if os.environ.get("REMOTION_GL"):
         flags.append(f"--gl={os.environ['REMOTION_GL']}")
-    if os.environ.get("REMOTION_CONCURRENCY"):
-        flags.append(f"--concurrency={os.environ['REMOTION_CONCURRENCY']}")
+    # software GL is CPU-bound: one browser tab per core (GitHub gives private repos 2 cores, public ones 4)
+    flags.append(f"--concurrency={os.environ.get('REMOTION_CONCURRENCY') or os.cpu_count() or 2}")
     return flags
 
 
