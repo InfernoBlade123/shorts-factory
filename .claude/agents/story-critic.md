@@ -37,7 +37,7 @@ story or another creator's video? (`engine/scripts/script_check.py` catches copi
 copied ideas.)
 **Staging fit:** does each beat use only places, shots, faces, gestures, fx and events the schema
 allows? Is a floating word (`label` event) used for the running gag or key word where it would help, and
-not overused (2-6 per episode)?
+not overused (at most about 6; none is fine when the story has no running word)?
 **Audience:** right for older teens and young adults, nothing that would need age restriction.
 
 Do not rewrite whole episodes. For each problem give: beat number, approximate second, the problem, a
