@@ -1,24 +1,27 @@
 """python -m pipeline.make_episode episodes/queue/ep001-x.json [...]  →  out/<id>.mp4 + out/<id>.txt
 
-Steps: check → voices → timeline → audio mix → animation render → final mux.
-Use --props-only to stop after writing the timeline (handy for previewing in Remotion Studio).
+Steps: check → narration (Kokoro) → word times → shots (auto-director) → engine build → audio mix
+       → 3D render (Remotion + Three.js, 720x1280) → upscale to 1080x1920 + loudness.
+Use --board to stop after the shots and render one still per shot (a storyboard) instead of the video.
 """
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 import soundfile as sf
 
-from .episode import load_characters, load_episode, validate_episode
-from .mix import mix_audio
-from .music import pick_music
-from .paths import OUT, RENDERER
+from . import align
+from .director import direct, script_of
+from .episode import check_cast, load_episode, load_show, validate_episode
+from .music import user_track
+from .narrate import narrate
+from .paths import ENGINE, OUT, SFX
 from .posttext import posting_pack
-from .timeline import build_timeline
-from .voice import SR, synthesize_line
+from .voice import SR
 
 
 def run(cmd: list[str], cwd: Path | None = None) -> None:
@@ -39,67 +42,107 @@ def loudnorm_filter(wav: Path, target: float = -14.0) -> str:
         return base
 
 
-def make(path: Path, props_only: bool = False) -> Path:
-    characters = load_characters()
+def remotion_flags() -> list[str]:
+    flags = ["--timeout=120000"]
+    if os.environ.get("REMOTION_BROWSER"):
+        flags.append(f"--browser-executable={os.environ['REMOTION_BROWSER']}")
+    if os.environ.get("REMOTION_GL"):
+        flags.append(f"--gl={os.environ['REMOTION_GL']}")
+    if os.environ.get("REMOTION_CONCURRENCY"):
+        flags.append(f"--concurrency={os.environ['REMOTION_CONCURRENCY']}")
+    return flags
+
+
+def prepare(path: Path) -> tuple[dict, Path, Path]:
+    """everything up to the engine's final.json; returns (episode, work dir, engine project dir)"""
+    show = load_show()
     ep = load_episode(path)
-    errors = validate_episode(ep, characters)
+    work = OUT / ep["id"]
+    errors = validate_episode(ep) or check_cast(ep["cast"], work)
     if errors:
         raise SystemExit(f"{path} has problems:\n  - " + "\n  - ".join(errors))
-    work = OUT / ep["id"]
     work.mkdir(parents=True, exist_ok=True)
+    project = ENGINE / "projects" / ep["id"]
+    project.mkdir(parents=True, exist_ok=True)
 
-    print(f"[1/5] voices for {ep['id']} ({len(ep['lines'])} lines)", flush=True)
-    clips = []
-    for line in ep["lines"]:
-        ch = characters[line["speaker"]]
-        audio, _ = synthesize_line(line["text"], ch["voice"], ch.get("speed", 1.0))
-        clips.append(audio)
+    script = script_of(ep)
+    voice, speed = ep.get("voice", show["voice"]), ep.get("speed", show["speed"])
+    print(f"[1/6] narration for {ep['id']} ({voice} at {speed}x)", flush=True)
+    audio, words = narrate(script, voice, speed)
+    wav = work / "narration.wav"
+    sf.write(wav, audio, SR)
+    if words["speech_end"] > show["max_seconds"]:
+        raise SystemExit(f"{ep['id']} runs {words['speech_end']:.0f} s, over the {show['max_seconds']} s limit; shorten it")
 
-    print("[2/5] timeline", flush=True)
-    tl = build_timeline(ep, characters, clips, SR)
-    if tl["audio"]["totalSeconds"] > 60:
-        raise SystemExit(f"{ep['id']} is {tl['audio']['totalSeconds']:.1f}s — over the 60 s limit; shorten the lines")
-    props = work / "props.json"
-    props.write_text(json.dumps(tl), encoding="utf-8")
-    if props_only:
-        print(f"  timeline written: {props}")
-        print(f"  preview it: cd renderer && npx remotion studio --props={props}")
-        return props
+    print("[2/6] word times", flush=True)
+    words, source = align.refine(wav, script, words, work) if os.environ.get("ALIGN") == "whisper" else (words, "estimate")
+    print(f"  {len(words['words'])} words from {source}; speech ends at {words['speech_end']:.2f} s", flush=True)
+    (project / "words.json").write_text(json.dumps(words, indent=1), encoding="utf-8")
+    (work / "script.txt").write_text(script, encoding="utf-8")
 
-    print("[3/5] audio mix", flush=True)
-    music = pick_music(ep.get("music", "chill"), ep["id"], tl["audio"]["totalSeconds"], SR)
-    mix = mix_audio(clips, tl["audio"]["starts"], tl["audio"]["totalSeconds"], music, SR)
-    sf.write(work / "mix.wav", mix, SR)
+    print("[3/6] shots", flush=True)
+    story = direct(ep, words["words"], str(SFX), f"audio/{ep['id']}.wav")
+    (project / "story.json").write_text(json.dumps(story, indent=1), encoding="utf-8")
+    (project / "cast.json").write_text(json.dumps(ep["cast"], indent=1), encoding="utf-8")
+    run(["npx", "tsx", "scripts/build-video.ts", f"projects/{ep['id']}"], cwd=ENGINE)
+    return ep, work, project
 
-    print("[4/5] animation render", flush=True)
+
+def board(path: Path) -> Path:
+    """one still per shot, laid out on a sheet: a cheap look at the staging before the long render"""
+    ep, work, project = prepare(path)
+    run(["npx", "tsx", "scripts/storyboard.ts", f"projects/{ep['id']}"], cwd=ENGINE)
+    frames = work / "board"
+    shutil.rmtree(frames, ignore_errors=True)
+    run(["npx", "remotion", "render", "src/index.ts", "Final", str(frames), "--sequence", "--image-format=jpeg",
+         f"--props=projects/{ep['id']}/storyboard.json", "--scale=0.5", *remotion_flags()], cwd=ENGINE)
+    sheet = work / "board.jpg"
+    run([sys.executable, "scripts/board_sheet.py", f"projects/{ep['id']}", str(frames), str(sheet)], cwd=ENGINE)
+    print(f"✓ {sheet}", flush=True)
+    return sheet
+
+
+def make(path: Path) -> Path:
+    show = load_show()
+    ep, work, project = prepare(path)
+
+    print("[4/6] audio mix", flush=True)
+    mixed = ENGINE / "public" / "audio" / f"{ep['id']}.wav"
+    mixed.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [sys.executable, "scripts/mix_audio.py", str(work / "narration.wav"), str(project / "words.json"),
+           str(mixed), "--sounds", str(project / "sounds.json"), "--sfx-dir", "sfx"]
+    mood = ep.get("music", "pad")
+    track = user_track(mood, ep["id"]) if mood not in ("pad", "none") else None
+    if track:
+        cmd += ["--music", str(track)]
+    cmd += ["--bed-db", "200" if mood == "none" else str(show.get("music_bed_db", 7))]
+    run(cmd, cwd=ENGINE)
+
+    print("[5/6] 3D render", flush=True)
     video = work / "video.mp4"
-    cmd = ["npx", "remotion", "render", "src/index.ts", "Episode", str(video), f"--props={props}", "--muted"]
-    if os.environ.get("REMOTION_BROWSER"):
-        cmd.append(f"--browser-executable={os.environ['REMOTION_BROWSER']}")
-    if os.environ.get("REMOTION_GL"):
-        cmd.append(f"--gl={os.environ['REMOTION_GL']}")
-    if os.environ.get("REMOTION_CONCURRENCY"):
-        cmd.append(f"--concurrency={os.environ['REMOTION_CONCURRENCY']}")
-    run(cmd, cwd=RENDERER)
+    run(["npx", "remotion", "render", "src/index.ts", "Final", str(video), f"--props=projects/{ep['id']}/final.json",
+         "--crf=16", *remotion_flags()], cwd=ENGINE)
 
-    print("[5/5] final mux + loudness", flush=True)
+    print("[6/6] upscale to 1080x1920 + loudness", flush=True)
     final = OUT / f"{ep['id']}.mp4"
-    run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(work / "mix.wav"),
-         "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
-         "-af", loudnorm_filter(work / "mix.wav"), "-ar", "48000", "-ac", "2",
-         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(final)])
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(mixed),
+         "-map", "0:v:0", "-map", "1:a:0", "-vf", "scale=1080:1920:flags=lanczos,format=yuv420p",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "3500k", "-bufsize", "7000k",
+         "-af", loudnorm_filter(mixed), "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "160k",
+         "-movflags", "+faststart", str(final)])
     (OUT / f"{ep['id']}.txt").write_text(posting_pack(ep), encoding="utf-8")
-    print(f"✓ {final}", flush=True)
+    mb = final.stat().st_size / 1e6
+    print(f"✓ {final} ({mb:.1f} MB)", flush=True)
     return final
 
 
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("episodes", nargs="+", type=Path)
-    ap.add_argument("--props-only", action="store_true")
+    ap.add_argument("--board", action="store_true", help="render a storyboard sheet instead of the video")
     args = ap.parse_args(argv)
     for p in args.episodes:
-        make(p, props_only=args.props_only)
+        board(p) if args.board else make(p)
     return 0
 
 

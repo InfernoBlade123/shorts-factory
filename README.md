@@ -1,15 +1,15 @@
 # Shorts Factory
 
-Automatic animated story shorts for **YouTube Shorts, TikTok and Instagram Reels**:
-blocky 3D characters, AI voices, captions and music. Claude Pro writes the episodes.
-Everything else is free and runs on GitHub, with your computer off.
+Automatic 2-minute narrated story videos for **YouTube Shorts, TikTok and Instagram Reels**:
+blocky 3D toy characters in a small 3D town, one AI narrator, one-word captions, sound effects and a
+music bed. Claude Pro writes the stories. Everything else is free and runs on GitHub, with your computer off.
 
 ```
  you + Claude            GitHub (free, automatic)
  ─────────────           ───────────────────────────────────────────────────────────────
  /write-episodes  ──►  episodes/queue/*.json ──► Produce videos ──► "renders" release page
- (weekly, approve)                                (voices, animation,       │  <id>.mp4 + <id>.txt
-                                                   captions, music)         ▼
+ (story + beats,                                  (narration, ~100 shots,   │  <id>.mp4 + <id>.txt
+  you approve)                                     3D render, sound)        ▼
                                                                   Publish (a few times a day)
                                                                   ├─► YouTube Shorts
                                                                   ├─► TikTok (draft or direct)
@@ -17,9 +17,10 @@ Everything else is free and runs on GitHub, with your computer off.
 ```
 
 ## Your weekly routine (≈10–15 min)
-1. Open Claude Code in this repo and type **`/write-episodes`** (or "write 14 episodes").
+1. Open Claude Code in this repo and type **`/write-episodes`** (or "write 5 episodes").
+   Claude pitches titles, you pick, Claude writes each story and its beat list.
 2. Read the table Claude shows you. Ask for changes, then say "approved".
-3. Claude commits and pushes. GitHub renders the videos (≈5 min per video).
+3. Claude commits and pushes. GitHub renders the videos (see "Render time" below).
 4. **Stage 1** (until the platforms approve your apps): open the repo's **Releases → renders**
    page and download each `.mp4`, plus its `.txt` (titles and captions to paste). Schedule
    them for free in YouTube Studio, TikTok's scheduler and Meta Business Suite.
@@ -29,7 +30,7 @@ Everything else is free and runs on GitHub, with your computer off.
 | Thing | Cost | Limit that matters |
 |---|---|---|
 | Claude Pro | your subscription | writing only; a weekly batch is a small part of your usage |
-| GitHub + Actions | free | 2,000 min/month on a private repo (≈ 300+ videos); unlimited if public |
+| GitHub + Actions | free | **unlimited on a public repo**; a private repo's 2,000 min/month is only a few 2-minute videos |
 | Voices (Kokoro), Remotion, ffmpeg | free | Remotion is free for individuals and teams of ≤3 |
 | YouTube / TikTok / Instagram APIs | free | approvals described below |
 
@@ -38,10 +39,14 @@ Everything else is free and runs on GitHub, with your computer off.
 ## One-time setup
 
 ### 1. Put this project on GitHub
-1. Create a **private** GitHub repository and push this folder to it.
+1. The repository must be **public** so GitHub Actions minutes are free and unlimited (a 2-minute 3D
+   video takes a long time to render on GitHub's free machines). Nothing secret is stored in it:
+   passwords and tokens live in GitHub **Secrets**, which stay private on a public repo.
+   Note: anyone can then see the stories and download finished videos from the Releases page.
 2. Repo **Settings → Actions → General → Workflow permissions → "Read and write permissions"** → Save.
-3. Push any change under `episodes/queue/`, or run **Actions → Produce videos → Run workflow**.
-   The first video appears under **Releases → renders**. This is Stage 1, and it already works.
+3. Test: **Actions → Produce videos → Run workflow**, tick **demo**, Run. When it finishes, the demo video
+   is a download at the bottom of that run's page. Real episodes appear under **Releases → renders**.
+   This is Stage 1, and it already works.
 
 ### 2. YouTube (Stage 2)
 1. [Google Cloud console](https://console.cloud.google.com/): new project → **APIs & Services → Library →
@@ -74,10 +79,9 @@ Everything else is free and runs on GitHub, with your computer off.
    This gives a long-lived token (60 days; refreshed automatically on every run).
 3. Add secret `IG_ACCESS_TOKEN` (and optionally `IG_USER_ID`; default "me").
    Posting to your own account works in development mode, with no app review.
-4. Instagram downloads the video from a **public link**. Create a second, **public**, empty repo
-   (e.g. `shorts-media`). Set repo variable `MEDIA_REPO` = `yourname/shorts-media`
-   (**Settings → Secrets and variables → Actions → Variables**). Each video is placed there for a
-   minute and deleted after posting.
+4. Instagram downloads the video from a **public link**. Since this repo is public, set repo variable
+   `MEDIA_REPO` = `yourname/shorts-factory` (this repo) (**Settings → Secrets and variables → Actions →
+   Variables**). Each video is placed on its "ig-media" release for a minute and deleted after posting.
 5. Create a fine-grained token (GitHub **Settings → Developer settings → Fine-grained tokens**) with
    access to both repos: **Contents: read & write** and **Secrets: read & write**. Save it as secret
    `BOT_PAT`. It also lets the robot save refreshed TikTok and Instagram tokens.
@@ -90,28 +94,49 @@ Test with **Actions → Publish → Run workflow** and tick "Dry run", then once
 ---
 
 ## Changing the look
-- Characters' colours, hair and voices: `show/characters.json`. Voice list: af_heart, af_bella,
-  af_nicole, am_adam, am_puck, am_onyx, am_michael, bf_emma, bm_george, and more.
-- Rules for stories: `show/bible.md`.
-- 3D models, sets, camera, captions: `renderer/src/`. Preview live:
-  `python -m pipeline.make_episode episodes/queue/<id>.json --props-only`, then
-  `cd renderer && npx remotion studio --props=../out/<id>/props.json`.
-- Music: drop royalty-free tracks (e.g. YouTube Audio Library) into `assets/music/<mood>/`
-  (`chill`, `funny`, `tense`, `sad`). Without them, a generated background track is used.
+- How stories are written: `show/bible.md` and `.claude/skills/write-episodes/SKILL.md`.
+- Narrator voice and speed: `show/show.json` (`voice`, `speed`), or per episode (`"voice"`).
+  Voices: am_puck (default), af_heart, af_bella, af_nicole, am_adam, am_michael, am_onyx, bf_emma,
+  bm_george, and more.
+- Characters: `show/cast.json` is a library; each episode carries its own `cast`.
+- How beats become shots (camera, cuts, crowds, sounds): `pipeline/director.py`.
+- The 3D engine (characters, faces, sets, lighting, effects, captions): `engine/src/`.
+- Sound effects: `engine/sfx/` (see `engine/sfx/usage.md`). Rain, fire, thunder, splash, pop, drip and hiss
+  sounds are used automatically when their files are there (e.g. `engine/sfx/rain_heavy.wav`).
+- Music: by default a soft generated pad. To use your own royalty-free tracks, put them in
+  `assets/music/<mood>/` (`chill`, `funny`, `tense`, `sad`) and set `"music": "<mood>"` in an episode.
+
+## Preview before the long render
+`python -m pipeline.make_episode episodes/queue/<id>.json --board` renders one still per shot as a
+contact sheet, `out/<id>/board.jpg`, in a few minutes. Claude uses it to check staging.
+
+## Render time
+GitHub's free machines have no graphics card, so every frame is drawn in software. Measured times are in
+the notes of the first runs; plan on roughly an hour per 2-minute video. The workflow allows almost
+6 hours per run and renders queued episodes one after another.
 
 ## Run it on your own computer (optional)
 Needs Python 3.11+, Node 22, ffmpeg.
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
 mkdir -p .models && cd .models && curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx && curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin && cd ..
-cd renderer && npm ci && cd ..
-python -m pipeline.make_episode episodes/queue/ep001-the-hat.json     # → out/ep001-the-hat.mp4
+cd engine && npm ci && npx remotion browser ensure && cd ..
+python -m pipeline.make_episode tests/fixtures/ep900-demo-spark.json     # → out/ep900-demo-spark.mp4
 ```
+Optional, for exact word timing: `pip install faster-whisper` and set `ALIGN=whisper`.
+
+## Credits
+- 3D engine, captions and sound pack: from the "blocky-3d-story-video" skill supplied by the owner.
+  The 18 sounds marked as the owner's pack in `engine/sfx/usage.md` are the owner's own.
+- `crowd_cheer.wav`, `crowd_panic.wav`: CC0 recordings from freesound.org (see `engine/sfx/credits.json`).
+- Poppins Bold font: SIL Open Font License (`engine/public/fonts/OFL-Poppins.txt`).
+- Narration: Kokoro TTS (Apache 2.0).
 
 ## When something breaks
 GitHub emails you when a workflow fails. Open **Actions**, click the red run, and read the last lines.
 - `missing secret …`: add that secret.
 - `YouTube error 403 … quota`: the daily API quota is used up; it resets at midnight Pacific.
 - `Instagram processing failed`: usually a video Instagram couldn't fetch. Check `MEDIA_REPO` is public.
-- `… is over the 60 s limit`: shorten that episode's lines.
+- `… runs N s, over the 175 s limit`: shorten that story (YouTube Shorts allow up to 3 minutes).
+- `beat N: …`: an episode file names a place, person or word that doesn't exist; fix the file.
 - Platform tokens expired: re-run the matching `scripts/*_auth.py` and update the secret.

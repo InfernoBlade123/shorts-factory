@@ -1,24 +1,31 @@
 # Shorts Factory — notes for Claude
 
-Animated story shorts (blocky 3D characters) → YouTube Shorts, TikTok, Instagram Reels.
+Narrated 2-minute "world stories" with blocky 3D toy characters → YouTube Shorts, TikTok, Instagram Reels.
 Owner's audience: older teens / young adults (~19). Uploads are NOT made for kids.
 
 ## Your job here
 Mostly **writing episodes**: use the `/write-episodes` skill. Never commit episodes the owner
-hasn't approved. Code changes: run `python -m pytest -q` and `cd renderer && npx tsc --noEmit`.
+hasn't approved. Code changes: run `python -m pytest -q` and `cd engine && npx tsc --noEmit`.
+If you change the director's vocabulary, run `python -m pipeline.schema_gen`.
 
 ## Map
-- `show/` — bible.md (story rules), characters.json (look + Kokoro voice), story-so-far.md
-- `schema/episode.schema.json` — the episode format; `python -m pipeline.validate` checks files
-- `pipeline/` — voice.py (Kokoro TTS) → timeline.py (frames, word timings, mouth) → mix.py/music.py
-  → make_episode.py (calls Remotion, ffmpeg) ; produce.py (render all new → GitHub release)
+- `show/` — bible.md (story rules, the 12 parts), cast.json (character library), show.json (voice,
+  speed, length cap), used-ideas.md (premises already used)
+- `schema/episode.schema.json` — the episode format (generated); `python -m pipeline.validate` checks files.
+  Working example: `tests/fixtures/ep900-demo-spark.json`
+- `pipeline/` — narrate.py (Kokoro, per sentence, word times) → align.py (optional whisper) →
+  director.py (beats → engine story.json: cuts, cameras, actors, crowds, fx, sounds; dressing.py props)
+  → make_episode.py (engine build-video.ts, mix_audio.py, Remotion render 720×1280, ffmpeg upscale
+  1080×1920 + loudness; `--board` = storyboard sheet) ; produce.py (render all new → GitHub release)
+- `engine/` — the 3D engine (Three.js in Remotion): src/engine (avatars, faces, clips, sets, looks, vfx,
+  camera), src/remotion (Final, Captions), scripts/ (build-video, mix_audio, align, storyboard,
+  script_check), sfx/ (sound library + usage.md)
 - `pipeline/publish/` — youtube.py, tiktok.py, instagram.py, schedule.py, run.py, media_host.py
-- `renderer/` — Remotion + react-three-fiber. scene/Character.tsx, Sets.tsx, CameraRig.tsx, poses.ts;
-  Captions.tsx, Overlays.tsx. Preview: `npx remotion studio --props=../out/<id>/props.json`
-- `.github/workflows/` — produce.yml (render on push), publish.yml (post at slots), tests.yml
+- `.github/workflows/` — produce.yml (render on push; "demo" input), publish.yml (post at slots), tests.yml
 - `config/publish.json` — which platforms are on, timezone, slots; `state/posted.json` — what's posted
 
 ## Rules
-- No credentials in the repo; GitHub secrets only. Never print token values.
-- No "Roblox" name/logo/assets, no real brands, no copyrighted music.
-- Max 60 s per episode; 1080×1920 @ 30 fps.
+- No credentials in the repo; GitHub secrets only. Never print token values. The repo is public.
+- No "Roblox" name/logo/assets, no real brands, no copyrighted music, no wording copied from the
+  reference scripts (engine/scripts/script_check.py).
+- Max 175 s per episode (YouTube Shorts allow 3 min); aim for 120–140 s. 1080×1920 @ 30 fps.

@@ -1,31 +1,60 @@
 ---
 name: write-episodes
-description: Write the next batch of short-video episodes for the show (default 7) as episode JSON files in episodes/queue, following show/bible.md, then validate them and ask the owner to approve before committing. Use when the owner says "write episodes", "next batch", "/write-episodes", or asks for new shorts/scripts.
+description: Write the next batch of narrated 2-minute "world story" episodes (default 3) as episode JSON files in episodes/queue, following show/bible.md, then validate them and ask the owner to approve before committing. Use when the owner says "write episodes", "next batch", "/write-episodes", or asks for new shorts/stories/scripts.
 ---
 
 # Write episodes
 
-You are the writer's room for this show. You write episodes; code does everything else.
+You are the writers' room. You write the story and a short beat list; code does everything else
+(voice, word timing, about 70 to 100 camera shots, sound, render, posting).
 
 ## Before writing
-1. Read `show/bible.md` (rules, audience, cast), `show/characters.json` (valid cast ids),
-   `show/story-so-far.md` (continuity), and the 5 newest files in `episodes/queue/`.
-2. Read `schema/episode.schema.json` — every field you write must fit it exactly.
-3. Count: how many to write = the number the owner asked for, else 7.
-4. Next id = highest existing `epNNN` + 1, zero-padded to 3 digits, plus a short
-   kebab-case slug: `ep002-fake-friend`. File name = `<id>.json`.
+1. Read `show/bible.md` (format, the 12 parts, rules, what the 3D world can show), `show/used-ideas.md`
+   (never repeat a premise), `show/cast.json` (character library) and `schema/episode.schema.json`.
+2. Look at `tests/fixtures/ep900-demo-spark.json`: a complete, working example of the format.
+3. How many: the number the owner asked for, else 3.
+4. Next id = highest `epNNN` in `episodes/queue/` and `show/used-ideas.md` + 1, three digits, plus a short
+   kebab-case slug: `ep002-the-quiet-bell`. File name = `<id>.json`.
 
-## Writing
-- Follow every rule in the bible. Hook first, twist last, 6–12 short lines, ≤ 120 words.
-- Vary sets, music moods, cast combinations and story types across the batch.
-- Ideas that work for this audience: money mistakes, fake friends, school/work drama,
-  awkward texts, someone getting caught, "rich vs broke", small revenge, misunderstandings.
-- Don't repeat a premise from story-so-far.
+## Step 1: pitch first (cheap)
+Offer 6 to 10 titles, each with a one-line premise and its reframe (the twist). Let the owner pick.
+If the owner already said "just write them", pick the strongest yourself.
 
-## After writing
-1. Run `python -m pipeline.validate episodes/queue/<new files>` and fix every error.
-2. Append one line per episode to `show/story-so-far.md`.
-3. Show the owner a table: id · title · hook · one-line plot · twist. Ask for approval
-   or changes. **Do not commit until they approve.**
-4. On approval: `git add episodes/queue show/story-so-far.md`, commit
-   "Add episodes epNNN–epMMM", push. Pushing starts the video render automatically.
+## Step 2: write the script
+Write the whole story as plain text first (370 to 435 words), following the 12 parts and the voice rules.
+Check it reads aloud well: short sentences, sound words as their own sentence, names spelled simply.
+
+## Step 3: turn it into beats
+Split the script into about 30 to 40 beats. A beat is one to three sentences that happen in one place with
+the same people. Joining every beat's `say` with spaces must give back the script exactly.
+For each beat choose:
+- `at`: a place key. Define 4 to 8 places at the top (`set` + `time`). Follow the light arc:
+  day for the world, dusk for the turn, night or rain for the disaster, golden for the coda.
+- `shot`: `wide` (places, groups), `medium` (default), `close` (reactions, punchlines), `reveal`
+  (a pull-back for a big moment), `group` (2 to 4 people), `walk` / `run` (someone travelling),
+  `empty` (a place with nobody, crowds only).
+- `who`: cast keys, subject first. `face` for the subject, `others` for the rest. `talk: true` only when
+  the subject says this line out loud.
+- optional `gesture`, `crowd` (mood), `fx`, `sound` (`hit`, `whoosh`, `riser` before a big moment,
+  `transition`, `clock_tick`, `money` …: see `engine/sfx/usage.md`), `whip: true` for a fast arrival.
+- `events`: things that happen ON a word of the beat: a face change, a gesture, a camera shake, a sound
+  (`"pop"` picks a varied pop), a cloud or hand flame popping in or going out.
+- `/` inside `say` forces an extra cut there (use it before a punchline or a sound word).
+The director already cuts on every sentence, keeps faces moving, adds pops on face changes, whooshes on
+whips, rain/fire/crowd sounds, and set dressing. Don't over-specify.
+
+## Step 4: check
+1. `python -m pipeline.validate episodes/queue/<new files>` and fix every error. It prints the word count
+   and estimated length; aim for 120 to 140 s.
+2. Optional but useful: `python -m pipeline.make_episode episodes/queue/<id>.json --board` renders one
+   still per shot to `out/<id>/board.jpg`. Look at it and fix staging (faces hidden, empty frames).
+3. `python engine/scripts/script_check.py out/<id>/script.txt` (after a board or render) checks the shape
+   and that no five-word run is copied from the reference scripts.
+
+## Step 5: approval
+Show the owner a table: id · title · premise · reframe · last line · words · est. length.
+Ask for approval or changes. **Do not commit until they approve.**
+On approval: add one line per episode to `show/used-ideas.md`, then
+`git add episodes/queue show/used-ideas.md`, commit "Add episodes epNNN–epMMM", push to main.
+Pushing starts the render on GitHub automatically; videos appear on the "renders" release page and
+post at the scheduled times.

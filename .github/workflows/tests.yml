@@ -3,7 +3,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths: ["pipeline/**", "tests/**", "schema/**", "renderer/src/**"]
+    paths: ["pipeline/**", "tests/**", "schema/**", "show/**", "engine/src/**", "engine/scripts/**", "episodes/**"]
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -12,8 +12,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v4
-        with: {node-version: "22", cache: npm, cache-dependency-path: renderer/package-lock.json}
+        with: {node-version: "22", cache: npm, cache-dependency-path: engine/package-lock.json}
       - run: pip install -r requirements.txt
+      - run: cd engine && npm ci && npx tsc --noEmit
       - run: python -m pytest -q
       - run: python -m pipeline.validate
-      - run: cd renderer && npm ci && npx tsc --noEmit
+      - run: cd engine && npx tsx scripts/validate.ts ../show/cast.json

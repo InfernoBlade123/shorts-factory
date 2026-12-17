@@ -1,0 +1,611 @@
+{
+ "id": "ep900-demo-spark",
+ "title": "Every Kid Gets A Flame 🔥",
+ "names": [
+  "Brin",
+  "Grandma",
+  "Matchstick"
+ ],
+ "loud": [
+  "Pop"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2356c8",
+     "strip": "#f4f2ee",
+     "trim": "#f2c230"
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "brin": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "sidePart",
+    "color": "#e8c060"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c8382c"
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "girl": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#8a3a22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#2f8f83",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#2f8f83",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "storm": {
+   "set": "fireStreet",
+   "time": "rain"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "rain"
+  },
+  "night": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, on your tenth birthday, a flame appears in your hand.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "girl"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "You see, it's different for everyone.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Some kids get a torch. Some kids get a campfire.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "girl",
+    "baker"
+   ],
+   "face": "happyArcs",
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "Brin from next door got a flame so big, he has to sleep outside.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "brin"
+   ],
+   "face": "smug",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "outside",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / Never let it go out.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "gesture": "handUpQuick",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "If it goes out, it never comes back.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "But here's the weird part. Every winter, the old flames in town get a little smaller. Nobody knows why.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [
+    "grandma"
+   ],
+   "face": "worried",
+   "fx": [
+    "handflame"
+   ],
+   "whip": true
+  },
+  {
+   "say": "Me? I got a spark. A tiny one.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "spark"
+   ],
+   "events": [
+    {
+     "word": "tiny",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "It's about the size of a pea. It can light one birthday candle. Slowly.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "spark"
+   ]
+  },
+  {
+   "say": "And it never goes out. Not in the wind. Not even in the bath.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "spark"
+   ]
+  },
+  {
+   "say": "Brin calls me Matchstick.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "brin",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "deadpan",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Now everyone calls me Matchstick.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "everyone",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. Big fires are hungry. Small fires are patient.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the rain.",
+   "at": "storm",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "sound": "riser"
+  },
+  {
+   "say": "It rained for nine days straight.",
+   "at": "storm",
+   "shot": "empty",
+   "crowd": "worried"
+  },
+  {
+   "say": "The torches hissed. / The campfires sputtered.",
+   "at": "storm",
+   "shot": "group",
+   "who": [
+    "girl",
+    "baker"
+   ],
+   "face": "worried",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "hissed",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Brin stood in the square and roared his flame as big as a house.",
+   "at": "square",
+   "shot": "reveal",
+   "who": [
+    "brin"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "roared",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "The rain put it out in one breath.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "brin"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "out",
+     "shake": "impact",
+     "face": "scream",
+     "fx": "flameout"
+    }
+   ],
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "One by one, every flame in town went dark.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "People were crying in the street. No light. No heat. No dinner.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "baker",
+    "girl",
+    "grandma"
+   ],
+   "face": "worried",
+   "crowd": "panic",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "That's when I understood what Grandma meant.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain",
+    "spark"
+   ],
+   "sound": "hit"
+  },
+  {
+   "say": "Big fires are hungry. The rain was starving them.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain",
+    "spark"
+   ]
+  },
+  {
+   "say": "But my spark never needed anything.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "rain",
+    "spark"
+   ]
+  },
+  {
+   "say": "I walked into the square.",
+   "at": "square",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "stunned"
+  },
+  {
+   "say": "I held up my hand. The spark was still there. Tiny. Stubborn. Glowing.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "spark"
+   ],
+   "sound": "riser"
+  },
+  {
+   "say": "I touched it to Brin's hand first. / Pop. / A little flame.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "me",
+    "brin"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "events": [
+    {
+     "word": "pop",
+     "who": "brin",
+     "face": "bigHappy",
+     "sound": "pop",
+     "fx": "flame"
+    }
+   ],
+   "fx": [
+    "spark"
+   ]
+  },
+  {
+   "say": "Then the baker. Then the girl from the bakery. Hand to hand, all the way down the street.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "baker",
+    "girl",
+    "brin"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "rain",
+    "handflames"
+   ],
+   "crowd": "stunned"
+  },
+  {
+   "say": "A thousand tiny flames in the rain.",
+   "at": "night",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "crowd": "cheer",
+   "fx": [
+    "rain",
+    "embers"
+   ]
+  },
+  {
+   "say": "Nobody said anything. Then Brin gave me his umbrella.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "brin",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "umbrella",
+     "who": "me",
+     "face": "bigHappy"
+    }
+   ]
+  },
+  {
+   "say": "Now every winter, the whole town lines up at my door.",
+   "at": "after",
+   "shot": "wide",
+   "who": [
+    "me",
+    "grandma"
+   ],
+   "face": "happyArcs",
+   "crowd": "calm"
+  },
+  {
+   "say": "Brin still calls me Matchstick.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "brin"
+   ],
+   "face": "smug",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "But now he says it like a compliment.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "spark"
+   ],
+   "events": [
+    {
+     "word": "compliment",
+     "face": "bigHappy"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime"
+ ],
+ "posts": {
+  "youtube_title": "Every Kid Gets A Flame 🔥 #shorts",
+  "description": "In this world, every kid gets a flame on their tenth birthday. Mine was a spark."
+ }
+}
