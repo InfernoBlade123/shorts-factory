@@ -110,6 +110,13 @@ Test with **Actions → Publish → Run workflow** and tick "Dry run", then once
 `python -m pipeline.make_episode episodes/queue/<id>.json --board` renders one still per shot as a
 contact sheet, `out/<id>/board.jpg`, in a few minutes. Claude uses it to check staging.
 
+## Specialist agents
+Five Claude subagents check and research around the pipeline (they never replace it): `trend-scout`
+(monthly trend research, can use vidIQ), `story-critic` and `packaging-expert` (every batch, before you
+approve), `video-inspector` (checks a storyboard or video), `analytics-analyst` (monthly review). They run
+only when a step calls for them or you ask, e.g. "inspect ep004 with video-inspector". The full flow, costs
+and approval gates are in `AGENT_WORKFLOW.md`.
+
 ## Render time
 GitHub's free machines have no graphics card, so every frame is drawn in software. The episode maker splits
 the video into one frame range per CPU core, renders each range in its own browser, and joins the pieces.

@@ -55,8 +55,12 @@ whips, rain/fire/crowd sounds, and set dressing. Don't over-specify.
 3. `python engine/scripts/script_check.py out/<id>/script.txt` (after a board or render) checks the shape
    and that no five-word run is copied from the reference scripts.
 
+4. Reviews (see `AGENT_WORKFLOW.md`, phase B-C): run the `story-critic` and `packaging-expert` subagents
+   in parallel on the new files, apply the fixes you agree with, re-validate. Skip only if the owner
+   said to save usage.
+
 ## Step 5: approval
-Show the owner a table: id · title · premise · reframe · last line · words · est. length.
+Show the owner a table: id · title · premise · reframe · last line · words · est. length · critic verdict.
 Ask for approval or changes. **Do not commit until they approve.**
 On approval: add one line per episode to `show/used-ideas.md`, then
 `git add episodes/queue show/used-ideas.md`, commit "Add episodes epNNN–epMMM", push to main.

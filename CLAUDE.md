@@ -4,7 +4,9 @@ Narrated 2-minute "world stories" with blocky 3D toy characters → YouTube Shor
 Owner's audience: older teens / young adults (~19). Uploads are NOT made for kids.
 
 ## Your job here
-Mostly **writing episodes**: use the `/write-episodes` skill. Never commit episodes the owner
+Mostly **writing episodes**: use the `/write-episodes` skill. Specialist subagents (`.claude/agents/`:
+trend-scout, story-critic, packaging-expert, video-inspector, analytics-analyst) run only at the steps in
+`AGENT_WORKFLOW.md` or when the owner asks; vidIQ calls that cost credits need the owner's budget first. Never commit episodes the owner
 hasn't approved. Code changes: run `python -m pytest -q` and `cd engine && npx tsc --noEmit`.
 If you change the director's vocabulary, run `python -m pipeline.schema_gen`.
 
