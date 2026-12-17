@@ -7,9 +7,11 @@ Use --board to stop after the shots and render one still per shot (a storyboard)
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import soundfile as sf
@@ -47,15 +49,76 @@ def loudnorm_filter(wav: Path, target: float = -14.0) -> str:
 os.environ.setdefault("REMOTION_AO_SCALE", "0.5")
 
 
-def remotion_flags() -> list[str]:
+def remotion_flags(concurrency: int | None = None) -> list[str]:
     flags = ["--timeout=900000"]  # a motion-blurred frame is drawn 8 times; software GL can take minutes
     if os.environ.get("REMOTION_BROWSER"):
         flags.append(f"--browser-executable={os.environ['REMOTION_BROWSER']}")
     if os.environ.get("REMOTION_GL"):
         flags.append(f"--gl={os.environ['REMOTION_GL']}")
-    # software GL is CPU-bound: one browser tab per core (GitHub gives private repos 2 cores, public ones 4)
-    flags.append(f"--concurrency={os.environ.get('REMOTION_CONCURRENCY') or os.cpu_count() or 2}")
+    flags.append(f"--concurrency={concurrency or os.environ.get('REMOTION_CONCURRENCY') or os.cpu_count() or 2}")
     return flags
+
+
+def frame_count(project: Path) -> int:
+    final = json.loads((project / "final.json").read_text(encoding="utf-8"))
+    return sum(s["frames"] for s in final["shots"]["shots"])
+
+
+def _rendered(log: Path) -> int:
+    hits = re.findall(r"Rendered (\d+)/\d+", log.read_text(errors="replace")) if log.exists() else []
+    return int(hits[-1]) if hits else 0
+
+
+def render_video(project: Path, video: Path, work: Path) -> None:
+    """One browser draws every frame in a single software-GPU process, which keeps about one core busy however many
+    tabs it opens. So the frames are split into one range per core, each range is rendered by its own browser,
+    and the pieces are joined without re-encoding. RENDER_PARTS overrides the number of pieces."""
+    total = frame_count(project)
+    n = int(os.environ.get("RENDER_PARTS") or os.cpu_count() or 2)
+    n = max(1, min(n, total // 150))
+    bundle = work / "bundle"
+    shutil.rmtree(bundle, ignore_errors=True)
+    run(["npx", "remotion", "bundle", "src/index.ts", "--out-dir", str(bundle)], cwd=ENGINE)
+    edges = [round(total * k / n) for k in range(n + 1)]
+    jobs = []
+    for k in range(n):
+        out, log = work / f"part{k}.mp4", work / f"part{k}.log"
+        cmd = ["npx", "remotion", "render", str(bundle), "Final", str(out), f"--props=projects/{project.name}/final.json",
+               f"--frames={edges[k]}-{edges[k + 1] - 1}", "--muted", "--crf=16", *remotion_flags(1)]
+        if k == 0:
+            print("  $", " ".join(cmd), f"  (and {n - 1} more ranges in parallel)" if n > 1 else "", flush=True)
+        with open(log, "w") as fh:
+            jobs.append((subprocess.Popen(cmd, cwd=ENGINE, stdout=fh, stderr=subprocess.STDOUT), log, out))
+    start, last = time.time(), 0.0
+    while any(p.poll() is None for p, _, _ in jobs):
+        failed = [(p, log) for p, log, _ in jobs if p.poll() not in (None, 0)]
+        if failed:
+            for p, _, _ in jobs:
+                p.kill()
+            p, log = failed[0]
+            print("\n".join(log.read_text(errors="replace").replace("\r", "\n").splitlines()[-40:]), flush=True)
+            raise subprocess.CalledProcessError(p.returncode, p.args)
+        if time.time() - last >= 120:
+            last = time.time()
+            done = sum(_rendered(log) for _, log, _ in jobs)
+            print(f"  rendered {done}/{total} frames in {(last - start) / 60:.0f} min", flush=True)
+        time.sleep(5)
+    for p, log, _ in jobs:
+        if p.returncode:
+            print("\n".join(log.read_text(errors="replace").replace("\r", "\n").splitlines()[-40:]), flush=True)
+            raise subprocess.CalledProcessError(p.returncode, p.args)
+    print(f"  rendered {total} frames in {(time.time() - start) / 60:.1f} min ({n} browsers)", flush=True)
+    listing = work / "parts.txt"
+    listing.write_text("".join(f"file '{out.name}'\n" for _, _, out in jobs), encoding="utf-8")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(video)])
+    got = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
+                          "stream=nb_read_packets", "-of", "csv=p=0", str(video)], capture_output=True, text=True)
+    if got.stdout.strip() != str(total):
+        raise RuntimeError(f"joined video has {got.stdout.strip()} frames, expected {total}")
+    for _, log, out in jobs:
+        out.unlink()
+        log.unlink()
+    shutil.rmtree(bundle, ignore_errors=True)
 
 
 def prepare(path: Path) -> tuple[dict, Path, Path]:
@@ -125,8 +188,7 @@ def make(path: Path) -> Path:
 
     print("[5/6] 3D render", flush=True)
     video = work / "video.mp4"
-    run(["npx", "remotion", "render", "src/index.ts", "Final", str(video), f"--props=projects/{ep['id']}/final.json",
-         "--crf=16", *remotion_flags()], cwd=ENGINE)
+    render_video(project, video, work)
 
     print("[6/6] upscale to 1080x1920 + loudness", flush=True)
     final = OUT / f"{ep['id']}.mp4"
