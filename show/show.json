@@ -1,5 +1,6 @@
 {
-  "voice": "am_puck",
+  "voice": "af_heart",
+  "voices": ["am_fenrir", "af_heart", "af_bella"],
   "speed": 1.0,
   "max_seconds": 175,
   "music_bed_db": 7,

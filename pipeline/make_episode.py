@@ -5,6 +5,7 @@ Steps: check → narration (Kokoro) → word times → shots (auto-director) →
 Use --board to stop after the shots and render one still per shot (a storyboard) instead of the video.
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -138,6 +139,14 @@ RECORDING_CLEANUP = "highpass=f=70,afftdn=nf=-28,silenceremove=start_periods=1:s
 RECORDING_TYPES = (".wav", ".m4a", ".mp3", ".flac", ".ogg")
 
 
+def pick_voice(ep: dict, show: dict) -> str:
+    """the episode's own "voice", else one from show.json "voices" (the same one every time for an episode id)"""
+    if ep.get("voice"):
+        return ep["voice"]
+    pool = show.get("voices") or [show["voice"]]
+    return pool[int(hashlib.sha1(ep["id"].encode()).hexdigest(), 16) % len(pool)]
+
+
 def recording_for(episode_id: str, folder: Path = RECORDINGS) -> Path | None:
     """the owner's own narration for this episode, if they recorded one (episodes/voice/<id>.<ext>)"""
     return next((folder / f"{episode_id}{ext}" for ext in RECORDING_TYPES if (folder / f"{episode_id}{ext}").exists()), None)
@@ -164,7 +173,7 @@ def prepare(path: Path) -> tuple[dict, Path, Path]:
         print("[2/6] word times", flush=True)
         words, source = align.from_recording(wav, script, work), "whisper (recording)"
     else:
-        voice, speed = ep.get("voice", show["voice"]), ep.get("speed", show["speed"])
+        voice, speed = pick_voice(ep, show), ep.get("speed", show["speed"])
         print(f"[1/6] narration for {ep['id']} ({voice} at {speed}x)", flush=True)
         audio, words = narrate(script, voice, speed)
         sf.write(wav, audio, SR)

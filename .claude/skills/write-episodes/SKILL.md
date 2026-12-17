@@ -23,6 +23,11 @@ You are the writers' room. You write the story and a short beat list; code does 
 Offer 6 to 10 titles, each with a one-line premise and its reframe (the twist). Let the owner pick.
 If the owner already said "just write them", pick the strongest yourself.
 
+## Narrator voice
+Set the episode's `"voice"` to one of `show/show.json` `"voices"` that fits the narrator kid
+(`am_fenrir` for a boy; `af_heart` or `af_bella` for a girl), and make the narrator's cast look match.
+Rotate across a batch so the feed doesn't sound the same every day. No `"voice"` = picked from the pool.
+
 ## Step 2: write the script
 Write the whole story as plain text first (370 to 435 words for `2min`; other presets: their `words`
 band), following the 12 parts and the voice rules.

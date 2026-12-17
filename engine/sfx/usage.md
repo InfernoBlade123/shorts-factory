@@ -34,26 +34,25 @@ How to place them:
 - **`clock_tick`, `loading_soft`, `loading_anim`** run under waiting, counting or building moments; keep them a few dB down (`gain` -4).
 - Keep the rain, fire and crowd layers as they are; these sounds are added on top, never instead.
 
-## The story-world set
-| Sound | Length | Kind | Source title |
+## The story-world set (CC0 recordings and code-made sounds; sources in `credits.json`)
+| Sound | Length | Kind | What it is |
 |---|---|---|---|
-| `pop` | 0.5 s | single event | cartoon poppyup appearances -0003.aiff |
-| `drip` | 0.47 s | single event | Water_drop_9.wav |
-| `thunder` | 4.0 s | single event | Thunder Clap |
-| `splash` | 2.0 s | single event | Water splash, emptying a bucket 1 |
-| `rain_light` | 30.0 s | background layer (give it `dur`) | Light rain falling at night in Hawaii |
-| `rain_heavy` | 30.0 s | background layer (give it `dur`) | Heavy rain_clear recording |
-| `fire` | 30.0 s | background layer (give it `dur`) | fire crackles |
-| `crowd_panic` | 11.73 s | background layer (give it `dur`) | Crowd Screaming |
-| `crowd_cheer` | 5.13 s | background layer (give it `dur`) | Short Crowd Cheer 2.flac |
-| `hiss` | 3.0 s | single event | Steam.wav |
+| `pop` | 0.06 s | single event | a short bright pop |
+| `drip` | 1.4 s | single event | water dripping into a basin: plink, plink |
+| `thunder` | 3.8 s | single event | a thunderclap with a rolling rumble |
+| `splash` | 0.7 s | single event | something dropping into water |
+| `hiss` | 1.8 s | single event | steam hiss (made in code) |
+| `hit` | 1.3 s | single event | a deep, rounded boom; replaces the synthesised impact thump |
+| `whoosh` | 0.5 s | single event | a balanced swish; replaces the synthesised whoosh |
+| `ding` | 1.0 s | single event | two bells rising: a realisation, a right answer |
+| `heartbeat` | 2.1 s | single event | two slow heartbeats (made in code), under the tensest line |
+| `rain_heavy` | 25 s | background layer (give it `dur`) | heavy rain; added by the director when rain is on screen |
+| `rain_light` | 35 s | background layer | light night rain; added under places with `"time": "rain"` |
+| `fire` | 38 s | background layer | campfire crackle; added when flames are on screen |
+| `amb_day` | 40 s | background layer | birds in a forest by day; added very low under day and golden shots |
+| `amb_night` | 40 s | background layer | frogs and crickets; added very low under dusk and night shots |
+| `crowd_panic` | 11.7 s | background layer | crowd screaming |
+| `crowd_cheer` | 5.1 s | background layer | short crowd cheer |
 
-## Optional slots (used as soon as a file with this name is in `engine/sfx/`; see `docs/audio.md`)
-| Sound | Kind | Where it plays |
-|---|---|---|
-| `amb_day` | background layer, added by the director | every day / golden shot, very low |
-| `amb_night` | background layer, added by the director | every dusk / night shot, very low |
-| `hit` | single event | replaces the synthesised impact thump |
-| `whoosh` | single event | replaces the synthesised whoosh |
-| `ding`, `gasp_crowd`, `record_scratch`, `heartbeat` | single events | only where a beat or event names them (`"sound": "ding"`) |
-Only name a sound in an episode if its file exists here; a missing file is skipped silently.
+Still missing (only name them once the file is here): `gasp_crowd`, `record_scratch`.
+A missing file is skipped silently.

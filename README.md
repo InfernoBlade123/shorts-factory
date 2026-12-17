@@ -98,8 +98,8 @@ Test with **Actions → Publish → Run workflow** and tick "Dry run", then once
 - Episode length: `show/show.json` `"length"` (`short` 30–45 s, `1min`, `2min`, `3min`), or per episode.
   Other kinds of video (the cinematic explainer format): `docs/formats.md`.
 - Narrator voice and speed: `show/show.json` (`voice`, `speed`), or per episode (`"voice"`).
-  Voices: am_puck (default), af_heart, af_bella, af_nicole, am_adam, am_michael, am_onyx, bf_emma,
-  bm_george, and more. **Your own voice:** save a recording as `episodes/voice/<episode id>.m4a`.
+  The show uses three (`"voices"`): am_fenrir (boy narrators), af_heart and af_bella (girl narrators);
+  others: am_puck, am_michael, am_onyx, bm_george, bf_emma, and more. **Your own voice:** save a recording as `episodes/voice/<episode id>.m4a`.
 - Audio options, mix settings and the list of sound files worth adding: `docs/audio.md`.
 - Characters: `show/cast.json` is a library; each episode carries its own `cast`.
 - How beats become shots (camera, cuts, crowds, sounds): `pipeline/director.py`.
@@ -158,6 +158,9 @@ Optional, for exact word timing: `pip install faster-whisper` and set `ALIGN=whi
 - 3D engine, captions and sound pack: from the "blocky-3d-story-video" skill supplied by the owner.
   The 18 sounds marked as the owner's pack in `engine/sfx/usage.md` are the owner's own.
 - `crowd_cheer.wav`, `crowd_panic.wav`: CC0 recordings from freesound.org (see `engine/sfx/credits.json`).
+- Rain, fire and day/night ambience: CC0 Freesound recordings (ali-k, cagancelik, sonidosreales245,
+  greysound) as collected by github.com/abetusk/noixer. Thunder, drip, splash, hit, whoosh, ding, pop:
+  Wyzowl SFX Kit (CC0, github.com/wyzowl/sfx-kit). Hiss and heartbeat: made in code.
 - Poppins Bold font: SIL Open Font License (`engine/public/fonts/OFL-Poppins.txt`).
 - Narration: Kokoro TTS (Apache 2.0).
 - Skill packs in `.claude/skills/yt-*`, `ig-*`: MIT, © 2026 Jake Schincariol; `cinematic-film`: MIT,

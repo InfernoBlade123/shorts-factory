@@ -1,80 +1,73 @@
 {
  "pop": {
-  "title": "cartoon poppyup appearances -0003.aiff",
-  "creator": "martian",
+  "title": "pop-medium-in.wav",
+  "creator": "Wyzowl SFX Kit",
   "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/martian/sounds/19286",
-  "source": "freesound",
-  "query": "pop cartoon",
+  "page": "https://github.com/wyzowl/sfx-kit/blob/main/sounds/pops/pop-medium-in.wav",
+  "source": "https://github.com/wyzowl/sfx-kit",
   "kind": "oneshot",
-  "seconds": 0.5,
-  "check": "event stands 108 dB above the quiet parts, at 0.40 s"
+  "seconds": 0.06,
+  "check": "CC0, LICENSE in the kit's repo; made from scratch by the kit's authors"
  },
  "drip": {
-  "title": "Water_drop_9.wav",
-  "creator": "deleted_user_2104797",
+  "title": "props-drip.wav",
+  "creator": "Wyzowl SFX Kit",
   "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/deleted_user_2104797/sounds/166325",
-  "source": "freesound",
-  "query": "water drip single",
+  "page": "https://github.com/wyzowl/sfx-kit/blob/main/sounds/everyday-props/props-drip.wav",
+  "source": "https://github.com/wyzowl/sfx-kit",
   "kind": "oneshot",
-  "seconds": 0.47,
-  "check": "event stands 78 dB above the quiet parts, at 0.22 s"
+  "seconds": 1.42,
+  "check": "CC0, LICENSE in the kit's repo; made from scratch by the kit's authors"
  },
  "thunder": {
-  "title": "Thunder Clap",
-  "creator": "DaniloSFX",
+  "title": "cinematic-thunder-big.wav",
+  "creator": "Wyzowl SFX Kit",
   "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/DaniloSFX/sounds/672776",
-  "source": "freesound",
-  "query": "thunder clap",
+  "page": "https://github.com/wyzowl/sfx-kit/blob/main/sounds/cinematic-hits/cinematic-thunder-big.wav",
+  "source": "https://github.com/wyzowl/sfx-kit",
   "kind": "oneshot",
-  "seconds": 4.0,
-  "check": "event stands 47 dB above the quiet parts, at 0.15 s"
+  "seconds": 3.81,
+  "check": "CC0, LICENSE in the kit's repo; made from scratch by the kit's authors"
  },
  "splash": {
-  "title": "Water splash, emptying a bucket 1",
-  "creator": "wormer2",
+  "title": "props-splash.wav",
+  "creator": "Wyzowl SFX Kit",
   "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/wormer2/sounds/415668",
-  "source": "freesound",
-  "query": "water splash bucket",
+  "page": "https://github.com/wyzowl/sfx-kit/blob/main/sounds/everyday-props/props-splash.wav",
+  "source": "https://github.com/wyzowl/sfx-kit",
   "kind": "oneshot",
-  "seconds": 2.0,
-  "check": "event stands 57 dB above the quiet parts, at 0.55 s"
+  "seconds": 0.67,
+  "check": "CC0, LICENSE in the kit's repo; made from scratch by the kit's authors"
  },
  "rain_light": {
-  "title": "Light rain falling at night in Hawaii",
-  "creator": "Sassaby",
+  "title": "spring night rain 2 (35-70 s)",
+  "creator": "ali-k",
   "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/Sassaby/sounds/400178",
-  "source": "freesound",
-  "query": "light rain",
+  "page": "https://freesound.org/people/ali-k/sounds/156049",
+  "source": "https://github.com/abetusk/noixer",
   "kind": "loop",
-  "seconds": 30.0,
-  "check": "loudness spread 1.2 dB"
+  "seconds": 35.0,
+  "check": "CC0 as listed by the noixer repo; seamless loop"
  },
  "rain_heavy": {
-  "title": "Heavy rain_clear recording",
-  "creator": "dersinnsspace",
+  "title": "spring night rain 2 (100-125 s)",
+  "creator": "ali-k",
   "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/dersinnsspace/sounds/435221",
-  "source": "freesound",
-  "query": "heavy rain downpour",
+  "page": "https://freesound.org/people/ali-k/sounds/156049",
+  "source": "https://github.com/abetusk/noixer",
   "kind": "loop",
-  "seconds": 30.0,
-  "check": "loudness spread 0.7 dB"
+  "seconds": 25.0,
+  "check": "CC0 as listed by the noixer repo; seamless loop, 1.5 s crossfade"
  },
  "fire": {
-  "title": "fire crackles",
-  "creator": "florianreichelt",
+  "title": "campfire (0-38 s)",
+  "creator": "cagancelik",
   "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/florianreichelt/sounds/563766",
-  "source": "freesound",
-  "query": "fire crackling",
+  "page": "https://freesound.org/people/cagancelik/sounds/433783",
+  "source": "https://github.com/abetusk/noixer",
   "kind": "loop",
-  "seconds": 30.0,
-  "check": "loudness spread 1.7 dB"
+  "seconds": 38.0,
+  "check": "CC0 as listed by the noixer repo; seamless loop"
  },
  "crowd_panic": {
   "title": "Crowd Screaming",
@@ -99,15 +92,14 @@
   "check": "loudness spread 1.9 dB"
  },
  "hiss": {
-  "title": "Steam.wav",
-  "creator": "SukritSen",
-  "licence": "CC0 1.0 (public domain)",
-  "page": "https://freesound.org/people/SukritSen/sounds/398077",
-  "source": "freesound",
-  "query": "steam hiss",
+  "title": "hiss",
+  "creator": "synthesised in code (engine/scripts/synth_sfx.py)",
+  "licence": "no rights reserved (made here)",
+  "page": "",
+  "source": "this repo",
   "kind": "oneshot",
-  "seconds": 3.0,
-  "check": "event stands 48 dB above the quiet parts, at 0.53 s"
+  "seconds": 1.8,
+  "check": "no recording used"
  },
  "whoosh_air": {
   "title": "clip 1 of pack_1103",
@@ -270,5 +262,65 @@
   "seconds": 0.77,
   "what": "transition sound",
   "where": "transitions and cuts to a new place or time"
+ },
+ "amb_day": {
+  "title": "forest day (20-60 s)",
+  "creator": "sonidosreales245",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/sonidosreales245/sounds/517042",
+  "source": "https://github.com/abetusk/noixer",
+  "kind": "loop",
+  "seconds": 40.0,
+  "check": "CC0 as listed by the noixer repo; seamless loop"
+ },
+ "amb_night": {
+  "title": "frogs and crickets (10-50 s)",
+  "creator": "greysound",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/greysound/sounds/32655",
+  "source": "https://github.com/abetusk/noixer",
+  "kind": "loop",
+  "seconds": 40.0,
+  "check": "CC0 as listed by the noixer repo; seamless loop"
+ },
+ "hit": {
+  "title": "boom-hit-medium.wav",
+  "creator": "Wyzowl SFX Kit",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://github.com/wyzowl/sfx-kit/blob/main/sounds/booms-and-bass/boom-hit-medium.wav",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "kind": "oneshot",
+  "seconds": 1.3,
+  "check": "CC0, LICENSE in the kit's repo; made from scratch by the kit's authors"
+ },
+ "whoosh": {
+  "title": "whoosh-medium-medium.wav",
+  "creator": "Wyzowl SFX Kit",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://github.com/wyzowl/sfx-kit/blob/main/sounds/whooshes/whoosh-medium-medium.wav",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "kind": "oneshot",
+  "seconds": 0.52,
+  "check": "CC0, LICENSE in the kit's repo; made from scratch by the kit's authors"
+ },
+ "ding": {
+  "title": "notification-success-chime.wav",
+  "creator": "Wyzowl SFX Kit",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://github.com/wyzowl/sfx-kit/blob/main/sounds/notifications/notification-success-chime.wav",
+  "source": "https://github.com/wyzowl/sfx-kit",
+  "kind": "oneshot",
+  "seconds": 0.96,
+  "check": "CC0, LICENSE in the kit's repo; made from scratch by the kit's authors"
+ },
+ "heartbeat": {
+  "title": "heartbeat",
+  "creator": "synthesised in code (engine/scripts/synth_sfx.py)",
+  "licence": "no rights reserved (made here)",
+  "page": "",
+  "source": "this repo",
+  "kind": "oneshot",
+  "seconds": 2.1,
+  "check": "no recording used"
  }
 }

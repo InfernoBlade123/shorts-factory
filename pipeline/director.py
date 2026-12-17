@@ -597,7 +597,7 @@ class Director:
         if "rain" in kinds:
             out.append({"type": "rain_heavy", "at": 0, "dur": "shot", "gain": 0})
         if "flame" in kinds:
-            out.append({"type": "fire", "at": 0, "dur": "shot", "gain": -3})
+            out.append({"type": "fire", "at": 0, "dur": "shot", "gain": -7})  # hand flames are small: a crackle, not a bonfire
         if mood == "panic":
             out.append({"type": "crowd_panic", "at": 0, "dur": "shot", "gain": -2})
         if mood == "cheer":

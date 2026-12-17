@@ -4,7 +4,7 @@ An episode's sound has four layers, mixed by `engine/scripts/mix_audio.py`:
 
 | Layer | Where it comes from now | Settings (`show/show.json`) |
 |---|---|---|
-| Voice | Kokoro (free, local), voice `am_puck`, or **your own recording** | `voice`, `speed`, `voice_fx` |
+| Voice | Kokoro (free, local): `am_fenrir`, `af_heart` or `af_bella` per episode, or **your own recording** | `voices`, `speed`, `voice_fx` |
 | Music bed | a track from `assets/music/<mood>/`, else a synthesised pad (a stand-in) | `music_bed_db`, `pad_bed_db`, `duck_db` |
 | Sound effects | `engine/sfx/` (your pack + public-domain world sounds); `hit`/`whoosh` are synthesised unless a file with that name exists | `engine/sfx/usage.md` |
 | World layers | rain, fire, crowds, looped under a shot | added by the director |
@@ -22,10 +22,11 @@ What the mixer does (since this change):
 ## Why the prototype's audio was weak
 1. **The music was a synthesised pad**: sine-wave chords standing in for real music. It sounds like an
    organ hum. It is now 4 dB quieter, but the real fix is real tracks (below).
-2. **The world sounds were missing**: `rain_heavy`, `fire`, `thunder` and the others listed in
-   `engine/sfx/usage.md` have credits but no files, so the director skipped them silently.
+2. **The world sounds were missing**: `rain_heavy`, `fire`, `thunder` and the others had credits but no
+   files, so the director skipped them silently. They are now in `engine/sfx/` (below).
 3. **The voice**: Kokoro `am_puck` is one of its mid-rated voices, read with the same 0.3 s gap after
-   every sentence. Samples of the alternatives: `out/voice-samples/` (made locally; not in git).
+   every sentence. The owner picked `am_fenrir`, `af_heart` and `af_bella` from samples: they are now the
+   pool in `show/show.json` `"voices"`; each episode names the one that fits its narrator.
 
 ## Options, best first
 
@@ -51,32 +52,19 @@ Sound effects: drop a WAV named exactly as below into `engine/sfx/` and it is us
 (a 16-bit or 24-bit WAV, any sample rate; trim silence at the start). Add a line to `engine/sfx/credits.json`
 or tell Claude where it came from.
 
-## Sounds to add (exact file names)
+## The sound library now
+All the slots below are filled with CC0 recordings (no credit needed, commercial use fine) or sounds made
+in code; sources and original pages are in `engine/sfx/credits.json`, the guide is `engine/sfx/usage.md`.
+- Loops cut seamlessly (1.5 s crossfade): `rain_heavy`, `rain_light`, `fire`, `amb_day` (forest birds),
+  `amb_night` (frogs and crickets), from Freesound recordings collected as CC0 by the noixer project.
+- One-shots from the Wyzowl SFX Kit (CC0, 320 sounds made from scratch): `thunder`, `drip`, `splash`,
+  `hit` (a deep boom, replaces the synthesised thump), `whoosh`, `ding`, `pop`.
+- Made in code (`engine/scripts/synth_sfx.py`): `hiss`, `heartbeat`.
+- The kit has 300 more (risers, shimmers, applause, booms, clocks, notification sounds): copy any into
+  `engine/sfx/` under a short name to use it.
 
-Already wired in, but the files are missing (the director skips them until they exist):
-
-| File | What | Length | Used when |
-|---|---|---|---|
-| `rain_heavy.wav` | heavy rain, no thunder, no music | a 20–60 s loop | rain is on screen |
-| `rain_light.wav` | light rain / drizzle | a 20–60 s loop | places with `"time": "rain"` |
-| `fire.wav` | fire or campfire crackle | a 20–60 s loop | flames on screen |
-| `thunder.wav` | one thunder clap with a rumble tail | 2–5 s | a writer's `"sound": "thunder"` |
-| `splash.wav` | water splash | 1–2 s | `"sound": "splash"` |
-| `drip.wav` | one water drop | under 0.5 s | `"sound": "drip"` |
-| `hiss.wav` | steam hiss | 1–3 s | `"sound": "hiss"` |
-
-New slots that would lift the sound most:
-
-| File | What | Length | Used when |
-|---|---|---|---|
-| `amb_day.wav` | quiet outdoor day: soft birds, light wind, no people talking | a 30–60 s loop | every day and golden-hour shot, very low |
-| `amb_night.wav` | night: crickets, soft wind | a 30–60 s loop | every dusk and night shot, very low |
-| `hit.wav` | a deep cinematic impact / boom (replaces the synthesised thump) | 1–2 s | camera shakes and big impacts |
-| `whoosh.wav` | a clean whoosh (replaces the synthesised one) | about 0.8 s | built-in whooshes |
-| `ding.wav` | a soft "realisation" chime | about 1 s | `"sound": "ding"` |
-| `gasp_crowd.wav` | a small crowd gasp | 1–2 s | `"sound": "gasp_crowd"` |
-| `record_scratch.wav` | record scratch / freeze | about 1 s | `"sound": "record_scratch"` at the reframe |
-| `heartbeat.wav` | two slow heartbeats | about 1.5 s | `"sound": "heartbeat"` under the tensest line |
-
-Music, one or two tracks per folder: `assets/music/chill/`, `tense/`, `funny/`, `sad/`
-(2–3 minutes, instrumental, no vocals, licence that allows monetised videos).
+Still wanted (none found under a free licence on the sites this machine can reach):
+- `gasp_crowd.wav`: a small crowd gasp, 1–2 s.
+- `record_scratch.wav`: a record scratch / freeze, about 1 s.
+- **Music**, the biggest remaining gap: 1–2 instrumental tracks per folder in `assets/music/chill/`,
+  `tense/`, `funny/`, `sad/` (2–3 minutes, no vocals, a licence that allows monetised videos).

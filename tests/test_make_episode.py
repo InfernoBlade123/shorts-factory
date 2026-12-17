@@ -49,6 +49,16 @@ def test_bitrate_keeps_long_videos_under_the_upload_limit():
         assert (kbps + 160) * seconds / 8000 < 62  # MB, video + audio
 
 
+def test_voice_comes_from_the_episode_else_the_pool():
+    from pipeline.make_episode import pick_voice
+    show = {"voice": "af_heart", "voices": ["am_fenrir", "af_heart", "af_bella"]}
+    assert pick_voice({"id": "ep001-x", "voice": "bm_george"}, show) == "bm_george"
+    picked = {pick_voice({"id": f"ep{i:03d}-x"}, show) for i in range(30)}
+    assert picked == set(show["voices"])
+    assert pick_voice({"id": "ep007-y"}, show) == pick_voice({"id": "ep007-y"}, show)
+    assert pick_voice({"id": "ep001-x"}, {"voice": "am_puck"}) == "am_puck"
+
+
 def test_an_owner_recording_is_found_by_episode_id(tmp_path):
     from pipeline.make_episode import recording_for
     assert recording_for("ep001-x", tmp_path) is None
