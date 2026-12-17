@@ -111,9 +111,21 @@ Test with **Actions → Publish → Run workflow** and tick "Dry run", then once
 contact sheet, `out/<id>/board.jpg`, in a few minutes. Claude uses it to check staging.
 
 ## Render time
-GitHub's free machines have no graphics card, so every frame is drawn in software. Measured times are in
-the notes of the first runs; plan on roughly an hour per 2-minute video. The workflow allows almost
-6 hours per run and renders queued episodes one after another.
+GitHub's free machines have no graphics card, so every frame is drawn in software. The episode maker splits
+the video into one frame range per CPU core, renders each range in its own browser, and joins the pieces.
+Measured: the 97-second demo took **36 minutes on 4 cores** (about 1.4 frames per second). Public repos get
+4-core machines; a private repo gets 2, which takes about twice as long and uses up its 2,000 free
+minutes a month quickly. Each episode renders on its own machine, up to 10 at once, and a run may last
+almost 6 hours.
+
+Quality knobs (environment variables; the defaults are set in `pipeline/make_episode.py`):
+| Variable | Default | What it does |
+|---|---|---|
+| `REMOTION_AO_SCALE` | 0.5 | size of the soft contact-shadow (ambient occlusion) pass; 1 = full size, about 2× slower, looks the same |
+| `REMOTION_AO_SAMPLES` | 16 | shadow-pass samples; 0 turns it off (flatter, about 2× faster) |
+| `REMOTION_BLUR_SAMPLES` | 8 | copies drawn for motion blur on fast camera moves (about 2% of frames) |
+| `REMOTION_MSAA` | 4 | edge smoothing |
+| `RENDER_PARTS` | CPU cores | how many browsers render at once |
 
 ## Run it on your own computer (optional)
 Needs Python 3.11+, Node 22, ffmpeg.

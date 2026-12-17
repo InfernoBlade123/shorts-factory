@@ -18,3 +18,32 @@ def test_progress_reads_the_last_counter(tmp_path):
 def test_one_tab_per_browser_when_asked(monkeypatch):
     monkeypatch.delenv("REMOTION_CONCURRENCY", raising=False)
     assert "--concurrency=1" in make_episode.remotion_flags(1)
+
+
+def _clip(path, frames):
+    import subprocess
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc=size=64x64:rate=30",
+                    "-frames:v", str(frames), "-c:v", "libx264", "-pix_fmt", "yuv420p", str(path)], check=True)
+
+
+def test_join_parts_keeps_every_frame(tmp_path):
+    a, b = tmp_path / "a.mp4", tmp_path / "b.mp4"
+    _clip(a, 12)
+    _clip(b, 7)
+    make_episode.join_parts([a, b], tmp_path / "v.mp4", 19)
+    assert (tmp_path / "v.mp4").stat().st_size > 0
+
+
+def test_join_parts_notices_lost_frames(tmp_path):
+    import pytest
+    a = tmp_path / "a.mp4"
+    _clip(a, 5)
+    with pytest.raises(RuntimeError, match="5 frames, expected 6"):
+        make_episode.join_parts([a], tmp_path / "v.mp4", 6)
+
+
+def test_bitrate_keeps_long_videos_under_the_upload_limit():
+    for seconds in (60, 97, 140, 175):
+        kbps = int(make_episode.video_rate(seconds)[1].rstrip("k"))
+        assert kbps <= 3500
+        assert (kbps + 160) * seconds / 8000 < 62  # MB, video + audio

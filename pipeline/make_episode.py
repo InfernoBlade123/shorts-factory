@@ -59,6 +59,12 @@ def remotion_flags(concurrency: int | None = None) -> list[str]:
     return flags
 
 
+def video_rate(seconds: float, limit_mb: float = 60, audio_kbps: int = 160) -> list[str]:
+    """cap the picture's bitrate so the whole file stays under TikTok's 64 MB upload limit (with margin)"""
+    kbps = min(3500, int(limit_mb * 8000 / seconds) - audio_kbps - 100)
+    return ["-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k"]
+
+
 def frame_count(project: Path) -> int:
     final = json.loads((project / "final.json").read_text(encoding="utf-8"))
     return sum(s["frames"] for s in final["shots"]["shots"])
@@ -108,17 +114,23 @@ def render_video(project: Path, video: Path, work: Path) -> None:
             print("\n".join(log.read_text(errors="replace").replace("\r", "\n").splitlines()[-40:]), flush=True)
             raise subprocess.CalledProcessError(p.returncode, p.args)
     print(f"  rendered {total} frames in {(time.time() - start) / 60:.1f} min ({n} browsers)", flush=True)
-    listing = work / "parts.txt"
-    listing.write_text("".join(f"file '{out.name}'\n" for _, _, out in jobs), encoding="utf-8")
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(video)])
-    got = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
-                          "stream=nb_read_packets", "-of", "csv=p=0", str(video)], capture_output=True, text=True)
-    if got.stdout.strip() != str(total):
-        raise RuntimeError(f"joined video has {got.stdout.strip()} frames, expected {total}")
+    join_parts([out for _, _, out in jobs], video, total)
     for _, log, out in jobs:
         out.unlink()
         log.unlink()
     shutil.rmtree(bundle, ignore_errors=True)
+
+
+def join_parts(parts: list[Path], video: Path, total: int) -> None:
+    """join same-format videos end to end without re-encoding, and check no frame was lost"""
+    listing = video.with_name("parts.txt")
+    listing.write_text("".join(f"file '{p.resolve()}'\n" for p in parts), encoding="utf-8")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(video)])
+    listing.unlink()
+    got = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
+                          "stream=nb_read_packets", "-of", "default=nw=1:nk=1", str(video)], capture_output=True, text=True)
+    if got.stdout.strip() != str(total):
+        raise RuntimeError(f"joined video has {got.stdout.strip()} frames, expected {total}")
 
 
 def prepare(path: Path) -> tuple[dict, Path, Path]:
@@ -194,7 +206,7 @@ def make(path: Path) -> Path:
     final = OUT / f"{ep['id']}.mp4"
     run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(mixed),
          "-map", "0:v:0", "-map", "1:a:0", "-vf", "scale=1080:1920:flags=lanczos,format=yuv420p",
-         "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "3500k", "-bufsize", "7000k",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "21", *video_rate(frame_count(project) / 30),
          "-af", loudnorm_filter(mixed), "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "160k",
          "-movflags", "+faststart", str(final)])
     (OUT / f"{ep['id']}.txt").write_text(posting_pack(ep), encoding="utf-8")

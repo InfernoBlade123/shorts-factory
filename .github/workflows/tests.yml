@@ -13,7 +13,7 @@ jobs:
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v4
         with: {node-version: "22", cache: npm, cache-dependency-path: engine/package-lock.json}
-      - run: pip install -r requirements.txt
+      - run: sudo apt-get update -q && sudo apt-get install -y --no-install-recommends ffmpeg && pip install -r requirements.txt
       - run: cd engine && npm ci && npx tsc --noEmit
       - run: python -m pytest -q
       - run: python -m pipeline.validate
