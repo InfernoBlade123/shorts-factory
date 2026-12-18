@@ -107,8 +107,9 @@ Test with **Actions → Publish → Run workflow** and tick "Dry run", then once
 - Sound effects: `engine/sfx/` (see `engine/sfx/usage.md`). Rain, fire, thunder, splash, pop, drip, hiss and
   day/night ambience (`amb_day`, `amb_night`) are used automatically when their files are there
   (e.g. `engine/sfx/rain_heavy.wav`); a `hit.wav` or `whoosh.wav` replaces the synthesised one.
-- Music: by default a soft generated pad. To use your own royalty-free tracks, put them in
-  `assets/music/<mood>/` (`chill`, `funny`, `tense`, `sad`) and set `"music": "<mood>"` in an episode.
+- Music: two public-domain tracks per mood in `assets/music/<mood>/` (`chill`, `funny`, `tense`, `sad`);
+  an episode sets `"music": "<mood>"` (default `chill` from `show.json`, `"pad"` for the old generated
+  pad, `"none"` for no music). Add more tracks to a folder and episodes spread across them.
 
 ## Preview before the long render
 `python -m pipeline.make_episode episodes/queue/<id>.json --board` renders one still per shot as a
@@ -161,6 +162,8 @@ Optional, for exact word timing: `pip install faster-whisper` and set `ALIGN=whi
 - Rain, fire and day/night ambience: CC0 Freesound recordings (ali-k, cagancelik, sonidosreales245,
   greysound) as collected by github.com/abetusk/noixer. Thunder, drip, splash, hit, whoosh, ding, pop:
   Wyzowl SFX Kit (CC0, github.com/wyzowl/sfx-kit). Hiss and heartbeat: made in code.
+- Music in `assets/music/`: public domain (CC0) tracks from FreePD by Alexander Nakarada, Kevin MacLeod,
+  Bryan Teoh and Rafael Krux (list in `assets/music/README.md`).
 - Poppins Bold font: SIL Open Font License (`engine/public/fonts/OFL-Poppins.txt`).
 - Narration: Kokoro TTS (Apache 2.0).
 - Skill packs in `.claude/skills/yt-*`, `ig-*`: MIT, © 2026 Jake Schincariol; `cinematic-film`: MIT,

@@ -36,7 +36,11 @@ end = json.load(open(a.words, encoding="utf-8"))["speech_end"]
 n = int(end * SR)
 voice = load(a.narration, VOICE_FX if a.voice_fx == "clean" else None)[:n]; voice = np.pad(voice, (0, n - len(voice)))
 if a.music:
-    bed = np.resize(load(a.music, MUSIC_FX), n)
+    bed = load(a.music, MUSIC_FX)
+    while len(bed) < n:                       # a short track repeats with a 2 s equal-power crossfade, not a hard jump
+        k = min(2 * SR, len(bed) // 4); q = np.linspace(0, np.pi / 2, k, dtype=np.float32)
+        bed = np.concatenate([bed[:-k], bed[-k:] * np.cos(q) + bed[:k] * np.sin(q), bed[k:]])
+    bed = bed[:n]
 else:
     t = np.arange(n) / SR; bed = np.zeros(n, np.float32)
     chords = [(146.83, 220.0, 293.66, 349.23), (130.81, 196.0, 261.63, 329.63), (116.54, 174.61, 233.08, 293.66), (130.81, 196.0, 246.94, 329.63)]

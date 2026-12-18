@@ -36,6 +36,9 @@ Check it reads aloud well: short sentences, sound words as their own sentence, n
 ## Step 3: turn it into beats
 Split the script into beats (30 to 40 for `2min`; other presets: their `beats`). A beat is one to three sentences that happen in one place with
 the same people. Joining every beat's `say` with spaces must give back the script exactly.
+Set the episode's `"music"` to the mood of the whole story: `chill` (everyday worlds, the default),
+`funny` (silly rules, running gags), `tense` (mysteries, danger, a countdown) or `sad` (loss, sacrifice).
+Vary it across a batch; tracks are in `assets/music/<mood>/` (each episode picks one per mood).
 For each beat choose:
 - `at`: a place key. Define 4 to 8 places at the top (`set` + `time`). Follow the light arc:
   day for the world, dusk for the turn, night or rain for the disaster, golden for the coda.

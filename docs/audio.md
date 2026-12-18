@@ -63,8 +63,10 @@ in code; sources and original pages are in `engine/sfx/credits.json`, the guide 
 - The kit has 300 more (risers, shimmers, applause, booms, clocks, notification sounds): copy any into
   `engine/sfx/` under a short name to use it.
 
+Music (public domain, from FreePD; see `assets/music/README.md` for the list): two tracks per mood
+in `assets/music/chill/`, `tense/`, `funny/`, `sad/`. An episode with no `"music"` uses `show.json`
+`"music"` (`chill`). A track shorter than the episode repeats with a 2 s crossfade.
+
 Still wanted (none found under a free licence on the sites this machine can reach):
 - `gasp_crowd.wav`: a small crowd gasp, 1–2 s.
 - `record_scratch.wav`: a record scratch / freeze, about 1 s.
-- **Music**, the biggest remaining gap: 1–2 instrumental tracks per folder in `assets/music/chill/`,
-  `tense/`, `funny/`, `sad/` (2–3 minutes, no vocals, a licence that allows monetised videos).

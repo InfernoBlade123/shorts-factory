@@ -65,3 +65,11 @@ def test_an_owner_recording_is_found_by_episode_id(tmp_path):
     (tmp_path / "ep001-x.m4a").write_bytes(b"")
     assert recording_for("ep001-x", tmp_path) == tmp_path / "ep001-x.m4a"
     assert recording_for("ep002-y", tmp_path) is None
+
+
+def test_every_mood_has_a_music_track_and_the_show_has_a_default():
+    from pipeline.make_episode import load_show
+    from pipeline.music import user_track
+    for mood in ("chill", "tense", "funny", "sad"):
+        assert user_track(mood, "ep001-x") is not None, mood
+    assert load_show()["music"] in ("chill", "tense", "funny", "sad")

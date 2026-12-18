@@ -217,7 +217,7 @@ def make(path: Path) -> Path:
     mixed.parent.mkdir(parents=True, exist_ok=True)
     cmd = [sys.executable, "scripts/mix_audio.py", str(work / "narration.wav"), str(project / "words.json"),
            str(mixed), "--sounds", str(project / "sounds.json"), "--sfx-dir", "sfx"]
-    mood = ep.get("music", "pad")
+    mood = ep.get("music", show.get("music", "pad"))   # no mood in the episode → the show's default
     track = user_track(mood, ep["id"]) if mood not in ("pad", "none") else None
     if track:
         cmd += ["--music", str(track)]

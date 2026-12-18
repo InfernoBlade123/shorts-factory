@@ -6,7 +6,7 @@
   "music_bed_db": 7,
   "pad_bed_db": 11,
   "duck_db": 4,
-  "voice_fx": "clean",
+  "voice_fx": "clean", "music": "chill",
   "captions": "phrase",
   "shot_seconds": 1.0,
   "length": "2min",
