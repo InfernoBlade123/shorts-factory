@@ -1,0 +1,51 @@
+name: Render speed test
+
+# Times 30 frames of the demo story under each graphics setting and browser, to find a fast one for
+# GitHub's machines (they have no graphics card). Run by hand; it posts nothing.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-render
+      - name: Machine
+        run: nproc; free -g | head -2; lscpu | grep -i 'model name'; ls /usr/bin | grep -i chrom || true
+      - name: Prepare the demo story (voice, timing, shots)
+        run: python -c "from pathlib import Path; from pipeline.make_episode import prepare; prepare(Path('tests/fixtures/ep900-demo-spark.json'))"
+      - name: Bundle
+        working-directory: engine
+        run: npx remotion bundle src/index.ts --out-dir ../out/bundle > /dev/null
+      - name: Time 30 frames per setting
+        working-directory: engine
+        run: |
+          shell=$(find node_modules/.remotion -name chrome-headless-shell -type f | head -1)
+          try() {
+            name=$1; shift
+            t0=$(date +%s)
+            if timeout 900 npx remotion render ../out/bundle Final "../out/$name.mp4" --props=projects/ep900-demo-spark/final.json \
+                 --frames=300-329 --muted --concurrency=1 "$@" > "../out/$name.log" 2>&1; then
+              echo "RESULT $name: $(( $(date +%s) - t0 )) s for 30 frames"
+            else
+              echo "RESULT $name: failed after $(( $(date +%s) - t0 )) s"; tail -5 "../out/$name.log"
+            fi
+          }
+          try remotion-swangle --gl=swangle
+          try remotion-angle --gl=angle
+          try remotion-swiftshader --gl=swiftshader
+          try remotion-vulkan --gl=vulkan
+          try chrome-swangle --gl=swangle --browser-executable=/usr/bin/google-chrome
+          try remotion-swangle-verbose --gl=swangle --log=verbose
+          grep -i -m 20 'gl\|gpu\|renderer\|webgl' ../out/remotion-swangle-verbose.log || true
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-speed
+          path: out/*.log
