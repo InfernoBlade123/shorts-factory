@@ -73,3 +73,16 @@ def test_every_mood_has_a_music_track_and_the_show_has_a_default():
     for mood in ("chill", "tense", "funny", "sad"):
         assert user_track(mood, "ep001-x") is not None, mood
     assert load_show()["music"] in ("chill", "tense", "funny", "sad")
+
+
+def test_render_scale_comes_from_the_environment(tmp_path, monkeypatch):
+    import json
+    from pipeline.make_episode import render_props
+    project = tmp_path / "ep001-x"
+    project.mkdir()
+    (project / "final.json").write_text(json.dumps({"shots": {}, "captions": []}), encoding="utf-8")
+    monkeypatch.delenv("RENDER_SCALE", raising=False)
+    assert render_props(project) == "projects/ep001-x/final.json"
+    monkeypatch.setenv("RENDER_SCALE", "1")
+    assert render_props(project) == "projects/ep001-x/final-render.json"
+    assert json.loads((project / "final-render.json").read_text(encoding="utf-8"))["scale"] == 1.0

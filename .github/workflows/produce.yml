@@ -28,6 +28,8 @@ concurrency:
 env:
   GH_TOKEN: ${{ github.token }}
   REMOTION_GL: swangle
+  # draw frames at 720x1280 instead of twice that: ~3x faster on GitHub's machines, which have no graphics card
+  RENDER_SCALE: "1"
   ALIGN: whisper
 
 jobs:

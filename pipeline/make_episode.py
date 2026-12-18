@@ -66,6 +66,19 @@ def video_rate(seconds: float, limit_mb: float = 60, audio_kbps: int = 160) -> l
     return ["-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k"]
 
 
+def render_props(project: Path) -> str:
+    """the props file for the render: final.json, with the engine's supersampling factor taken from RENDER_SCALE when
+    set. 2 (the engine default) draws every frame at twice the size and shrinks it: the sharpest. 1 draws at 720x1280,
+    about 3x faster in software GL and nearly identical once upscaled; GitHub's machines use it (produce.yml)."""
+    scale = os.environ.get("RENDER_SCALE")
+    if not scale:
+        return f"projects/{project.name}/final.json"
+    final = json.loads((project / "final.json").read_text(encoding="utf-8"))
+    final["scale"] = float(scale)
+    (project / "final-render.json").write_text(json.dumps(final), encoding="utf-8")
+    return f"projects/{project.name}/final-render.json"
+
+
 def frame_count(project: Path) -> int:
     final = json.loads((project / "final.json").read_text(encoding="utf-8"))
     return sum(s["frames"] for s in final["shots"]["shots"])
@@ -87,10 +100,11 @@ def render_video(project: Path, video: Path, work: Path) -> None:
     shutil.rmtree(bundle, ignore_errors=True)
     run(["npx", "remotion", "bundle", "src/index.ts", "--out-dir", str(bundle)], cwd=ENGINE)
     edges = [round(total * k / n) for k in range(n + 1)]
+    props = render_props(project)
     jobs = []
     for k in range(n):
         out, log = work / f"part{k}.mp4", work / f"part{k}.log"
-        cmd = ["npx", "remotion", "render", str(bundle), "Final", str(out), f"--props=projects/{project.name}/final.json",
+        cmd = ["npx", "remotion", "render", str(bundle), "Final", str(out), f"--props={props}",
                f"--frames={edges[k]}-{edges[k + 1] - 1}", "--muted", "--crf=16", *remotion_flags(1)]
         if k == 0:
             print("  $", " ".join(cmd), f"  (and {n - 1} more ranges in parallel)" if n > 1 else "", flush=True)
