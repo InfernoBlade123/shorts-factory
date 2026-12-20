@@ -153,3 +153,10 @@ def test_a_beat_with_nobody_in_it_never_cuts_to_a_shot_of_bare_ground(episode):
         (px, py, pz), (tx, ty, tz) = k["pos"], k["target"]
         assert math.dist((px, pz), (tx, tz)) > 14  # a pulled-back view of the place, not a close look at empty ground
         assert (py - ty) / math.dist((px, pz), (tx, tz)) < 0.5  # never looking steeply down at the dirt
+
+
+def test_the_field_in_rain_is_a_storm_and_in_golden_light_is_golden():
+    from pipeline.director import GOLDEN, look_for
+    assert look_for("nightField", "rain")[0] == "RAIN_OVERCAST"
+    assert look_for("nightField", "golden")[1] is GOLDEN
+    assert look_for("nightField", "night")[0] == "NIGHT_EMBER"

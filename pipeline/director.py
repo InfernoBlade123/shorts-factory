@@ -88,7 +88,11 @@ def look_for(set_id: str, time: str) -> tuple[str, dict | None, dict]:
             return "NIGHT_EMBER", NIGHT, params
         return "INTERIOR_NEUTRAL", GOLDEN_IN if time in ("golden", "dusk") else INDOOR, params
     if set_id == "nightField":
-        return ("NIGHT_EMBER", NIGHT, params) if time in ("night", "dusk") else ("DAY_SUN", STREET_DAY, params)
+        if time in ("night", "dusk"):
+            return "NIGHT_EMBER", NIGHT, params
+        if time == "rain":  # a storm over the field, not a sunny sky with rain falling through it
+            return "RAIN_OVERCAST", None, params
+        return ("DAY_SUN", GOLDEN, params) if time == "golden" else ("DAY_SUN", STREET_DAY, params)
     if time == "night":
         if street:
             params["flames"] = True
