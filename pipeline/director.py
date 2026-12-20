@@ -550,16 +550,22 @@ class Director:
                 for i, (x, z, _) in enumerate(people):
                     if not (i == 0 and "cloud" in fx_list):
                         out.append(self.cloud(x, z, night=time == "night", idx=i, size=2.2, dark=0.04, rain=0))
-            elif f == "flames":
-                spots = [(-15, 15, -6), (-15, 16, -30), (-14, 15, -52)] if set_id in ("fireStreet", "waterStreet") else \
+            elif f == "flames":  # burning roofs: big roof fires with smoke, plus street-level fires behind the actors
+                street = set_id in ("fireStreet", "waterStreet")
+                roofs = [(-15, 15, 4), (-15, 15, -8), (-15, 16, -22), (-15, 16, -36), (-14, 15, -52)] if street else \
                         [(ax - 9, 1.5, az - 12), (ax + 8, 1.5, az - 16), (ax - 2, 1.5, az - 26)]
-                size = 3.0 if time == "night" else 4.0
-                out += [{"type": "flame", "pos": list(p), "size": size, "light": 0} for p in spots]
-                out += [{"type": "steam", "pos": [p[0], p[1] + size * 1.6, p[2]], "count": 7, "spread": 3, "rise": 14, "size": 6,
-                         "color": "#2e2624", "opacity": 0.42} for p in spots]
+                size = (6.5 if time == "night" else 8.0) if street else (3.0 if time == "night" else 4.0)
+                out += [{"type": "flame", "pos": list(p), "size": size, "light": 0} for p in roofs]
+                out += [{"type": "steam", "pos": [p[0], p[1] + size * 1.4, p[2]], "count": 10, "spread": 4, "rise": 18, "size": 9,
+                         "color": "#2e2624", "opacity": 0.55} for p in roofs]
+                if street:
+                    ground = [(ax - 8, 0, az - 12), (ax + 9, 0, az - 18)]
+                    out += [{"type": "flame", "pos": list(p), "size": 4.5, "light": 6, "reach": 18} for p in ground]
+                    out += [{"type": "steam", "pos": [p[0], 6, p[2]], "count": 8, "spread": 3, "rise": 14, "size": 7,
+                             "color": "#2e2624", "opacity": 0.5} for p in ground]
             elif f in ("steam", "smoke"):
-                color, op = ("#e6e2de", 0.35) if f == "steam" else ("#2e2624", 0.42)
-                out.append({"type": "steam", "pos": [ax - 6, 2, az - 14], "count": 14, "spread": 8, "rise": 9, "size": 7,
+                color, op = ("#e6e2de", 0.55) if f == "steam" else ("#2e2624", 0.55)
+                out.append({"type": "steam", "pos": [ax - 6, 2, az - 14], "count": 20, "spread": 10, "rise": 12, "size": 10,
                             "color": color, "opacity": op})
             elif f in HAND_FX:
                 holders = people if f == "handflames" else people[:1]
