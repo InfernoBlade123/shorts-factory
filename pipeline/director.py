@@ -62,7 +62,7 @@ GOLDEN_POST = {"toneMapping": "none", "exposure": 0.8, "bloom": {"strength": 0.2
                "ao": {"radius": 1.2, "intensity": 1.0}, "grade": {"saturation": 1.05, "contrast": 1.0, "lift": [0, 0, 0],
                                                                   "gain": [1.03, 0.99, 0.94], "gamma": 1, "vignette": 0}}
 GOLDEN_SKY = {**BLUE_SKY, "top": "#6f8fd0", "horizon": "#f4c8a0", "haze": "#f6dcc0", "cloudLight": "#fff0dc", "cloudDark": "#c8a8a0",
-              "sun": [0.08, 0.3, -1], "sunSize": 3, "sunColor": "#ffd59a", "sunGlow": 1.0}  # low sun ahead of the usual camera
+              "sun": [0.08, 0.255, -1], "sunSize": 3, "sunColor": "#ffd59a", "sunGlow": 1.0}  # low sun ahead of the usual camera
 GOLDEN = {"sky": GOLDEN_SKY, "lights": {"hemi": {"sky": "#e8cdb8", "ground": "#8a6a58", "intensity": 0.75},
                      "key": {"color": "#ffe2c0", "intensity": 2.3, "from": [0.5, 0.42, 0.7], "shadow": True}}, "post": GOLDEN_POST}
 GOLDEN_IN = {"lights": {"hemi": {"sky": "#e6cfb8", "ground": "#8a6a54", "intensity": 1.45},
