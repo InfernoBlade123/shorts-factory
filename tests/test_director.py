@@ -129,3 +129,27 @@ def test_world_ambience_plays_only_when_its_file_exists(episode, tmp_path):
             shutil.copy(f, tmp_path / f.name)
     assert not {"amb_day", "amb_night"} & types(direct(episode, words, str(tmp_path), "audio/x.wav"))
     assert {"amb_day", "amb_night"} <= types(direct(episode, words, str(SFX), "audio/x.wav"))
+
+
+def test_a_beat_with_nobody_in_it_never_cuts_to_a_shot_of_bare_ground(episode):
+    """with no actors, the medium/high/close angles aimed at an empty spot and showed only dirt"""
+    import copy
+    import math
+    from pipeline.director import direct
+    from pipeline.paths import SFX
+    ep = copy.deepcopy(episode)
+    beat = next(b for b in ep["beats"] if b.get("who"))
+    beat.update({"who": [], "shot": "wide",
+                 "say": "The ground shook for a long time. / The sky turned orange and stayed that way all night long."})
+    words = fake_words(script_of(ep))
+    story = direct(ep, words, str(SFX), "audio/x.wav")
+    ranges, _ = beat_ranges(ep)
+    b0, b1 = ranges[ep["beats"].index(beat)]
+    shots = [s for s in story["shots"] if b0 <= s["cue"] < b1]
+    assert len(shots) >= 3  # long enough that the old sequence reached its overhead angle
+    for s in shots:
+        assert not s.get("actors")
+        k = s["camera"]["keys"][0]
+        (px, py, pz), (tx, ty, tz) = k["pos"], k["target"]
+        assert math.dist((px, pz), (tx, tz)) > 14  # a pulled-back view of the place, not a close look at empty ground
+        assert (py - ty) / math.dist((px, pz), (tx, tz)) < 0.5  # never looking steeply down at the dirt

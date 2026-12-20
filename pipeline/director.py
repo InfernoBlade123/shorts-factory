@@ -366,6 +366,8 @@ class Director:
                "walk": ["walk"], "run": ["run"]}[shot_kind]
         if len(who) > 1 and shot_kind in ("medium", "close", "wide"):
             seq = [seq[0], "close", "group", "xclose", "low", "close"]  # overhead shots lose a group: single beats only
+        if not who and not moving:  # nobody to frame: the medium/high/close angles would show bare ground
+            seq = ["wide", "empty"] if shot_kind == "wide" else ["empty", "wide"]
 
         events = []
         for ev in beat.get("events", []):
