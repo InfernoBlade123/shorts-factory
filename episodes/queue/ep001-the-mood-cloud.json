@@ -803,6 +803,14 @@
  ],
  "posts": {
   "youtube_title": "Your Mood Floats Above You ☁️ #shorts",
-  "description": "In this world, everybody has a little cloud that shows how they feel. Mine never stops raining. Then the town catches fire."
+  "description": "In this world, everybody has a little cloud that shows how they feel. Mine never stops raining. Then the town catches fire.",
+  "tiktok_caption": "Everyone has a mood cloud. Mine rains nonstop 🌧️ Wait for the fire.",
+  "instagram_caption": "Your cloud never lies ☁️\n\nMine rains all the time. Until the town catches fire.",
+  "pinned_comment": "If your mood showed overhead right now, what would your cloud look like?",
+  "cover": {
+   "at": 104,
+   "text": "Mine never stops raining",
+   "y": 0.2
+  }
  }
 }

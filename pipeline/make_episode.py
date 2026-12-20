@@ -23,6 +23,7 @@ from .episode import check_cast, load_episode, load_show, validate_episode
 from .music import user_track
 from .narrate import narrate
 from .paths import ENGINE, OUT, RECORDINGS, SFX
+from .cover import make_cover
 from .posttext import posting_pack
 from .voice import SR
 
@@ -252,6 +253,10 @@ def make(path: Path) -> Path:
          "-af", loudnorm_filter(mixed), "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "160k",
          "-movflags", "+faststart", str(final)])
     (OUT / f"{ep['id']}.txt").write_text(posting_pack(ep), encoding="utf-8")
+    try:  # a missing cover never costs the episode
+        make_cover(ep)
+    except (subprocess.CalledProcessError, OSError) as exc:
+        print(f"  cover skipped: {exc}", flush=True)
     mb = final.stat().st_size / 1e6
     print(f"✓ {final} ({mb:.1f} MB)", flush=True)
     return final

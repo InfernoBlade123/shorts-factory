@@ -371,6 +371,46 @@
     "description": {
      "type": "string",
      "maxLength": 2000
+    },
+    "tiktok_caption": {
+     "type": "string",
+     "maxLength": 1500,
+     "description": "TikTok text before the hashtags; default: title + description"
+    },
+    "instagram_caption": {
+     "type": "string",
+     "maxLength": 1500,
+     "description": "Instagram text before the hashtags; default: title + description"
+    },
+    "pinned_comment": {
+     "type": "string",
+     "maxLength": 300,
+     "description": "a question the story raises, posted and pinned by the owner"
+    },
+    "cover": {
+     "type": "object",
+     "required": [
+      "at"
+     ],
+     "additionalProperties": false,
+     "description": "the cover image (pipeline/cover.py): a frame drawn without captions, plus optional text",
+     "properties": {
+      "at": {
+       "type": "number",
+       "minimum": 0,
+       "description": "seconds into the video"
+      },
+      "text": {
+       "type": "string",
+       "maxLength": 32
+      },
+      "y": {
+       "type": "number",
+       "minimum": 0.05,
+       "maximum": 0.8,
+       "description": "top of the text, as a share of the height (default 0.18)"
+      }
+     }
     }
    }
   }

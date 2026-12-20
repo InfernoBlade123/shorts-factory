@@ -18,13 +18,16 @@ If you change the director's vocabulary, run `python -m pipeline.schema_gen`.
 - `pipeline/` — narrate.py (Kokoro, per sentence, word times) → align.py (optional whisper) →
   director.py (beats → engine story.json: cuts, cameras, actors, crowds, fx, sounds; dressing.py props)
   → make_episode.py (engine build-video.ts, mix_audio.py, Remotion render 720×1280, ffmpeg upscale
-  1080×1920 + loudness; `--board` = storyboard sheet) ; produce.py (render all new → GitHub release)
+  1080×1920 + loudness; `--board` = storyboard sheet) → cover.py (posts.cover still, no captions) ;
+  posttext.py (per-platform posting pack) ; produce.py (render all new → GitHub release)
 - `engine/` — the 3D engine (Three.js in Remotion): src/engine (avatars, faces, clips, sets, looks, vfx,
   camera), src/remotion (Final, Captions), scripts/ (build-video, mix_audio, align, storyboard,
   script_check), sfx/ (sound library + usage.md)
 - `pipeline/publish/` — youtube.py, tiktok.py, instagram.py, schedule.py, run.py, media_host.py
 - `.github/workflows/` — produce.yml (render on push; "demo" input), publish.yml (post at slots), tests.yml
 - `config/publish.json` — which platforms are on, timezone, slots; `state/posted.json` — what's posted
+- `docs/channel-setup.md` — making the accounts (name, bios, pictures in docs/brand/); `docs/posting/` — posting
+  kits per batch (`python -m pipeline.posttext <episodes>`)
 - `docs/formats.md` — length presets (show.json `length`/`lengths`) and other video formats (cinematic-film);
   `docs/audio.md` — the mix, voice options, sound files to add; `episodes/voice/<id>.m4a` — owner's own narration
 - `.claude/skills/` — write-episodes (ours) + MIT packs: yt-script/hookscore.py, yt-package/title.py,

@@ -40,7 +40,8 @@ def main(argv: list[str]) -> int:
         print(f"=== {ep_id} ===", flush=True)
         try:
             video = make(QUEUE / f"{ep_id}.json")
-            media_host.upload_render([video, OUT / f"{ep_id}.txt"])
+            cover = OUT / f"{ep_id}-cover.jpg"
+            media_host.upload_render([video, OUT / f"{ep_id}.txt", *([cover] if cover.exists() else [])])
         except (Exception, SystemExit) as exc:  # keep going; report at the end
             failed.append(f"{ep_id}: {exc}")
             print(f"✗ {ep_id}: {exc}", flush=True)

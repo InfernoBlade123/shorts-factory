@@ -14,8 +14,9 @@ shelf, suggested and the channel page.
 - the episode file(s): `title` (shown on screen and in captions; Title Case, one emoji at the end,
   ≤ 60 chars), `posts.youtube_title` (≤ 100), `posts.description` (≤ 2000), `hashtags` (≤ 8, `#Word`)
 - `pipeline/posttext.py`: how those fields become the YouTube title/description and the TikTok and
-  Instagram captions (the captions are built from title + description + hashtags; there are no separate
-  per-platform fields in the episode format, so per-platform extras go in your report for manual posting)
+  Instagram captions (built from title + description + hashtags unless the episode sets
+  `posts.tiktok_caption` / `posts.instagram_caption`; hashtags are added to every caption, and #shorts only on
+  YouTube), and the posting pack (`python -m pipeline.posttext <episode.json>`)
 - `show/bible.md` (voice), `docs/research/` latest trend report if any (audience words, title patterns)
 - `docs/performance-log.md` if it exists (what titles worked on this channel)
 
@@ -42,19 +43,20 @@ so don't force a number in. `.claude/skills/yt-seo/SKILL.md` has rules for descr
 2. `title` and `posts.youtube_title` (can be the same; youtube_title may add a hook).
 3. `posts.description`: 1-3 short sentences, the premise first, no keyword lists.
 4. `hashtags` (3-6).
-5. Cover frame: which shot (beat number) makes the best still and why (expression, contrast, label word);
-   optional ≤ 3-word cover text.
-6. Pinned comment: a genuine question the story raises (a choice, a "what would you do"), not "like and
+5. Cover: `posts.cover` = `{"at": seconds, "text": "...", "y": 0.18}`: the moment (from the beat's time) with the
+   best still and why (expression, contrast, label word); text ≤ 32 characters, placed (`y`, share of the height)
+   where it covers no face. `pipeline/cover.py` draws it without captions.
+6. `posts.pinned_comment`: a genuine question the story raises (a choice, a "what would you do"), not "like and
    subscribe".
-7. Per-platform notes: TikTok caption tweak (shorter, conversational) and Instagram tweak (a line
-   break-friendly version), only where they should differ from the generated caption.
+7. `posts.tiktok_caption` (shorter, conversational) and `posts.instagram_caption` (a first line that survives
+   the "... more" cut, then a line break), without hashtags.
 
 ## Output (only this)
 ## Agent Report
 **Agent:** packaging-expert · **Status:** Complete
 **Credits used:** N of M
 Per episode: a JSON snippet with exactly the fields to change
-(`{"title": ..., "posts": {"youtube_title": ..., "description": ...}, "hashtags": [...]}`),
-then the five options, cover frame, pinned comment, per-platform notes.
+(`{"title": ..., "posts": {"youtube_title": ..., "description": ..., "tiktok_caption": ..., "instagram_caption": ...,
+"pinned_comment": ..., "cover": {...}}, "hashtags": [...]}`), then the five options with reasons.
 **Evidence limits:** what was measured vs. judged
 **Next handoff:** main session (applies the snippet, re-validates)
