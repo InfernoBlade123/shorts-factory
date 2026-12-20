@@ -31,7 +31,7 @@ SETS = ["fireStreet", "waterStreet", "tabletPlaza", "kitchen", "nightField", "fi
 TIMES = ["day", "dusk", "night", "rain", "golden"]
 AMBIENCE = {"day": "amb_day", "golden": "amb_day", "dusk": "amb_night", "night": "amb_night", "rain": "rain_light"}
 MOODS = ["none", "calm", "worried", "panic", "cheer", "stunned"]
-FX = ["rain", "embers", "cloud", "flames", "steam", "smoke", "erupt", "spark", "handflame", "handflames"]
+FX = ["rain", "embers", "cloud", "clouds", "flames", "steam", "smoke", "erupt", "spark", "handflame", "handflames"]
 HAND_FX = {"spark": 0.5, "handflame": 0.9, "handflames": 0.75}
 HAND = (-1.5, 1.8, 3.2)  # right palm, arm held forward and down (reachForward): local x, z and height
 EVENT_FX = ["cloud", "pour", "vanish", "jet", "flame", "flameout"]
@@ -546,6 +546,10 @@ class Director:
             elif f == "cloud" and people:
                 x, z, _ = people[0]
                 out.append(self.cloud(x, z, night=time == "night", idx=0))
+            elif f == "clouds" and people:  # everyone gets a small white cloud that doesn't rain (the subject's own "cloud" wins)
+                for i, (x, z, _) in enumerate(people):
+                    if not (i == 0 and "cloud" in fx_list):
+                        out.append(self.cloud(x, z, night=time == "night", idx=i, size=2.2, dark=0.04, rain=0))
             elif f == "flames":
                 spots = [(-15, 15, -6), (-15, 16, -30), (-14, 15, -52)] if set_id in ("fireStreet", "waterStreet") else \
                         [(ax - 9, 1.5, az - 12), (ax + 8, 1.5, az - 16), (ax - 2, 1.5, az - 26)]

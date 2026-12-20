@@ -62,7 +62,7 @@ Sets: `fireStreet` (red-roofed town street with fire bowls), `waterStreet` (pale
 the horizon), `fireCourtyard` / `waterCourtyard` (castle courtyards for ceremonies), `volcano` (a huge
 mountain that can erupt), `aerialKingdoms` (a bird's-eye map, for an opening shot, no people).
 Times: `day`, `dusk`, `night`, `rain`, `golden` (warm late light for the coda).
-Effects: rain, embers, a rain `cloud` over someone's head, burning roofs (`flames`), steam, smoke,
+Effects: rain, embers, a rain `cloud` over someone's head, small white dry `clouds` over everyone in the shot, burning roofs (`flames`), steam, smoke,
 a flame in a hand (`spark`, `handflame`, `handflames`), an erupting volcano. Events can make a cloud pop in,
 pour or vanish, a hand flame light or go out, or a jet of fire shoot from a hand.
 Crowds: calm, worried, panic, cheer, stunned. People: blocky characters with flat drawn faces

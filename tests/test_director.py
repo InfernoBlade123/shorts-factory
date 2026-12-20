@@ -60,6 +60,23 @@ def test_label_event_floats_a_word_over_the_subject(episode):
     assert labels and labels[0]["text"] == "Hello" and labels[0]["pos"][1] > 5
 
 
+def test_clouds_give_everyone_a_dry_cloud_and_keep_the_subjects_rain_cloud(episode):
+    import copy
+    from pipeline.director import direct
+    from pipeline.paths import SFX
+    ep = copy.deepcopy(episode)
+    beat = next(b for b in ep["beats"] if b.get("shot") == "group" and len(b.get("who", [])) >= 2)
+    beat["fx"] = ["cloud", "clouds"]
+    _, words = story_for(episode)
+    story = direct(ep, words, str(SFX), "audio/x.wav")
+    ranges, _ = beat_ranges(ep)
+    b0 = ranges[ep["beats"].index(beat)][0]
+    shot = next(s for s in story["shots"] if s["cue"] == b0)
+    clouds = [v for v in shot["vfx"] if v["type"] == "cloud"]
+    assert len(clouds) == len(shot["actors"])
+    assert sum(1 for c in clouds if c.get("rain") == 0) == len(clouds) - 1  # the subject's own cloud still rains
+
+
 def test_picture_is_vertical(episode):
     story, _ = story_for(episode)
     assert (story["width"], story["height"]) == (720, 1280)
