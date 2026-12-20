@@ -562,8 +562,8 @@ class Director:
                 out += [{"type": "steam", "pos": [p[0], p[1] + size * 1.4, p[2]], "count": 10, "spread": 4, "rise": 18, "size": 9,
                          "color": "#2e2624", "opacity": 0.55} for p in roofs]
                 if street:
-                    ground = [(ax - 8, 0, az - 12), (ax + 9, 0, az - 18)]
-                    out += [{"type": "flame", "pos": list(p), "size": 4.5, "light": 6, "reach": 18} for p in ground]
+                    ground = [(ax - 3.5, 0, az - 13), (ax + 4, 0, az - 17)]  # inside a medium/close frame, behind the actors
+                    out += [{"type": "flame", "pos": list(p), "size": 5.5, "light": 6, "reach": 18} for p in ground]
                     out += [{"type": "steam", "pos": [p[0], 6, p[2]], "count": 8, "spread": 3, "rise": 14, "size": 7,
                              "color": "#2e2624", "opacity": 0.5} for p in ground]
             elif f in ("steam", "smoke"):
