@@ -1,0 +1,747 @@
+{
+ "id": "ep002-one-word-overhead",
+ "title": "Everyone Gets One Word 🏷️",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Tobin",
+  "Foghorn"
+ ],
+ "loud": [
+  "Clunk",
+  "WAKE UP"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#e0701e",
+     "strip": "#f4f2ee",
+     "trim": "#2b2726"
+    },
+    "sleeves": {
+     "color": "#e0701e",
+     "cuff": "#2b2726"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "tobin": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "sidePart",
+    "color": "#e8c060"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c8382c"
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "cousin": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#3a9a4a",
+     "color2": "#f4f2ee",
+     "bands": 4
+    },
+    "sleeves": {
+     "color": "#3a9a4a",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "mountain": {
+   "set": "volcano",
+   "time": "night"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "night": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "night"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, when you turn ten, a word appears over your head. And it stays there forever.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "cousin"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "word",
+     "label": "Fast"
+    }
+   ]
+  },
+  {
+   "say": "You see, the word is what you're best at.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "The baker got Patient. My cousin got Fast.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "baker",
+    "cousin"
+   ],
+   "face": "dotSmile",
+   "others": "smug",
+   "events": [
+    {
+     "word": "patient",
+     "who": "baker",
+     "label": "Patient"
+    },
+    {
+     "word": "fast",
+     "who": "cousin",
+     "label": "Fast"
+    }
+   ]
+  },
+  {
+   "say": "Tobin from next door got Brave.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "tobin"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "brave",
+     "label": "Brave"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / Your word is your job.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "gesture": "handUpQuick",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. The big bell in the square has no clapper.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [
+    "grandma"
+   ],
+   "face": "worried",
+   "whip": true
+  },
+  {
+   "say": "It hasn't rung in three hundred years. Nobody remembers why.",
+   "at": "dusk",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Me? I got Loud.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "loud",
+     "label": "Loud"
+    }
+   ]
+  },
+  {
+   "say": "Not brave. Not smart. / Loud.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "loud",
+     "face": "blank",
+     "shake": "impact",
+     "label": "Loud"
+    }
+   ]
+  },
+  {
+   "say": "When I sneeze, the windows rattle. When I whisper, people across the street shush me.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "mouthSmall",
+   "events": [
+    {
+     "word": "rattle",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "I once said hi to my grandma, and the whole valley said hi back.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "me",
+    "grandma"
+   ],
+   "face": "neutralTalk",
+   "others": "laugh",
+   "gesture": "wave"
+  },
+  {
+   "say": "Teachers don't call me anything. They just say shh.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "angryFrown",
+   "events": [
+    {
+     "word": "shh",
+     "gesture": "handUpQuick"
+    }
+   ]
+  },
+  {
+   "say": "The library has my photo on the door, under a sign that says No Entry.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "entry",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "Tobin calls me Foghorn.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "me",
+    "tobin"
+   ],
+   "face": "deadpan",
+   "others": "laugh",
+   "events": [
+    {
+     "word": "foghorn",
+     "who": "me",
+     "label": "Foghorn"
+    }
+   ]
+  },
+  {
+   "say": "By Monday, so did the whole school.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "whole",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / Nobody gets a word by accident. Not even you.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night the mountain woke up.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "sound": "riser_fear"
+  },
+  {
+   "say": "It was three in the morning. The whole town was asleep.",
+   "at": "night",
+   "shot": "empty",
+   "who": []
+  },
+  {
+   "say": "The ground shook. / The sky over the mountain turned orange.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "erupt"
+   ],
+   "events": [
+    {
+     "word": "shook",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "Tobin was awake. Brave people don't sleep much.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "tobin"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "He climbed the bell tower and hit the bell with both fists. / Clunk.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "tobin"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "clunk",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "No clapper. No sound.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "tobin"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "My cousin ran door to door. But there are two thousand doors, and he's fast, not magic.",
+   "at": "night",
+   "shot": "run",
+   "who": [
+    "cousin"
+   ],
+   "face": "scream",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "The guards blew their whistles. Nobody woke up.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "guard",
+    "baker"
+   ],
+   "face": "worried",
+   "fx": [
+    "embers",
+    "smoke"
+   ]
+  },
+  {
+   "say": "My teacher got Clever. She started writing a plan. It was four pages long.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "nervous",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "clever",
+     "label": "Clever"
+    },
+    {
+     "word": "long",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "That's when Grandma's words made sense.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "embers"
+   ],
+   "sound": "ding"
+  },
+  {
+   "say": "That bell never needed a clapper. It had a person. The last kid with Loud lived three hundred years ago.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Nobody gets a word by accident. Mine was the alarm.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "I ran to the square. I took the biggest breath of my life.",
+   "at": "square",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "embers"
+   ],
+   "sound": "riser"
+  },
+  {
+   "say": "And my voice cracked.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "mouthSmall",
+   "events": [
+    {
+     "word": "cracked",
+     "face": "hollowShock",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "A tiny squeak. / Tobin just stared at me.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "tobin",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "nervous"
+  },
+  {
+   "say": "The mountain roared. / So I roared back.",
+   "at": "mountain",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "erupt"
+   ],
+   "events": [
+    {
+     "word": "roared",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "WAKE UP!",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "talk": true,
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "wake",
+     "label": "WAKE UP!",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Every window in town lit up at once.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Two thousand people ran for the lake road in their pajamas. I grabbed Tobin by the sleeve, and we ran.",
+   "at": "field",
+   "shot": "run",
+   "who": [
+    "me",
+    "tobin"
+   ],
+   "face": "grittedAngry",
+   "crowd": "panic"
+  },
+  {
+   "say": "Behind us, the mountain lit up the sky. But nobody was home.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "erupt"
+   ]
+  },
+  {
+   "say": "Nobody said a word. / Then Tobin covered his ears and hugged me.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "tobin",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "crowd": "stunned",
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "hugged",
+     "who": "me",
+     "face": "bigHappy"
+    }
+   ]
+  },
+  {
+   "say": "Now I'm the town bell. The library still has my photo on the door.",
+   "at": "after",
+   "shot": "wide",
+   "who": [
+    "me",
+    "grandma"
+   ],
+   "face": "happyArcs",
+   "crowd": "calm"
+  },
+  {
+   "say": "But now the sign says Thank You.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "thank",
+     "face": "bigHappy"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Everyone Gets One Word 🏷️ #shorts",
+  "description": "In this world, a word appears over your head when you turn ten, and it never leaves. Mine was Loud. Then the mountain woke up."
+ }
+}

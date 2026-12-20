@@ -1,0 +1,808 @@
+{
+ "id": "ep001-the-mood-cloud",
+ "title": "Your Mood Floats Above You ☁️",
+ "voice": "af_bella",
+ "music": "chill",
+ "names": [
+  "Sunny",
+  "Drizzle"
+ ],
+ "loud": [
+  "Hiss"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f2c230",
+     "trim": "#2356c8"
+    },
+    "sleeves": {
+     "color": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "sunny": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "sidePart",
+    "color": "#e8c060"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#8a6a4a",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "dry": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "fire": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, everybody has a little cloud floating over their head.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "baker"
+   ],
+   "face": "happyArcs",
+   "others": "bigHappy",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "It shows how you feel.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "cloud"
+   ],
+   "talk": true
+  },
+  {
+   "say": "You see, when you're happy, it's small and white.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "When you're grumpy, it turns grey.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "When you're sad, it rains on you.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "sad",
+     "fx": "cloud"
+    }
+   ]
+  },
+  {
+   "say": "My teacher's cloud goes grey every Monday.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My dad's goes white when he smells pancakes.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "pancakes",
+     "gesture": "armsUp"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / Your cloud never lies.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "gesture": "handUpQuick",
+   "talk": true,
+   "sound": "hit",
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "Me? My cloud rains. All the time.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "rains",
+     "face": "blank",
+     "sound": "drip"
+    }
+   ]
+  },
+  {
+   "say": "It rained at my birthday party, it rained all over the fair, and it rained the day I won the spelling bee.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "bee",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "I'm not sad, I promise. I just own a lot of towels.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "cloud"
+   ],
+   "talk": true
+  },
+  {
+   "say": "My shoes have never been dry.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "And no matter what, it never runs out.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "But here's the weird part. / When I smile, it rains even harder. Nobody can explain that.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "cloud"
+   ],
+   "whip": true,
+   "events": [
+    {
+     "word": "harder",
+     "fx": "pour",
+     "sound": "splash"
+    },
+    {
+     "word": "explain",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "Kids hand me tissues in the hallway.",
+   "at": "plaza",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "me"
+   ],
+   "face": "worried",
+   "others": "deadpan",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Sunny from next door has the smallest, whitest cloud in town. He calls me Drizzle.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "fx": [
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "drizzle",
+     "face": "laugh"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Drizzle.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "everyone",
+     "face": "blank"
+    },
+    {
+     "word": "drizzle",
+     "label": "Drizzle"
+    }
+   ]
+  },
+  {
+   "say": "Dad always says one thing. / Rain isn't sad. Rain is just a lot of something.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the dry summer.",
+   "at": "dry",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "sound": "riser"
+  },
+  {
+   "say": "No rain for a hundred days, and the grass went the color of toast.",
+   "at": "dry",
+   "shot": "empty",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Every cloud in town shrank to the size of a cotton ball.",
+   "at": "dry",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "baker"
+   ],
+   "face": "worried",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Mine didn't.",
+   "at": "dry",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "didn't",
+     "sound": "drip"
+    }
+   ]
+  },
+  {
+   "say": "Then one afternoon, a roof caught fire. / Then another. / Then the whole street.",
+   "at": "fire",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "flames",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "fire",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "The guards ran for buckets. / The well was dry.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "scream",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "dry",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "So the mayor had an idea. / Everybody, be sad. Right now.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "The whole town tried. They thought about lost socks and cancelled birthdays, and somebody even cut an onion.",
+   "at": "fire",
+   "shot": "group",
+   "who": [
+    "baker",
+    "guard",
+    "teacher"
+   ],
+   "face": "worried",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "Three drops. Maybe four.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "three",
+     "fx": "cloud"
+    },
+    {
+     "word": "four",
+     "fx": "vanish",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "Their clouds were too small, and nobody can be sad on purpose.",
+   "at": "fire",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "flames",
+    "smoke"
+   ]
+  },
+  {
+   "say": "And Sunny's house was next.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "sunny"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "flames"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "That's when I understood what Dad meant.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "cloud",
+    "flames"
+   ],
+   "sound": "ding"
+  },
+  {
+   "say": "My cloud was never sad. It was full. / Rain is just a lot of something. And I feel everything a lot.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "cloud",
+    "flames"
+   ]
+  },
+  {
+   "say": "I sprinted down the block and planted myself right under Sunny's burning roof.",
+   "at": "fire",
+   "shot": "group",
+   "who": [
+    "me",
+    "sunny"
+   ],
+   "face": "grittedAngry",
+   "others": "hollowShock",
+   "fx": [
+    "cloud",
+    "flames"
+   ]
+  },
+  {
+   "say": "My cloud drizzled. / Hiss. / The fire didn't even notice.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "cloud",
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "hiss",
+     "sound": "hiss",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "So I thought about Dad. About pancakes. About this ridiculous town.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "cloud",
+    "flames"
+   ],
+   "sound": "riser"
+  },
+  {
+   "say": "And I smiled. A big, dumb smile.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "big",
+     "face": "bigHappy",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "My cloud grew. And grew. / Then it poured.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "cloud",
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "poured",
+     "fx": "pour",
+     "sound": "splash",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Roof after roof went out, all the way down the street, until the whole town disappeared in steam.",
+   "at": "night",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "crowd": "stunned",
+   "fx": [
+    "rain",
+    "steam"
+   ]
+  },
+  {
+   "say": "Nobody said anything. / Then Sunny handed me a towel.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "gesture": "reachForward",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "towel",
+     "who": "me",
+     "face": "bigHappy"
+    }
+   ]
+  },
+  {
+   "say": "Now every summer, people line up to stand next to me.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "dad"
+   ],
+   "face": "happyArcs",
+   "crowd": "calm",
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "Sunny still calls me Drizzle. / He just says it from under my cloud.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "sunny"
+   ],
+   "face": "smug",
+   "others": "happyArcs",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "under",
+     "who": "sunny",
+     "face": "bigHappy"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Your Mood Floats Above You ☁️ #shorts",
+  "description": "In this world, everybody has a little cloud that shows how they feel. Mine never stops raining. Then the town catches fire."
+ }
+}

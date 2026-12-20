@@ -1,0 +1,667 @@
+{
+ "id": "ep003-laugh-at-dawn",
+ "title": "Someone Must Laugh At Dawn ☀️",
+ "voice": "af_heart",
+ "music": "funny",
+ "names": [
+  "Gus",
+  "Mister Pell",
+  "Stone Face"
+ ],
+ "loud": [
+  "Ha"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e04a8a"
+    },
+    "sleeves": {
+     "color": "#e04a8a"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "gus": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#c8382c",
+     "color2": "#f4f2ee",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#c8382c",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "pell": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a8a3a",
+     "trim": "#f2c230"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "dawn": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "dark": {
+   "set": "tabletPlaza",
+   "time": "night"
+  },
+  "night": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "pink": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, the sun only comes up if someone laughs at it.",
+   "at": "dawn",
+   "shot": "wide",
+   "who": [
+    "pell"
+   ],
+   "face": "laugh",
+   "gesture": "armsUp"
+  },
+  {
+   "say": "You see, every morning, one person stands in the square and laughs at the sky.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Ha. / And up it comes.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "pell"
+   ],
+   "face": "laugh",
+   "events": [
+    {
+     "word": "ha",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Old Mister Pell has done it for fifty years, and he does it by laughing at his own socks. It works every time.",
+   "at": "dawn",
+   "shot": "medium",
+   "who": [
+    "pell"
+   ],
+   "face": "laugh",
+   "events": [
+    {
+     "word": "socks",
+     "gesture": "pointUp"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / Somebody has to laugh, every single morning, no exceptions.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "gesture": "handUpQuick",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. Every year, the sun comes up a little later. Nobody knows why.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [
+    "grandma"
+   ],
+   "face": "worried",
+   "whip": true,
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Me? I have never laughed. Not once.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Not at clowns. Not at tickling. Not when my uncle fell into the cake.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "cake",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "My face just doesn't do it. I'm not sad, I'm just calm.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "And I never fake it. Not even to be polite.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Gus from my class laughs at everything, because he's training to be the next official Laugher.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "gus"
+   ],
+   "face": "laugh",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "He calls me Stone Face.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "gus",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "deadpan"
+  },
+  {
+   "say": "Now everyone calls me Stone Face.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "everyone",
+     "face": "blank"
+    },
+    {
+     "word": "stone",
+     "label": "Stone Face"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / One real laugh beats a hundred loud ones.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the morning Mister Pell laughed, and nothing happened.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [
+    "pell"
+   ],
+   "face": "laugh",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The sky stayed black. He laughed again. / Nothing.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "pell"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "blank",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "By lunch, it was still night.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Gus laughed so hard he fell over. The sky didn't even flicker.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "gus"
+   ],
+   "face": "laugh",
+   "gesture": "cheerLoop",
+   "events": [
+    {
+     "word": "flicker",
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "say": "The mayor read the whole joke book out loud. Six hundred pages. / Nothing.",
+   "at": "dark",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "baker"
+   ],
+   "face": "neutralTalk",
+   "others": "deadpan",
+   "talk": true,
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Three days of night, and everyone was cold and sick of laughing.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "baker",
+    "guard",
+    "grandma"
+   ],
+   "face": "worried",
+   "crowd": "worried"
+  },
+  {
+   "say": "That's when I understood what Grandma meant.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "sound": "ding"
+  },
+  {
+   "say": "Nobody had laughed for real in years. / Polite laughs. Work laughs. Laughs at the boss's jokes. Not even Mister Pell, whose socks had stopped being funny ages ago.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "baker",
+    "guard"
+   ],
+   "face": "laugh",
+   "others": "laugh",
+   "events": [
+    {
+     "word": "polite",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "That's why the sun kept getting later.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "One real laugh beats a hundred loud ones. And I'd never wasted mine.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "So the whole town tried to make me laugh.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Jokes. / Faces. / The mayor did a little dance.",
+   "at": "dark",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "deadpan",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "I almost smiled, and the sky turned a little pink, then black again.",
+   "at": "pink",
+   "shot": "group",
+   "who": [
+    "me",
+    "mayor"
+   ],
+   "face": "mouthSmall",
+   "others": "bigHappy",
+   "events": [
+    {
+     "word": "black",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "Then Gus walked up looking terrible, because he hadn't slept in three days.",
+   "at": "dark",
+   "shot": "walk",
+   "who": [
+    "gus"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "He said, I'm not funny. I just laugh loud.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "gus"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "Then he snorted. A real snort. Like a broken trumpet.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "gus"
+   ],
+   "face": "laugh",
+   "events": [
+    {
+     "word": "snorted",
+     "sound": "pop_b",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "And I laughed.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "sound": "riser_burst",
+   "events": [
+    {
+     "word": "laughed",
+     "face": "laugh"
+    }
+   ]
+  },
+  {
+   "say": "Not a giggle. An ugly, wheezing honk.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "The sun shot up like it had been waiting.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "gus"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy",
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "shot",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Nobody said anything. / Then the whole town laughed. For real this time.",
+   "at": "after",
+   "shot": "wide",
+   "who": [
+    "gus",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "laugh",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Now Gus and I do mornings together. He does the snort. I do the laughing.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "gus",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "happyArcs"
+  },
+  {
+   "say": "Gus still calls me Stone Face. / It makes me laugh every time.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "events": [
+    {
+     "word": "laugh",
+     "face": "laugh"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Someone Must Laugh At Dawn ☀️ #shorts",
+  "description": "In this world, the sun only comes up if someone laughs at it. I had never laughed once. Then the sky stayed black."
+ }
+}
