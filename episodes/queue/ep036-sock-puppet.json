@@ -1,0 +1,652 @@
+{
+ "id": "ep036-sock-puppet",
+ "title": "Magic Runs On Embarrassment ✨",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Otis",
+  "Priya",
+  "Brick"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a1a2a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#6a1a2a"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "priya": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "student": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "tufts",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a6a3a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "headmaster": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#4a2a6a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#4a2a6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "yard": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "kitchen": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "hall": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, magic runs on embarrassment.",
+   "at": "yard",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "embarrassment",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You see, the redder your face, the stronger the spell.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "student"
+   ],
+   "face": "nervous",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Students sing love songs in the hallway to boil water.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "student"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "Our headmaster flies to work in very small shorts.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "headmaster"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The fine print? Each embarrassment works once. / After that, you're used to it.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Our teacher explained that while falling down the stairs. On purpose.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "stairs",
+     "sound": "pop",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "At assembly, I did the chicken dance. / Flapping. Clucking. The whole thing.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "gesture": "armsUp"
+  },
+  {
+   "say": "I felt nothing. / Not one spark.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "spark",
+     "label": "NO SPARK"
+    }
+   ]
+  },
+  {
+   "say": "I've never blushed in my life. / Mom says I was born without the gene.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Mom is the school cook. / She keeps the school flame lit for the ovens.",
+   "at": "kitchen",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Kids call me Brick. / Bricks don't blush.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "brick",
+     "label": "BRICK"
+    }
+   ]
+  },
+  {
+   "say": "Then there's Priya. Head prefect. / Perfect hair. Perfect notes. Perfect spells.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "priya"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "And one grey fuzz on her sleeve. Always. / Her only flaw. I've checked.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Mom gave me her old oven mitt for luck. / It has never once been lucky.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "deadpan"
+  },
+  {
+   "say": "On exam day, the school flame went out.",
+   "at": "hall",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser",
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "out",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "No flame by sunset means no school. / No school means no job for Mom.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Mom was already folding her apron.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Our teacher split his pants. On purpose. / He's done that one. Nothing.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "split",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The headmaster read his diary out loud. / He read it last year too.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "headmaster"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "A first-year showed his baby photos. / We'd all seen the baby photos.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "student"
+   ],
+   "face": "nervous",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Every kid in school had already spent every shame they had.",
+   "at": "hall",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Priya stood in front of the cold ovens. / Her spell made one sad puff of smoke.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "priya"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "puff",
+     "fx": "cloud",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Of course. / She's never been embarrassed either.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Wait. / Never.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "never",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "An embarrassment nobody has ever seen / has never been used.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "And Priya had been hiding hers for years.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I asked her, nicely, about the fuzz.",
+   "at": "hall",
+   "shot": "group",
+   "who": [
+    "me",
+    "priya"
+   ],
+   "face": "neutralTalk",
+   "others": "angryFrown",
+   "talk": true
+  },
+  {
+   "say": "I sleep with a sock, she whispered. / A tiny flicker.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "flicker",
+     "fx": "flame",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Then she reached into her bag.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "She pulled out a grey sock with button eyes. / His name is Sir Woolsworth.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "woolsworth",
+     "label": "SIR WOOLSWORTH"
+    }
+   ]
+  },
+  {
+   "say": "And she did his voice. / In front of the whole school.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "priya"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "crowd": "stunned"
+  },
+  {
+   "say": "Her face went redder than a stop sign. / A flame the size of a door.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "priya"
+   ],
+   "face": "scream",
+   "gesture": "castUpBoth",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "flame",
+     "fx": "flame",
+     "shake": "impact",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Every oven roared back on.",
+   "at": "hall",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "roared",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then the cheering stopped. / Everybody just stared at the sock.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Someone giggled. / Priya's face went the other colour. White.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "So I put Mom's oven mitt on my hand. / And made it say hello to Sir Woolsworth.",
+   "at": "hall",
+   "shot": "group",
+   "who": [
+    "me",
+    "priya"
+   ],
+   "face": "bigHappy",
+   "others": "nervous",
+   "talk": true,
+   "events": [
+    {
+     "word": "hello",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "My face went hot. First time ever. / One small spark.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "spark",
+     "fx": "flame",
+     "label": "1 SPARK",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Priya didn't laugh. / She made the sock wave back.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Now Priya is the strongest wizard alive.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "priya"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Sir Woolsworth takes questions after class. / The mitt and I are his opening act.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "priya",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "bigHappy",
+   "talk": true
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#magic",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Magic Runs On Embarrassment ✨ #shorts",
+  "description": "In this world, magic runs on embarrassment. The redder your face, the stronger the spell. I've never blushed in my life.",
+  "tiktok_caption": "The redder your face, the stronger your spell ✨ I did the chicken dance at assembly and felt nothing.",
+  "instagram_caption": "No shame, no magic. ✨\n\nIn this world, magic runs on embarrassment. I've never blushed in my life, and then the school flame went out.",
+  "pinned_comment": "Which embarrassing memory would give you your strongest spell? You only get to use it once."
+ }
+}

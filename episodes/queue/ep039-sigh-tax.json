@@ -1,0 +1,664 @@
+{
+ "id": "ep039-sigh-tax",
+ "title": "Every Sigh Costs A Coin 🪙",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Jonah",
+  "Greta",
+  "Dingdong"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#3a6a8a"
+    },
+    "sleeves": {
+     "color": "#3a6a8a"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "greta": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#c84a8a",
+     "color2": "#f4f2ee",
+     "bands": 4
+    },
+    "sleeves": {
+     "color": "#2f8f83",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "house": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "homenight": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every sigh costs a coin.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "coin",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "You see, sigh once, and a little ding goes off over your head.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "ding",
+     "label": "-1",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So people smile through stubbed toes. / Nobody watches the news.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "It's printed on every receipt. / One coin per sigh, billed to whoever caused it. / Name the cause out loud, or you pay it yourself.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Owe a hundred coins, and you move into the Counting House. / It's very quiet in there.",
+   "at": "house",
+   "shot": "empty",
+   "who": [],
+   "sound": "clock_tick",
+   "crowd": "none"
+  },
+  {
+   "say": "Broccoli. / Sigh. Ding.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "ding",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Socks that don't match. Sigh. Ding. / Long division. Sigh. Ding. Ding. Ding.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "division",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I tried naming the cause once. / Because of long division. / Long division has not paid.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Most of my sighs, I blame on Dad. / He pays. He says it's cheaper than a dog.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "nervous"
+  },
+  {
+   "say": "My little sister Greta calls me Dingdong.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "greta"
+   ],
+   "face": "smug",
+   "talk": true,
+   "events": [
+    {
+     "word": "dingdong",
+     "label": "DINGDONG"
+    }
+   ]
+  },
+  {
+   "say": "Dad keeps a jar of coins on the shelf. / It's for a fishing trip. He's never been.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "He practises casting with a broom when he thinks we're asleep.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "happyArcs",
+   "gesture": "castForward"
+  },
+  {
+   "say": "One night, Dad sat at the table with the bills.",
+   "at": "homenight",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "blank",
+   "sound": "riser"
+  },
+  {
+   "say": "Rent. The roof. My sighs.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "He sighed. / Ding.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "ding",
+     "label": "99",
+     "shake": "impact",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Ninety-nine coins. / One more sigh, and Dad moves into the Counting House.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "No visitors in there. / Visitors make people sigh.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The jar was empty. / He'd spent it all on us.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "So we hid the bills. The news. All the broccoli.",
+   "at": "homenight",
+   "shot": "group",
+   "who": [
+    "greta",
+    "dad"
+   ],
+   "face": "worried",
+   "others": "deadpan"
+  },
+  {
+   "say": "Greta sighed about the broccoli. / She paid. She's six. She's broke now.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "greta"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "paid",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Now she just glares. Glaring is free.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "greta"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Next day, the mayor announced the sigh tax was going up.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "up",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Two coins a sigh, starting Monday.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "Everybody wanted to sigh. / Nobody dared.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "I tried to start one huge sigh, the whole square at once. / Sigh. Ding.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "ding",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Mine. / I'd forgotten to name the cause.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Long division never paid. / Because long division can't.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "But people can. / If you name them.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "name",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I put my hand up and asked the mayor to explain the new tax. / Slowly. With all the details.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "me",
+    "mayor"
+   ],
+   "face": "neutralTalk",
+   "others": "smug",
+   "talk": true,
+   "gesture": "handUpQuick"
+  },
+  {
+   "say": "He loves explaining. / He explained for three hours.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "sound": "clock_tick"
+  },
+  {
+   "say": "There's a whole chapter on receipts.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "With a chart. / Then a second chart, about the first chart.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The square got heavier and heavier.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "A grown man started whimpering.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Then I said it, loud. / Because of the mayor.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "events": [
+    {
+     "word": "mayor",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And the whole square sighed at once. / Because of the mayor.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "sighed",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Ding. Ding. Ding. Ding.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "ding",
+     "label": "4,000",
+     "shake": "rumble",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Four thousand coins. / That's forty trips to his own Counting House.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "He cancelled the sigh tax right there. / And every bill.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "cancelled",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "That night, Dad sighed so loud the windows rattled. / For free.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "bigHappy"
+  },
+  {
+   "say": "Now sighs are free. / Somehow, they're less fun.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Long division still owes me.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Sigh Costs A Coin 🪙 #shorts",
+  "description": "In this world, every sigh costs a coin. Owe a hundred, and you move into the Counting House. Dad just hit ninety-nine.",
+  "tiktok_caption": "Every sigh costs a coin 🪙 Dad is at ninety-nine, and one more moves him into the Counting House.",
+  "instagram_caption": "One more sigh and Dad is gone. 🪙\n\nIn this world, every sigh costs a coin, and Dad pays for most of mine. He just hit ninety-nine.",
+  "pinned_comment": "What made you sigh today? Name the cause, or you're paying for it."
+ }
+}

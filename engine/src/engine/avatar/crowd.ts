@@ -109,7 +109,11 @@ export const buildCrowd = (spec: CrowdSpec) => {
     im.setMatrixAt(i, out.multiplyMatrices(base, local));
   };
   const wrap = (v: number, lo: number, span: number) => lo + ((((v - lo) % span) + span) % span);
-  const update = (f: number) => {
+  const dir = new THREE.Vector3(), rel = new THREE.Vector3(), ndc = new THREE.Vector3();
+  /** cam + focus (distance along the view to the nearest actor): members standing between the camera and the actors,
+   *  inside the frame, step out of the shot (they are moved under the ground), so no head ever blocks a face. */
+  const update = (f: number, cam?: THREE.PerspectiveCamera, focus = 0) => {
+    if (cam) { cam.updateMatrixWorld(); cam.getWorldDirection(dir); }
     for (const w of who) {
       let up = 0, upR = 0, bob = 0, swing = 0, x = w.x, z = w.z, yaw = w.yaw;
       if (w.walking) {
@@ -127,7 +131,16 @@ export const buildCrowd = (spec: CrowdSpec) => {
         up = (162 + 12 * Math.sin(t)) * (Math.PI / 180); upR = up * 0.93;
         bob = 0.15 * Math.abs(Math.sin(t));
       } else if (hash01(w.i, seed) < 0.25) up = upR = 0.1; // a few hold their arms slightly forward
-      base.makeRotationY(yaw).setPosition(x, bob, z);
+      let hide = false;
+      if (cam) {
+        rel.set(x - cam.position.x, 3.5 - cam.position.y, z - cam.position.z);
+        const d = rel.dot(dir);
+        if (d > -1.5 && d < Math.max(focus - 2.5, 3.5)) {
+          ndc.set(x, 3.5, z).project(cam);
+          hide = d < 1.5 ? rel.length() < 4 : Math.abs(ndc.x) < 1.35 && ndc.y > -1.6 && ndc.y < 1.4;
+        }
+      }
+      base.makeRotationY(yaw).setPosition(x, hide ? -500 : bob, z);
       if (w.walking && spec.run) base.multiply(tilt.makeRotationX(0.42)); // lean into the run
       put(legL, w.i, 0.5, 2, 0, -swing); put(legR, w.i, -0.5, 2, 0, swing);
       put(torso, w.i, 0, 3, 0); put(hair, w.i, 0, 4.72, 0);

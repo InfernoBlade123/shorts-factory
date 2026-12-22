@@ -1,0 +1,646 @@
+{
+ "id": "ep037-zero-claps",
+ "title": "The Least Clapped Must Leave 👏",
+ "voice": "am_fenrir",
+ "music": "chill",
+ "names": [
+  "Bram",
+  "Hollis",
+  "Encore"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#c8282c",
+     "strip": "#e8c040",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c8282c",
+     "cuff": "#e8c040"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "twin1": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#3fbf7a"
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "twin2": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#3fbf7a"
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "gateday": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "porch": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "homenight": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "gatenight": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "gate": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, everybody counts claps.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "claps",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You see, every clap you get shows up over your head.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "head",
+     "label": "+1"
+    }
+   ]
+  },
+  {
+   "say": "So people bow after buying bread. / The baker claps for good tippers.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The sign on the town gate says it plainly. / At sundown, the one with the fewest claps walks out. / And stays out.",
+   "at": "gateday",
+   "shot": "empty",
+   "who": [],
+   "sound": "hit"
+  },
+  {
+   "say": "Counts start fresh every morning.",
+   "at": "gateday",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Once, the twins both got zero. / The guard couldn't pick. Nobody left.",
+   "at": "plaza",
+   "shot": "group",
+   "who": [
+    "twin1",
+    "twin2"
+   ],
+   "face": "blank",
+   "others": "blank"
+  },
+  {
+   "say": "I do a backflip on the way to breakfast. / Forty claps before toast.",
+   "at": "street",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "forty",
+     "label": "40"
+    }
+   ]
+  },
+  {
+   "say": "Juggling at lunch. A song at dinner. / I'm not a show-off. I'm a professional.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "armsUp"
+  },
+  {
+   "say": "I once got nine claps at a funeral.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Grandma Hollis does not perform. / She sits on the porch and tells the same soup story. / It has no ending.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "People clap once as they walk past. / That's all she's ever needed.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Sit down, Bram, she says. / I never do.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "angryTalk",
+   "others": "smug",
+   "talk": true
+  },
+  {
+   "say": "Kids call me Encore. / I take it as a compliment.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "encore",
+     "label": "ENCORE"
+    }
+   ]
+  },
+  {
+   "say": "Grandma knitted me a scarf for the stage. / Red and gold. It itches. I wear it anyway.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "dotSmile"
+  },
+  {
+   "say": "One evening, the mayor stood on Grandma's porch and made an announcement.",
+   "at": "porch",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "sound": "riser"
+  },
+  {
+   "say": "Tomorrow, nobody claps for Hollis. / He wants her porch for a stage.",
+   "at": "porch",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true,
+   "events": [
+    {
+     "word": "nobody",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Everyone nodded. / Her porch does get great light.",
+   "at": "porch",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "That night, Grandma practised juggling bread rolls. / She dropped all three.",
+   "at": "homenight",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "dropped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Her hands don't really close anymore.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The baker said he'd clap for her. / Then his wife said, save your claps for us.",
+   "at": "porch",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous",
+   "talk": true
+  },
+  {
+   "say": "I said I'd clap for her all day. / Family claps don't count. It's on the sign.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "count",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "So at midnight, I went to read the sign myself.",
+   "at": "gatenight",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "At sundown, the one with the fewest claps walks out.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The one.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "one",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The twins. Both zero. Nobody left. / If two people tie for last, there is no one.",
+   "at": "gatenight",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Grandma didn't need more claps. / I needed none.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Morning. / I stayed in the kitchen with Grandma, curtains shut.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "me",
+    "grandma"
+   ],
+   "face": "blank",
+   "others": "deadpan"
+  },
+  {
+   "say": "Kids knocked all day. / Encore! Encore! / I didn't answer.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I sat there in my stage scarf. / For nobody.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Grandma told me the soup story. Eleven times.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "I'd never actually listened before. / It's about Grandpa. He made terrible soup. Every Sunday.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "She clapped after every bowl. / It never counted.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Sundown. The guard checked the counts.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "deadpan",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Hollis, zero. Bram, zero.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "blank",
+   "talk": true,
+   "events": [
+    {
+     "word": "zero",
+     "label": "0 AND 0"
+    }
+   ]
+  },
+  {
+   "say": "He read the sign twice. / Then he shut the gate.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "shut",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Nobody walked out.",
+   "at": "gate",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "The mayor tried again the next week. / So I sat at zero again.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The mayor gave up by spring. / Now I only perform on Saturdays. / The other days, I sit at zero with Grandma.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "grandma"
+   ],
+   "face": "happyArcs",
+   "others": "eyesClosedTalk"
+  },
+  {
+   "say": "The soup story still has no ending. / I clap anyway.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "clap",
+     "sound": "bell_pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#family",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "The Least Clapped Must Leave 👏 #shorts",
+  "description": "In this world, everybody counts claps, and at sundown the one with the fewest walks out of town. Then the mayor told everyone not to clap for my grandma.",
+  "tiktok_caption": "Fewest claps at sundown and you're out of town 👏 Then the mayor told everyone not to clap for my grandma.",
+  "instagram_caption": "Fewest claps walks out at sundown. 👏\n\nI get forty before toast. My grandma just tells a soup story with no ending, and the mayor wants her porch.",
+  "pinned_comment": "How many claps would you honestly get today, and what for?"
+ }
+}

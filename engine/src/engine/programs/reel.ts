@@ -108,7 +108,16 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       av.setExpression(a.faces?.length ? evalStep(a.faces, k) : "neutralTalk", mouth || blink || a.look ? { mouth, blink, look: a.look } : undefined);
     });
     evalCamera(camera, spec.camera, local, seed);
-    for (const c of crowds) c.update(local);
+    if (crowds.length) {
+      // how far along the view the nearest actor stands: crowd members in front of that are cleared from the frame
+      const vd = camera.getWorldDirection(new THREE.Vector3());
+      let focus = 0;
+      for (const { av } of actors) {
+        const d = av.root.position.clone().setY(3.5).sub(camera.position).dot(vd);
+        if (d > 0 && (focus === 0 || d < focus)) focus = d;
+      }
+      for (const c of crowds) c.update(local, camera, focus);
+    }
     for (const v of fx) {
       if (v.follow >= 0 && actors[v.follow]) {
         const who = actors[v.follow], [x, z] = who.at(local - v.lag);

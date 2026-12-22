@@ -1,0 +1,624 @@
+{
+ "id": "ep035-silver-spoon",
+ "title": "Pirates Steal What You Love 🏴",
+ "voice": "af_heart",
+ "music": "sad",
+ "names": [
+  "Odile",
+  "Mo",
+  "Slobber"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#6a3a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#2a4a8a",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#3a3a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "mo": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#6a3a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a4a8a",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "captain": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#7a1218"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "pirate": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "beanie",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#1c1c22",
+     "color2": "#f4f2ee",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "dock": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "deck": {
+   "set": "waterCourtyard",
+   "time": "night"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, pirates come once a year. / And they take the thing you'd miss the most.",
+   "at": "dock",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "most",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "You see, they can always tell. / So the whole town practises not caring.",
+   "at": "dock",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Dad hugs our kettle every morning and yells, I hate this kettle.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "kettle",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Last year they took the baker's reading glasses. / He still pretends he never liked reading.",
+   "at": "dock",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The rules are painted on the dock. / One dear thing per house. Pirates may trade. / Only a pirate may take from a pirate.",
+   "at": "dock",
+   "shot": "empty",
+   "who": [],
+   "sound": "hit"
+  },
+  {
+   "say": "Pirates have habits. / One steals hats. One bites every coin. / The captain polishes a tiny silver spoon. All day.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "captain",
+    "pirate"
+   ],
+   "face": "smug",
+   "others": "laugh"
+  },
+  {
+   "say": "Everyone in town got very good at hating things.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Not me. / I kiss my little brother Mo on the forehead about forty times a day.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "me",
+    "mo"
+   ],
+   "face": "happyArcs",
+   "others": "angryFrown",
+   "events": [
+    {
+     "word": "forty",
+     "label": "x40"
+    }
+   ]
+  },
+  {
+   "say": "He wipes off every single one. / He calls me Slobber.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "mo"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "slobber",
+     "label": "SLOBBER"
+    }
+   ]
+  },
+  {
+   "say": "Dad warned me. They can see it on your face, Odile.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "I gave Mo my old tin whistle, so I could always find him in a crowd.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "me",
+    "mo"
+   ],
+   "face": "dotSmile",
+   "others": "happyArcs"
+  },
+  {
+   "say": "This year, the ship came in at dusk.",
+   "at": "dusk",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser",
+   "crowd": "stunned"
+  },
+  {
+   "say": "The captain walked straight past our kettle.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "captain"
+   ],
+   "face": "smug",
+   "whip": true
+  },
+  {
+   "say": "And picked up Mo.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "captain"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "mo",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Mo blew that whistle the whole way to the ship.",
+   "at": "dusk",
+   "shot": "run",
+   "who": [
+    "captain",
+    "mo"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "whistle",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Dad offered them a sack of gold. / Pirates don't miss gold. They have lots.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "worried",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The mayor ordered them to give him back. / The captain laughed so hard he dropped his spoon. / Then caught it. Fast.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "captain"
+   ],
+   "face": "angryTalk",
+   "others": "laugh",
+   "talk": true
+  },
+  {
+   "say": "I yelled that I didn't even like Mo. / Too late. And I'm a terrible liar.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "They'd sail at sunrise.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "sound": "clock_tick",
+   "crowd": "none"
+  },
+  {
+   "say": "I sat on the dock and read the painted rules again.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Only a pirate may take from a pirate.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "Nobody in town had ever tried to take anything back. / Because nobody in town was a pirate.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "back",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Anybody can become one. / You just say the oath. / But it's for life.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I said it.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "events": [
+    {
+     "word": "said",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then I climbed onto their ship.",
+   "at": "deck",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "First I grabbed the captain's hat. / He shrugged. I have nine.",
+   "at": "deck",
+   "shot": "group",
+   "who": [
+    "captain",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "grittedAngry",
+   "events": [
+    {
+     "word": "hat",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Then I took the tiny silver spoon.",
+   "at": "deck",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "spoon",
+     "label": "THE SPOON",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "He went completely quiet.",
+   "at": "deck",
+   "shot": "close",
+   "who": [
+    "captain"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "His mom gave it to him, he said. / When he was smaller than Mo.",
+   "at": "deck",
+   "shot": "close",
+   "who": [
+    "captain"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "He could have stolen it right back. / I told him I bite. / So we traded. One spoon for one brother.",
+   "at": "deck",
+   "shot": "group",
+   "who": [
+    "me",
+    "captain"
+   ],
+   "face": "worried",
+   "others": "worried",
+   "events": [
+    {
+     "word": "traded",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Mo ran down the plank, blowing that whistle.",
+   "at": "night",
+   "shot": "run",
+   "who": [
+    "mo"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "I stayed on the ship.",
+   "at": "deck",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The oath is for life. / I sail all year now. I come home one night a year.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Mo is taller every time. / I miss all the parts in between.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Every time, Mo screams that he hates me. / Very convincing.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "mo",
+    "me"
+   ],
+   "face": "angryTalk",
+   "others": "happyArcs",
+   "talk": true
+  },
+  {
+   "say": "The captain hugs his spoon now, and yells that he hates it.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "captain"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "When I leave, I check my pockets. / In case I took him.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#pirates",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Pirates Steal What You Love 🏴 #shorts",
+  "description": "In this world, pirates come once a year and take the thing you'd miss the most. This year, they took my little brother.",
+  "tiktok_caption": "Pirates take whatever you'd miss most, so our whole town acts like it hates everything 🏴 I'm a terrible liar.",
+  "instagram_caption": "Never let a pirate see what you love. 🏴\n\nThey come once a year and take the thing you'd miss the most. Dad yells at our kettle every morning. I kiss my little brother about forty times a day.",
+  "pinned_comment": "Pirates dock tonight. What would you pretend to hate so they don't take it?"
+ }
+}

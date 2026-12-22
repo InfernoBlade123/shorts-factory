@@ -1,0 +1,611 @@
+{
+ "id": "ep038-no-president",
+ "title": "Winners Can Never Say No 🗳️",
+ "voice": "af_bella",
+ "music": "funny",
+ "names": [
+  "Cass",
+  "Dex",
+  "Cactus"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a3a3a",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#3a3a3a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "dex": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#e8dcc0",
+     "color2": "#3a6a8a"
+    },
+    "sleeves": {
+     "color": "#e8dcc0"
+    },
+    "legs": {
+     "color": "#3a6a8a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "oldpres": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "sidePart",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "kid": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "beanie",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#e8c040",
+     "color2": "#1c1c22",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "school": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "hall": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, whoever wins the school election can't say no. / For a whole year.",
+   "at": "school",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "no",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "You see, last year's president helped carry one chair. / Then another. / He owns forty chairs now.",
+   "at": "school",
+   "shot": "close",
+   "who": [
+    "oldpres"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Every favour adds a number over your head.",
+   "at": "school",
+   "shot": "close",
+   "who": [
+    "oldpres"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "It's on the ballot, in tiny print. / The winner may not say no. / If the winner steps down, second place takes over.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Second place also gets a ribbon. / And a little something.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Nobody wants to win. / Every year, the whole school votes for the nicest kid.",
+   "at": "school",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "This year, I made very sure that wasn't me.",
+   "at": "school",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I made Dex's posters myself. / Vote Dex. He deserves it.",
+   "at": "school",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "deserves",
+     "label": "VOTE DEX"
+    }
+   ]
+  },
+  {
+   "say": "Dex lent me a pencil in first grade. / I never gave it back. He never asked.",
+   "at": "school",
+   "shot": "close",
+   "who": [
+    "dex"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "He's like that. / He holds doors until someone tells him to stop.",
+   "at": "school",
+   "shot": "medium",
+   "who": [
+    "dex"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "I ran his campaign because watching him suffer sounded relaxing.",
+   "at": "school",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Mom says I have a mean streak. / Kids call me Cactus.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "cactus",
+     "label": "CACTUS"
+    }
+   ]
+  },
+  {
+   "say": "Dex won. / By three hundred votes.",
+   "at": "hall",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "cheer",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "won",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Second place, me. One vote. / Mine. As a joke.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Nobody else ran. Nobody's that stupid.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "By lunch, someone asked Dex to carry their bag. / By dinner, he was carrying twelve.",
+   "at": "school",
+   "shot": "medium",
+   "who": [
+    "dex"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "twelve",
+     "label": "FAVORS 12"
+    }
+   ]
+  },
+  {
+   "say": "Can you do my homework? Yes. / Can I have your lunch? Yes.",
+   "at": "school",
+   "shot": "group",
+   "who": [
+    "dex",
+    "kid"
+   ],
+   "face": "worried",
+   "others": "smug",
+   "talk": true
+  },
+  {
+   "say": "Can I have your shoes? Yes. / He walked home in socks.",
+   "at": "school",
+   "shot": "group",
+   "who": [
+    "kid",
+    "dex"
+   ],
+   "face": "smug",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "By Friday, the number over his head said ninety.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "dex"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "ninety",
+     "label": "FAVORS 90"
+    }
+   ]
+  },
+  {
+   "say": "The teacher told everyone to stop asking. / Then she asked Dex to grade the tests.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "nervous",
+   "talk": true
+  },
+  {
+   "say": "His mom begged people to leave him alone. / They asked Dex if that was okay. He said yes.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "mom",
+    "dex"
+   ],
+   "face": "worried",
+   "others": "nervous"
+  },
+  {
+   "say": "Week three. Four hundred favours.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "dex"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "hundred",
+     "label": "FAVORS 400"
+    }
+   ]
+  },
+  {
+   "say": "He was painting the school fence at midnight. / With a toothbrush.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "dex"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Someone asked him to smile. / He did.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "dex"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "I'd waited all week to laugh. / Nothing came out.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I told him to go to bed. Yes. / Then someone asked him to get back up. Yes.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Then I remembered the tiny print. / If the winner steps down, second place takes over.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "second",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The little something. / It's the job.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "He can't say no. / So I just had to ask the right question.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I walked up to him at the fence.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Dex. / Do you want me to take it?",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "me",
+    "dex"
+   ],
+   "face": "worried",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "He put the toothbrush down. / And he started crying.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "dex"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Yes.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "dex"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "events": [
+    {
+     "word": "yes",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The number jumped off his head. / Onto mine.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "mine",
+     "label": "FAVORS 400",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Four hundred favours. / Eleven months to go.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Cass, can you carry this? / Yes.",
+   "at": "school",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "I gave Dex his pencil back. / Took me eight years.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "dex"
+   ],
+   "face": "dotSmile",
+   "others": "happyArcs"
+  },
+  {
+   "say": "Now he asks, Cass, do my homework? / Yes. / I hate him so much.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "events": [
+    {
+     "word": "yes",
+     "label": "FAVORS 401"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#school",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Winners Can Never Say No 🗳️ #shorts",
+  "description": "In this world, whoever wins the school election can't say no for a whole year. So I made sure the nicest kid in school won.",
+  "tiktok_caption": "Win the school election and you can't say no for a whole year 🗳️ So I made the nicest kid win.",
+  "instagram_caption": "The winner can't say no. For a year. 🗳️\n\nSo every year, the school votes for the nicest kid. This year, I made very sure that wasn't me.",
+  "pinned_comment": "Your classmate can't say no for a year. What do you ask first, or do you leave them alone?"
+ }
+}
