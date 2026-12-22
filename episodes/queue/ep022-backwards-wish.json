@@ -201,6 +201,10 @@
    "set": "kitchen",
    "time": "night"
   },
+  "hilldusk": {
+   "set": "nightField",
+   "time": "dusk"
+  },
   "dawn": {
    "set": "nightField",
    "time": "golden"
@@ -332,10 +336,14 @@
   {
    "say": "Grandpa kept a lantern on the hill behind our house. / He lit it every night, so I'd know he was there.",
    "at": "field",
-   "shot": "reveal",
-   "who": [],
+   "shot": "medium",
+   "who": [
+    "grandpa"
+   ],
+   "face": "dotSmile",
    "fx": [
-    "embers"
+    "embers",
+    "handflame"
    ]
   },
   {
@@ -352,12 +360,15 @@
   },
   {
    "say": "Last winter, Grandpa died. / Now Mom lights the lantern every night.",
-   "at": "home",
+   "at": "room",
    "shot": "medium",
    "who": [
     "mom"
    ],
-   "face": "worried"
+   "face": "worried",
+   "fx": [
+    "handflame"
+   ]
   },
   {
    "say": "And then the sun quit. / It didn't rise.",
@@ -456,8 +467,11 @@
   {
    "say": "The whole town came to my door. / The girl who can't pretend.",
    "at": "dark",
-   "shot": "wide",
-   "who": [],
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
    "crowd": "stunned"
   },
   {
@@ -572,14 +586,15 @@
   },
   {
    "say": "Now I light Grandpa's lantern myself, every evening.",
-   "at": "dusk",
+   "at": "hilldusk",
    "shot": "medium",
    "who": [
     "me"
    ],
    "face": "happyArcs",
    "fx": [
-    "embers"
+    "embers",
+    "handflame"
    ]
   },
   {
