@@ -218,16 +218,31 @@
   "after": {
    "set": "tabletPlaza",
    "time": "golden"
+  },
+  "campdawn": {
+   "set": "nightField",
+   "time": "golden"
+  },
+  "gateeve": {
+   "set": "fireCourtyard",
+   "time": "dusk"
   }
  },
  "beats": [
   {
    "say": "In this world, for one hour every evening, your thoughts float over your head. / In big letters.",
    "at": "square",
-   "shot": "wide",
-   "who": [],
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "nervous",
    "crowd": "calm",
    "events": [
+    {
+     "word": "float",
+     "label": "HUNGRY"
+    },
     {
      "word": "letters",
      "sound": "pop"
@@ -347,7 +362,13 @@
    "who": [
     "ash"
    ],
-   "face": "bigHappy"
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "loud",
+     "label": "LUNCH!"
+    }
+   ]
   },
   {
    "say": "Mom likes my dots. / She says they're the only quiet thing in our house.",
@@ -366,6 +387,7 @@
    "at": "camp",
    "shot": "wide",
    "who": [],
+   "crowd": "calm",
    "fx": [
     "embers"
    ],
@@ -428,6 +450,10 @@
    "face": "nervous",
    "events": [
     {
+     "word": "said",
+     "label": "CAKE DRAIN"
+    },
+    {
      "word": "cake",
      "face": "hollowShock"
     }
@@ -445,15 +471,28 @@
     {
      "word": "bucket",
      "sound": "pop"
+    },
+    {
+     "word": "letters",
+     "label": "DRAIN"
     }
    ]
   },
   {
    "say": "Every grown-up had the drain above them. / None of them could go.",
    "at": "street",
-   "shot": "wide",
-   "who": [],
-   "crowd": "worried"
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "worried",
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "drain",
+     "label": "DRAIN"
+    }
+   ]
   },
   {
    "say": "Then I looked up at the dots over me.",
@@ -462,7 +501,13 @@
    "who": [
     "me"
    ],
-   "face": "blank"
+   "face": "blank",
+   "events": [
+    {
+     "word": "dots",
+     "label": "..."
+    }
+   ]
   },
   {
    "say": "The only quiet thing in our house. / Maybe in town.",
@@ -567,7 +612,7 @@
    "face": "hollowShock",
    "events": [
     {
-     "word": "okay",
+     "word": "said",
      "label": "Kid Okay?",
      "sound": "pop"
     }
@@ -575,14 +620,14 @@
   },
   {
    "say": "By sunrise, the raiders had packed up and left.",
-   "at": "camp",
-   "shot": "wide",
+   "at": "campdawn",
+   "shot": "empty",
    "who": [],
-   "crowd": "stunned"
+   "crowd": "none"
   },
   {
    "say": "He decided there was no secret way.",
-   "at": "camp",
+   "at": "campdawn",
    "shot": "medium",
    "who": [
     "raider"
@@ -600,7 +645,7 @@
   },
   {
    "say": "Now I stand at the gate every thinking hour.",
-   "at": "after",
+   "at": "gateeve",
    "shot": "medium",
    "who": [
     "me"
@@ -609,12 +654,18 @@
   },
   {
    "say": "Over my head, there's still just three little dots.",
-   "at": "after",
+   "at": "gateeve",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "dotSmile"
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "dots",
+     "label": "..."
+    }
+   ]
   },
   {
    "say": "Behind them, I'm picturing Mom's kitchen.",
