@@ -172,6 +172,10 @@
   "after": {
    "set": "tabletPlaza",
    "time": "golden"
+  },
+  "sunk": {
+   "set": "tabletPlaza",
+   "time": "night"
   }
  },
  "beats": [
@@ -354,6 +358,7 @@
    "at": "town",
    "shot": "empty",
    "who": [],
+   "crowd": "none",
    "sound": "riser_fear",
    "events": [
     {
@@ -384,6 +389,7 @@
    "at": "town",
    "shot": "empty",
    "who": [],
+   "crowd": "none",
    "fx": [
     "smoke"
    ]
@@ -407,6 +413,7 @@
    "at": "town",
    "shot": "empty",
    "who": [],
+   "crowd": "none",
    "fx": [
     "smoke"
    ],
@@ -447,6 +454,7 @@
    "at": "street",
    "shot": "empty",
    "who": [],
+   "crowd": "none",
    "fx": [
     "smoke"
    ],
@@ -481,7 +489,8 @@
    "who": [
     "me"
    ],
-   "face": "neutralTalk"
+   "face": "neutralTalk",
+   "crowd": "none"
   },
   {
    "say": "And I had nine years of every hiding spot in town.",
@@ -500,6 +509,7 @@
     "me"
    ],
    "face": "worried",
+   "crowd": "none",
    "fx": [
     "smoke"
    ]
@@ -544,13 +554,13 @@
   },
   {
    "say": "Behind us, the square sank into the tunnels.",
-   "at": "square",
+   "at": "sunk",
    "shot": "reveal",
    "who": [],
    "fx": [
     "smoke"
    ],
-   "crowd": "stunned",
+   "crowd": "none",
    "events": [
     {
      "word": "sank",
@@ -567,14 +577,23 @@
    "crowd": "stunned"
   },
   {
-   "say": "I found Vesper last, inside a hay cart. / She hugged me.",
+   "say": "I found Vesper last, inside a hay cart.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "She hugged me.",
    "at": "field",
    "shot": "group",
    "who": [
     "vesper",
     "me"
    ],
-   "face": "hollowShock",
+   "face": "bigHappy",
    "others": "bigHappy"
   },
   {
@@ -603,15 +622,24 @@
    ]
   },
   {
-   "say": "Her first law made me the seeker. / Nobody calls me First now.",
+   "say": "Her first law made me the seeker.",
    "at": "after",
    "shot": "group",
    "who": [
-    "me",
-    "vesper"
+    "vesper",
+    "me"
    ],
-   "face": "bigHappy",
-   "others": "smug"
+   "face": "smug",
+   "others": "bigHappy"
+  },
+  {
+   "say": "Nobody calls me First now.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
   }
  ],
  "hashtags": [

@@ -1,0 +1,548 @@
+{
+ "id": "ep049-lost-tempers",
+ "title": "Lost Tempers Go In Drawers 🗄️",
+ "voice": "af_heart",
+ "music": "funny",
+ "names": [
+  "Noor",
+  "Benny"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a3a1c",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#8a3a1c"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "benny": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#c9a878"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#a8c9a8"
+    },
+    "sleeves": {
+     "color": "#a8c9a8"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "dentist": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#7ad0e0"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "office": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "late": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "At my lost-and-found, people lose more than umbrellas.",
+   "at": "office",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "umbrellas",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Lose your temper, your nerve or your marbles, / and it turns up in one of our drawers.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Thirty days unclaimed, and anyone can sign it out. / And feel it.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "sound": "hit"
+  },
+  {
+   "say": "The dentist borrows nerve every Monday.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "dentist"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The mayor once handed in his sense of humour. / Unopened.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Last spring, a man lost his marbles at a wedding. / Drawer six. He cried when we found them.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I talk fast. And a lot. Over people. / It's efficient.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "I can finish your sentence before you know what it's about. / Customers love it. Probably.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "Benny comes in every Thursday. / He starts a sentence. Somebody talks over him. / Usually me.",
+   "at": "office",
+   "shot": "group",
+   "who": [
+    "benny",
+    "me"
+   ],
+   "face": "blank",
+   "others": "smug"
+  },
+  {
+   "say": "In four years, he has never finished one.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I know his order. A lost umbrella form, never filled in. / I've never heard him ask for it. I say it for him.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "And he always leaves without signing anything out.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "One Thursday, Benny signed out every unclaimed temper we had.",
+   "at": "office",
+   "shot": "medium",
+   "who": [
+    "benny"
+   ],
+   "face": "grittedAngry",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "temper",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Forty of them.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "forty",
+     "label": "40 TEMPERS",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He walked out into the street and roared.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "events": [
+    {
+     "word": "roared",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He yelled at a lamp post. / He yelled at a cloud. It left.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "benny"
+   ],
+   "face": "scream",
+   "talk": true
+  },
+  {
+   "say": "He told the town fountain exactly what he thought of it. / It deserved most of it.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "benny"
+   ],
+   "face": "scream",
+   "talk": true
+  },
+  {
+   "say": "The mayor shouted at him to calm down. / Then the mayor lost his temper too.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "benny"
+   ],
+   "face": "angryTalk",
+   "others": "scream",
+   "talk": true
+  },
+  {
+   "say": "It landed in our drawer. / Benny came back and signed that one out too.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "too",
+     "label": "41"
+    }
+   ]
+  },
+  {
+   "say": "The guard tried to talk him down. / Gently. Slowly. With hand signals.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "nervous",
+   "gesture": "handUpQuick"
+  },
+  {
+   "say": "The guard lost his too. / Forty-two.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "forty-two",
+     "label": "42"
+    }
+   ]
+  },
+  {
+   "say": "I chased him with the sign-out sheet. / I talked very fast about rules.",
+   "at": "late",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "He roared so loud my hair moved.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "roared",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Four years of Thursdays. / He'd never signed anything out. / So why did he keep coming in?",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "He wasn't there to borrow something. / He was there to report something lost.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "lost",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And every single week, I talked over him.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "So I asked. / What did you lose, Benny?",
+   "at": "late",
+   "shot": "group",
+   "who": [
+    "me",
+    "benny"
+   ],
+   "face": "worried",
+   "others": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "And then I shut up.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Which was very, very hard. / My mouth kept trying to help.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "It took him a really long time.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "blank",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Anyone listening, he said. / I lost anyone listening to me.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "worried",
+   "talk": true,
+   "events": [
+    {
+     "word": "listening",
+     "n": 2,
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I listened. / For an hour. I didn't say one word.",
+   "at": "late",
+   "shot": "group",
+   "who": [
+    "me",
+    "benny"
+   ],
+   "face": "blank",
+   "others": "neutralTalk"
+  },
+  {
+   "say": "He talked about his sister. His job. A dog he had once. / None of it was boring. I'd just never let it finish.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Then he handed the tempers back. / Forty-two. Twenty. Two. One.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "benny"
+   ],
+   "face": "dotSmile",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "twenty",
+     "label": "20"
+    }
+   ]
+  },
+  {
+   "say": "He kept the last one. / Mine, he said. Very politely.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "benny"
+   ],
+   "face": "smug",
+   "talk": true,
+   "events": [
+    {
+     "word": "mine",
+     "label": "1"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Lost Tempers Go In Drawers 🗄️ #shorts",
+  "description": "At my lost-and-found, people lose more than umbrellas. Lose your temper, and it turns up in one of our drawers. Then the quietest man in town signed out forty of them."
+ }
+}

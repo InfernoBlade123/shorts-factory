@@ -1,0 +1,495 @@
+{
+ "id": "ep046-two-cups",
+ "title": "Nobody Pours Their Own Water 🏜️",
+ "voice": "am_fenrir",
+ "music": "sad",
+ "names": [
+  "Idris",
+  "Petra"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8a06a",
+     "trim": "#6a3414"
+    },
+    "sleeves": {
+     "color": "#c8a06a"
+    },
+    "legs": {
+     "color": "#6a5a3a",
+     "shoes": "#3a2a1c"
+    }
+   }
+  },
+  "petra": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#6a3a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a6a8a",
+     "trim": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#3a6a8a"
+    },
+    "legs": {
+     "color": "#6a5a3a",
+     "shoes": "#3a2a1c"
+    }
+   }
+  },
+  "leader": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#e8dcc0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a3a1c",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#8a3a1c"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "market": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "trail": {
+   "set": "nightField",
+   "time": "day"
+  },
+  "storm": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "nightField",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, nobody can pour their own water.",
+   "at": "market",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "water",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "Pour it into your own cup, and it lands as sand.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "sand",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So people with friends look shiny. / People nobody likes look a bit crunchy.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "leader"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Asking someone if you can pour for them is basically flirting.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "petra"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "And refusing to let someone pour for you is the rudest thing you can do.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "leader"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "Out here in the caravan, everyone pours for everyone. All day.",
+   "at": "trail",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "I don't. / I pay one coin a cup, and I keep the receipts.",
+   "at": "trail",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "coin",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "That way, I never owe anybody anything.",
+   "at": "trail",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I keep a whole box of receipts. / Petra calls it my friendship box. / It isn't funny.",
+   "at": "trail",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Petra pours for free. / For anyone. Even the camels.",
+   "at": "trail",
+   "shot": "medium",
+   "who": [
+    "petra"
+   ],
+   "face": "happyArcs",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "I told her once that free things are worth nothing. / She hasn't spoken to me since.",
+   "at": "trail",
+   "shot": "group",
+   "who": [
+    "petra",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "smug"
+  },
+  {
+   "say": "That was two months ago. / We've crossed most of a desert without one word.",
+   "at": "trail",
+   "shot": "close",
+   "who": [
+    "petra"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Our leader says the desert sorts people out. / Then he made us walk at opposite ends.",
+   "at": "trail",
+   "shot": "close",
+   "who": [
+    "leader"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "On the ninth day, a sandstorm split the caravan in two.",
+   "at": "storm",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "smoke"
+   ],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "split",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "When it cleared, it was just the two of us. / Me and Petra.",
+   "at": "storm",
+   "shot": "group",
+   "who": [
+    "me",
+    "petra"
+   ],
+   "face": "hollowShock",
+   "others": "blank"
+  },
+  {
+   "say": "Two full waterskins. / Two dry mouths.",
+   "at": "storm",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "My coins were gone in the storm. / She wouldn't have taken them anyway.",
+   "at": "storm",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I waited for her to give in and pour for me.",
+   "at": "storm",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "She waited for me.",
+   "at": "storm",
+   "shot": "close",
+   "who": [
+    "petra"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Neither of us said a word. / Pride is very heavy. And somehow also very dry.",
+   "at": "storm",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "We walked all night like that. Side by side. Dry.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "me",
+    "petra"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I tried pouring my own, really fast. / Sand. Hot sand.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "sand",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I offered to pour for her, if she poured for me first. / She laughed. / Which used up water.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "petra",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "deadpan"
+  },
+  {
+   "say": "By the second night, she started swaying.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "petra"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "She'd been in worse shape than me all along. / She'd poured her share for other people all week.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "If I poured for her, she could drink. / And walk off. / She owed me nothing. She'd made that very clear.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I poured her a cup anyway.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "poured",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "Water. / Clear, cold water.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "petra"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "cold",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "She drank it. / All of it.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "petra"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Then she stood up, and walked off into the dark.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "petra"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I sat there with my empty cup. / I didn't call after her.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Fair enough. / Two months ago, I'd have done the same.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "My mouth was so dry I couldn't swallow.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Then, footsteps.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "footsteps",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Petra sat down next to me. / She didn't look at me.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "petra",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "hollowShock"
+  },
+  {
+   "say": "Cup, she said.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "petra"
+   ],
+   "face": "blank",
+   "talk": true,
+   "events": [
+    {
+     "word": "cup",
+     "sound": "ding"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#desert",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Nobody Pours Their Own Water 🏜️ #shorts",
+  "description": "In this world, nobody can pour their own water. Pour it into your own cup, and it lands as sand. I pay a coin a cup, so I never owe anybody anything."
+ }
+}

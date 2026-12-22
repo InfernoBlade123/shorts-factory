@@ -1,0 +1,551 @@
+{
+ "id": "ep047-tipping-island",
+ "title": "Our Island Tips Toward Crowds 🏝️",
+ "voice": "af_bella",
+ "music": "funny",
+ "names": [
+  "Marisol",
+  "Teo",
+  "Jules",
+  "Rosa"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e8c040",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a4a8a",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "teo": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#6a3a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2a4a8a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "jules": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c8282c",
+     "color2": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "rosa": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bun",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3fbf7a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "sky": {
+   "set": "aerialKingdoms",
+   "time": "day"
+  },
+  "east": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "west": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "after": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Our island tips toward wherever the most people are standing.",
+   "at": "sky",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "tips",
+     "shake": "tremble",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "It has always been like this. / Nobody remembers why. We just walk around a lot.",
+   "at": "sky",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Twenty extra people on one side, and marbles start rolling. / Two hundred, and people start rolling.",
+   "at": "sky",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "people",
+     "n": 2,
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "So every party needs a second party, on the other side of town.",
+   "at": "east",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "At school, you can't sit with your friends at lunch. / You sit with exactly the right number of strangers.",
+   "at": "west",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Our most popular boy is the mayor's son, Teo. / He has to jog everywhere.",
+   "at": "east",
+   "shot": "run",
+   "who": [
+    "teo"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "When he stops to tie his shoe, three houses lean over to look.",
+   "at": "east",
+   "shot": "close",
+   "who": [
+    "teo"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I'm the balance warden. / I count people, and blow a whistle when one side gets heavy.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Nobody respects the whistle.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "whistle",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I don't talk to people much. / I talk to my notebook. In rhyme.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "My satchel is very full. / Don't ask.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "On Saturday, a couple started breaking up on the east edge. / Loudly.",
+   "at": "east",
+   "shot": "group",
+   "who": [
+    "rosa",
+    "jules"
+   ],
+   "face": "angryTalk",
+   "others": "grittedAngry",
+   "talk": true,
+   "sound": "riser"
+  },
+  {
+   "say": "Everyone went to watch.",
+   "at": "east",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Rosa said Jules forgot their anniversary. / Jules said Rosa forgot his birthday. Twice.",
+   "at": "east",
+   "shot": "group",
+   "who": [
+    "jules",
+    "rosa"
+   ],
+   "face": "angryTalk",
+   "others": "angryFrown",
+   "talk": true
+  },
+  {
+   "say": "Ninety extra people. / A hundred and forty.",
+   "at": "east",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "forty",
+     "label": "+140",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "Over on the west side, the houses were lifting off the ground.",
+   "at": "west",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "lifting",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I blew the whistle. / Nobody even turned around.",
+   "at": "east",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "whistle",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The mayor ordered everyone back west. / Then he stayed to watch too.",
+   "at": "east",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "Free soup on the west side, I shouted. / Nobody cared. This was better than soup.",
+   "at": "east",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "talk": true
+  },
+  {
+   "say": "A hundred and eighty. / A fountain slid past me.",
+   "at": "east",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "eighty",
+     "label": "+180",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Nobody moves for rules. / They only move for better gossip.",
+   "at": "east",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "And the best gossip on the whole island was in my satchel.",
+   "at": "east",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "satchel",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I ran west, climbed the wall, and shouted, attention.",
+   "at": "west",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "gesture": "armsUp"
+  },
+  {
+   "say": "I have written forty love poems to Teo. / I am going to read them. Now.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "events": [
+    {
+     "word": "forty",
+     "label": "40 POEMS",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Half the island sprinted west.",
+   "at": "west",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "sprinted",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Poem one. / Your hair is like a cloud that goes to the gym.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "Poem six is mostly about his elbows.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "Poem eleven rhymes Teo with volcano. / It doesn't. I tried very hard.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "The island levelled out. / Somewhere, a marble stopped rolling.",
+   "at": "sky",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "levelled",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Teo heard every single poem. / He was very polite about it. Then he jogged away.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "teo"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The couple got back together. / To talk about my poems.",
+   "at": "east",
+   "shot": "group",
+   "who": [
+    "rosa",
+    "jules"
+   ],
+   "face": "laugh",
+   "others": "laugh"
+  },
+  {
+   "say": "The mayor asked for a copy. / For the town records, he said.",
+   "at": "west",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Now, whenever the island tips, they send for me.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I'm on poem ninety.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "ninety",
+     "label": "POEM 90"
+    }
+   ]
+  },
+  {
+   "say": "Teo has moved to the east side. / Twice.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Our Island Tips Toward Crowds 🏝️ #shorts",
+  "description": "Our island tips toward wherever the most people are standing. I'm the balance warden. Then a couple started breaking up on the east edge, and everyone went to watch."
+ }
+}

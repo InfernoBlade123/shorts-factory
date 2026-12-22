@@ -1,0 +1,503 @@
+{
+ "id": "ep048-museum-nap",
+ "title": "Don't Nap In The Museum 🏛️",
+ "voice": "am_fenrir",
+ "music": "chill",
+ "names": [
+  "Hugo",
+  "Agnes"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#2a3a5a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "agnes": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bun",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#2a3a5a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "visitor": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#e8dcc0",
+     "color2": "#8a6a3a"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "friend": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "sidePart",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#c8282c",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "hall": {
+   "set": "waterCourtyard",
+   "time": "night"
+  },
+  "pale": {
+   "set": "waterCourtyard",
+   "time": "dusk"
+  },
+  "dawn": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "The newest exhibit in our museum is my boss.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "boss",
+     "label": "MEANEST GUARD",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Fall asleep inside our museum, and you become part of the collection.",
+   "at": "hall",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "collection",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You freeze. / A little plaque appears, saying what you are.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "visitor"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "plaque",
+     "label": "UNCLE, SNORING"
+    }
+   ]
+  },
+  {
+   "say": "You only wake up when somebody says one true thing about you that the plaque leaves out. / Something they saw with their own eyes.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "And if you're still frozen at sunrise, you stay that way. / That's the whole east wing.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "sunrise",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "It's why the night guards drink so much coffee.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Last year, a guard yawned next to a vase. / He's still there. His plaque says, Guard, Yawning.",
+   "at": "hall",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none"
+  },
+  {
+   "say": "I started three nights ago.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Agnes is the head guard. / The first night, she said my shoes squeak, my keys jangle and my face is loud.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "agnes"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "The second night, she timed my rounds. / I was four seconds slow. She wrote it down.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "She gave me the soft chair by the door, and said it was broken. / Don't sit in it, she said. It wobbles.",
+   "at": "hall",
+   "shot": "group",
+   "who": [
+    "agnes",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "nervous",
+   "talk": true
+  },
+  {
+   "say": "I didn't sit in it. / I'm not an idiot.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Every night she sat on the hard bench by the bones. / I figured it helped her glare at me.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "Tonight, I found her on the bench by the dinosaur bones. / Frozen.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "agnes"
+   ],
+   "face": "blank",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "frozen",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Her plaque said, Meanest Guard Alive.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "alive",
+     "label": "MEANEST GUARD"
+    }
+   ]
+  },
+  {
+   "say": "Sunrise was in two hours.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "If she stayed frozen, I'd be head guard by breakfast. / I didn't want it like that.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "A visitor had dozed off by the gift shop too. / His friend said, he cries at statues.",
+   "at": "hall",
+   "shot": "group",
+   "who": [
+    "friend",
+    "visitor"
+   ],
+   "face": "smug",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "He woke up straight away. / Crying.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "visitor"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "crying",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So I tried. / She's strict.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Nothing. / Strict is inside mean.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "She hates me. / Also inside mean.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "She's good at her job. / I'd never actually seen her do her job. Only mine.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "She smells like coffee. / The plaque didn't even flicker. Everyone here smells like coffee.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "I'd known her for three nights. / What had I actually seen?",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "The windows were starting to go pale.",
+   "at": "pale",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I sat down to think. / In the soft chair.",
+   "at": "pale",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "It didn't wobble. / It never had.",
+   "at": "pale",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "wobble",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "It was the only good chair in the building. / And she'd lied, so I'd think I was taking a broken one.",
+   "at": "pale",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I stood in front of her and said it out loud. / You gave me the good chair. And you pretended it was broken.",
+   "at": "pale",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "The plaque cracked.",
+   "at": "pale",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "cracked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "She blinked.",
+   "at": "pale",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "She looked at me. / Then at the chair.",
+   "at": "pale",
+   "shot": "group",
+   "who": [
+    "agnes",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "nervous"
+  },
+  {
+   "say": "That's broken, she said.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "agnes"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#museum",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Don't Nap In The Museum 🏛️ #shorts",
+  "description": "Fall asleep inside our museum, and you become part of the collection. The newest exhibit is my boss. Her plaque says Meanest Guard Alive."
+ }
+}

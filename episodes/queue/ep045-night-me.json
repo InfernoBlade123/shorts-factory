@@ -1,0 +1,558 @@
+{
+ "id": "ep045-night-me",
+ "title": "Your Mirror Does What You Skip 🪞",
+ "voice": "af_heart",
+ "music": "tense",
+ "names": [
+  "Suki",
+  "Dario"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c84a8a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c84a8a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "refl": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c84a8a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c84a8a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "dario": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a4a8a",
+     "strip": "#e8c040",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a4a8a",
+     "cuff": "#e8c040"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "homenight": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "homedusk": {
+   "set": "kitchen",
+   "time": "dusk"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "plazadusk": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, whatever you chicken out of, your reflection does instead.",
+   "at": "homenight",
+   "shot": "group",
+   "who": [
+    "me",
+    "refl"
+   ],
+   "face": "blank",
+   "others": "smug",
+   "events": [
+    {
+     "word": "instead",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "That night. As you. While you sleep.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "refl"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Skip sending back a cold coffee, and next morning there's a note. / Your reflection sent it back. Twice.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "angryFrown",
+   "talk": true
+  },
+  {
+   "say": "Every time you skip something, a number over your reflection goes up by one. / Do something scary yourself, and it goes down.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "refl"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "up",
+     "label": "+1",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "At one hundred, you swap. / For good. You're the one in the glass.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "glass",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I skip everything.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I've lived on my street for nineteen years. / I don't know one neighbor's name. My reflection knows all of them.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I've never sent back a wrong order in my life. / My reflection has a reputation at the cafe.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I never answered Dario about the beach. / Somebody did. With a winky face.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "dario",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "hollowShock"
+  },
+  {
+   "say": "Lately, Dario says he likes night me better. / Night me is braver. Night me is funnier.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "dario"
+   ],
+   "face": "dotSmile",
+   "talk": true
+  },
+  {
+   "say": "And every night, my reflection hums the same song.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "refl"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "The open mic song. / The one I signed up for in spring, and never sang.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Last week, I looked in the mirror. / Ninety-nine.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "refl"
+   ],
+   "face": "smug",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "ninety-nine",
+     "label": "99",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "One more skip, and I'm the reflection.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "The open mic was tonight.",
+   "at": "homedusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Mom asked if I was going. / I said maybe. Maybe counts as a skip.",
+   "at": "homedusk",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "neutralTalk",
+   "others": "nervous",
+   "talk": true
+  },
+  {
+   "say": "When I got home, my reflection was already dressed. / My good jacket. My hair done. Smiling.",
+   "at": "homedusk",
+   "shot": "group",
+   "who": [
+    "refl",
+    "me"
+   ],
+   "face": "smug",
+   "others": "hollowShock"
+  },
+  {
+   "say": "I tried something smaller first. / Say hi to a stranger. That counts.",
+   "at": "plazadusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "crowd": "calm"
+  },
+  {
+   "say": "I stood next to a man for four minutes. / He left. / I said hi to the space where he'd been.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Still ninety-nine.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Dario was in the square. / Waiting for night me.",
+   "at": "plazadusk",
+   "shot": "medium",
+   "who": [
+    "dario"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "The host read out my name. / My legs started walking to the exit on their own.",
+   "at": "plazadusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "If I left, it would sing. / It would sing better than me. Everyone would like it more.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "And I'd be glass. Forever.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I turned around and walked onto the stage.",
+   "at": "plazadusk",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I sang. / Badly.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "badly",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "My voice cracked on the first line. / And the second.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "talk": true
+  },
+  {
+   "say": "Somebody coughed. / I kept going.",
+   "at": "plazadusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "crowd": "stunned"
+  },
+  {
+   "say": "I finished the whole song. / Every terrible note.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "Nobody threw anything. / One man said, brave. Which is what people say about bad haircuts.",
+   "at": "plazadusk",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Dario clapped first. / Loudest.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "dario"
+   ],
+   "face": "bigHappy",
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "clapped",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "That night, the mirror said ninety-eight.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "refl"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "ninety-eight",
+     "label": "98"
+    }
+   ]
+  },
+  {
+   "say": "Now I do one scary thing a day. / I sent back a coffee. I said no to my cousin. / I'm at three.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "three",
+     "label": "3"
+    }
+   ]
+  },
+  {
+   "say": "Last night, I turned off the light to go to sleep.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "My reflection waved goodnight.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "refl"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "waved",
+     "gesture": "wave"
+    }
+   ]
+  },
+  {
+   "say": "I hadn't moved.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#mirror",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Your Mirror Does What You Skip 🪞 #shorts",
+  "description": "In this world, whatever you chicken out of, your reflection does instead. At one hundred, you swap. Mine just hit ninety-nine."
+ }
+}
