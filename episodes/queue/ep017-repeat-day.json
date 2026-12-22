@@ -194,7 +194,7 @@
   },
   "fall": {
    "set": "waterCourtyard",
-   "time": "dusk"
+   "time": "day"
   },
   "after": {
    "set": "waterStreet",

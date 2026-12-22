@@ -413,7 +413,7 @@
    ]
   },
   {
-   "say": "Then came the morning the army arrived.",
+   "say": "Then came the evening the army arrived.",
    "at": "camp",
    "shot": "wide",
    "who": [],
@@ -613,7 +613,7 @@
    "who": [
     "queen"
    ],
-   "face": "hollowShock",
+   "face": "blank",
    "sound": "heartbeat"
   },
   {
