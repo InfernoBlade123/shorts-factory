@@ -1,0 +1,515 @@
+{
+ "id": "ep058-ten-chimes",
+ "title": "Never Trust The Town Clock 🕰️",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Arlo"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a3414",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#6a3414"
+    },
+    "legs": {
+     "color": "#3a2a1c",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "stranger": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#3a3a3a"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "tower": {
+   "set": "aerialKingdoms",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "In my town, our bodies obey the town clock.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "clock",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "Seven chimes, and everyone wakes up. / Noon, and everyone starts chewing, even with nothing in their mouth.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "Ten chimes, and you drop. Wherever you are. / Asleep until seven.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "drop",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "People plan their whole lives around it. / Nobody starts a bath after half past nine.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "First dates end at a quarter to ten, sharp. / Nobody here has ever seen the end of a long movie.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I'm the clockmaker's apprentice. / I polish the bells.",
+   "at": "tower",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "The clockmaker says I'm the only one he trusts up there.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I wear cotton in my ears at work, so the chimes don't knock me out mid-polish.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "cotton",
+     "label": "COTTON",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Funny thing. / The chemist sells a surprising amount of cotton. / I never asked who to.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Last Friday, just after one in the afternoon, the clock struck ten.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "ten",
+     "label": "10",
+     "shake": "rumble",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "The whole town dropped. / Mid-sentence. Mid-step. Mid-sneeze.",
+   "at": "square",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "dropped",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The mailman fell asleep in a hedge. / The mayor fell asleep mid-speech.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "And Grandma fell asleep at the stove. / Her pot started to smoke.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "I still had my cotton in. / I was the only one awake in town.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I shook people. Nothing. / I yelled. Nothing.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "talk": true
+  },
+  {
+   "say": "I dragged Grandma outside. / That took ten minutes. There were three hundred more people.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "me",
+    "grandma"
+   ],
+   "face": "grittedAngry",
+   "others": "eyesClosedTalk",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Only seven chimes wake you up. / So I ran for the clock tower.",
+   "at": "square",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "The big hand was heavier than a door. / I pushed. It didn't budge.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "I hung off it like a pull-up bar. / It creaked an inch, and stopped.",
+   "at": "tower",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "creaked",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "I wasn't heavy enough.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The tower is full of spare bell weights. / I stuffed them in every pocket I had. / And my hat.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I hung on again, heavy as a fridge.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "My arms were screaming. / Somewhere below me, a pot was still smoking.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The hand groaned. / It swung all the way round, to seven.",
+   "at": "tower",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "groaned",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Seven chimes rang out over the whole town.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "chimes",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "Three hundred people sat up, yawned and stretched.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Grandma went straight back to her pot like nothing had happened.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Nobody remembered a thing. / They just felt like they'd had a lovely nap.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "I set the clock right, and climbed down, still full of weights.",
+   "at": "square",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "But clock hands don't jump nine hours by themselves.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "themselves",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "That night, at ten, I kept my cotton in and watched from my window.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "The whole street dropped, like always.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "dropped",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "Except one man.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "stranger"
+   ],
+   "face": "blank",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "He stood under a lamp and looked straight up at my window.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "stranger"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Then, very carefully, he lay down.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "stranger"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "carefully",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#mystery",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Never Trust The Town Clock 🕰️ #shorts",
+  "description": "In my town, our bodies obey the town clock. Ten chimes, and you drop asleep wherever you are. Last Friday, just after one in the afternoon, the clock struck ten."
+ }
+}

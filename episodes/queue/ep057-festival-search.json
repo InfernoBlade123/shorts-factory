@@ -1,0 +1,540 @@
+{
+ "id": "ep057-festival-search",
+ "title": "Searching Hides What You Lost 🔦",
+ "voice": "am_fenrir",
+ "music": "chill",
+ "names": [
+  "Dov",
+  "Lotte"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a4a8a",
+     "color2": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#6a5a3a",
+     "shoes": "#3a2a1c"
+    }
+   }
+  },
+  "lotte": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8dcc0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e87aa8",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#e87aa8"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "fest": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "night": {
+   "set": "tabletPlaza",
+   "time": "night"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, anything you look for hides from you. / Until you stop looking.",
+   "at": "fest",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "hides",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Lose your keys, and they're gone. / Look for a spoon instead, and there are your keys.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "My dad found his glasses last week while looking for the cat.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "So the trick to finding anything is genuinely forgetting about it. / Most people are terrible at that.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Our lost-and-found is just a room where people go to think about something else.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Our summer festival is the biggest night of the year.",
+   "at": "fest",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "It ends with a dance called the Noodle. / It's so stupid, nobody can think about anything else while doing it.",
+   "at": "fest",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "gesture": "cheerLoop",
+   "events": [
+    {
+     "word": "Noodle",
+     "label": "NOODLE"
+    }
+   ]
+  },
+  {
+   "say": "This year, the mayor asked me to watch her daughter, Lotte.",
+   "at": "fest",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "me"
+   ],
+   "face": "neutralTalk",
+   "others": "nervous",
+   "talk": true
+  },
+  {
+   "say": "Lotte is six. / She falls asleep anywhere, and she's very small.",
+   "at": "fest",
+   "shot": "close",
+   "who": [
+    "lotte"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Once, she fell asleep standing up, inside a coat rack.",
+   "at": "fest",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I turned around to get a lemonade. / When I turned back, Lotte was gone.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "gone",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I looked everywhere. Under tables. Behind tents. In the lemonade barrel, just in case. / That made it worse.",
+   "at": "night",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Then the mayor found out.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "scream",
+   "talk": true
+  },
+  {
+   "say": "Three hundred people grabbed lanterns and started searching.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "Everybody wanted to be the one who found her.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Lotte had never been so hidden in her life.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The guard searched under every table. / Harder. Then even harder. / Worse.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Someone yelled, everybody, stop looking!",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Everyone stood still. / Peeking.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "nervous",
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "peeking",
+     "label": "STILL LOOKING"
+    }
+   ]
+  },
+  {
+   "say": "You can't stop looking for a lost kid. / Nobody can.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I sat on a hay bale with my head in my hands.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Behind me, the band was packing up their drums.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The drummer always ends the festival with the Noodle. / Tonight, nobody had felt like dancing.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The Noodle.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "Noodle",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Nobody can think during the Noodle. / That's the whole point of it.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I ran to the stage, grabbed the drumsticks and started the beat.",
+   "at": "night",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "events": [
+    {
+     "word": "beat",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "The mayor screamed at me to stop. / I didn't.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "me"
+   ],
+   "face": "scream",
+   "others": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "Somebody's foot started tapping. / Then another.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "nervous",
+   "crowd": "calm"
+  },
+  {
+   "say": "Three hundred people, mid-search, started doing the Noodle.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "Noodle",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "Wiggling. Flapping. / Forgetting.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "laugh",
+   "gesture": "cheerLoop",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Even the mayor. / She was crying and Noodling at the same time.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "Then a very small voice from behind the stage asked, is it the Noodle?",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "small",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Lotte walked out, rubbing her eyes.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "lotte"
+   ],
+   "face": "blank",
+   "crowd": "stunned"
+  },
+  {
+   "say": "She'd been asleep behind the drums the whole time. / Three feet from where I'd been standing.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The mayor grabbed her and didn't let go.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "lotte"
+   ],
+   "face": "bigHappy",
+   "others": "eyesClosedTalk"
+  },
+  {
+   "say": "Lotte asked who won the Noodle. / Nobody had any idea.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "lotte"
+   ],
+   "face": "blank",
+   "talk": true
+  },
+  {
+   "say": "The mayor kept Noodling, though. / With Lotte on her hip. For an hour. Just to be safe.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "laugh",
+   "gesture": "cheerLoop",
+   "crowd": "cheer"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#festival",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Searching Hides What You Lost 🔦 #shorts",
+  "description": "In this world, anything you look for hides from you until you stop looking. At the festival, I lost the mayor's daughter. Then three hundred people started searching."
+ }
+}

@@ -1,0 +1,589 @@
+{
+ "id": "ep055-owner-fire",
+ "title": "Burning Houses Only Obey Owners 🔥",
+ "voice": "af_heart",
+ "music": "funny",
+ "names": [
+  "Nadia",
+  "Gristle"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e8c040",
+     "trim": "#6a3414"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "gristle": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a3a3a",
+     "trim": "#8a6a3a"
+    },
+    "sleeves": {
+     "color": "#3a3a3a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "chief": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "uncle": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "curly",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3fbf7a",
+     "color2": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Seven houses on our street were on fire, and the fire brigade was just standing there. / Politely.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "flames",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "politely",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Where I live, only the owner can put out a fire.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "owner",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Anyone else's water just hisses and does nothing. / So firefighters mostly run around shouting, whose is this?",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "chief"
+   ],
+   "face": "scream",
+   "talk": true,
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "hisses",
+     "sound": "hiss"
+    }
+   ]
+  },
+  {
+   "say": "If the owner's out shopping, you wait. / Nobody here owns anything they can't run home to.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Last summer, the library burned for three days. / The librarian was on a cruise.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My uncle once sold his burning hat to a stranger for a penny. / The stranger stamped it out. / They're still friends.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "uncle"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I've been saving for new boots since spring. / Seven coins. I keep them in my sock.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "seven",
+     "label": "7 COINS",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "All seven burning houses belong to one man. / Mr. Gristle.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "gristle"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "Gristle",
+     "label": "OWNER"
+    }
+   ]
+  },
+  {
+   "say": "The families were safe, standing on the street in their slippers.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Mr. Gristle was sitting on the curb, eating an apple.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "gristle"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "He would not lift a bucket. / Let them burn, he said. I'll build better ones.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "gristle"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "The chief threw a whole barrel at one door. / Hiss. Nothing.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "chief"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "steam"
+   ],
+   "events": [
+    {
+     "word": "hiss",
+     "sound": "hiss"
+    }
+   ]
+  },
+  {
+   "say": "A grandma begged him. A baby cried at him. / He took another bite.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "gristle"
+   ],
+   "face": "worried",
+   "others": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "The flames reached the second floors.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "flames",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "second",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then I thought about my uncle's hat.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "hat",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I took off my sock and walked up to Mr. Gristle.",
+   "at": "street",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "One coin per house, I said. / Seven coins. Seven houses.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "me",
+    "gristle"
+   ],
+   "face": "grittedAngry",
+   "others": "smug",
+   "talk": true
+  },
+  {
+   "say": "He laughed so hard he dropped his apple. / Deal. They're ash anyway.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "gristle"
+   ],
+   "face": "laugh",
+   "talk": true
+  },
+  {
+   "say": "He shook my hand. In front of the whole street.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "gristle",
+    "me"
+   ],
+   "face": "smug",
+   "others": "grittedAngry",
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "shook",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "That made them mine.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "mine",
+     "label": "OWNER",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I grabbed a bucket. / One splash, and the first house went out like a birthday candle.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "steam"
+   ],
+   "events": [
+    {
+     "word": "splash",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "I ran to the next one. Splash. Out.",
+   "at": "street",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "whip": true,
+   "events": [
+    {
+     "word": "splash",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "The families ran behind me with buckets, cheering every hiss.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "fx": [
+    "steam"
+   ]
+  },
+  {
+   "say": "Then the next house. And the next. / My arms were shaking. My sock was on fire. A little.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The last house was the worst. / Half the roof was already gone.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "flames",
+    "smoke"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I threw the last bucket from the street.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "threw",
+     "gesture": "castForward",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "Hiss. / Out.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "steam"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Every family cheered. The firefighters cheered. / The chief cried a bit.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Mr. Gristle stood up and said he'd like to buy them back now.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "gristle"
+   ],
+   "face": "nervous",
+   "talk": true
+  },
+  {
+   "say": "I said I was busy. / I was moving families into my houses.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Mr. Gristle says it was a terrible deal. / Mr. Gristle shook on it.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "gristle"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "They pay me in soup, mostly. And help with my homework.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "crowd": "calm"
+  },
+  {
+   "say": "My boots will have to wait another year.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Last month, Mr. Gristle rented the smallest house.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "gristle"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "He's three weeks behind on rent.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "behind",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Burning Houses Only Obey Owners 🔥 #shorts",
+  "description": "Where I live, only the owner can put out a fire. Seven houses on our street were burning, and the man who owns them all wouldn't lift a bucket."
+ }
+}

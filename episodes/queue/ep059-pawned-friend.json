@@ -1,0 +1,496 @@
+{
+ "id": "ep059-pawned-friend",
+ "title": "Never Pawn What You Love 🎟️",
+ "voice": "am_fenrir",
+ "music": "sad",
+ "names": [
+  "Emil",
+  "Casper"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#3fbf7a",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "casper": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#c8282c",
+     "strip": "#f4f2ee",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#c8282c",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "broker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a3a8a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#6a3a8a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "shop": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "late": {
+   "set": "fireStreet",
+   "time": "golden"
+  },
+  "court": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "My best friend just looked straight at me and asked who I was.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "casper",
+    "me"
+   ],
+   "face": "blank",
+   "others": "hollowShock",
+   "talk": true,
+   "events": [
+    {
+     "word": "who",
+     "label": "????",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "In this world, you can pawn anything you own. / Even a memory.",
+   "at": "shop",
+   "shot": "medium",
+   "who": [
+    "broker"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "memory",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You get a few coins, and seven days to buy it back. / And only you can buy it back.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "broker"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "People pawn embarrassing moments all the time. / My cousin pawned his whole first year of high school.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Some people pawn their exes. / On day eight, they feel great.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "broker"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Casper and I have been best friends since we were four.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "me",
+    "casper"
+   ],
+   "face": "bigHappy",
+   "others": "laugh"
+  },
+  {
+   "say": "He's faster than me, stronger than me, / and he has never once turned down a bet.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "bet",
+     "label": "NEVER SAYS NO"
+    }
+   ]
+  },
+  {
+   "say": "But he falls for one trick every single time. / Look, your mom's here.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "He turns around. Every time. / Sixty-one times now. I keep count.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "sixty-one",
+     "label": "61"
+    }
+   ]
+  },
+  {
+   "say": "Last week, we had a huge fight. / About a bike I borrowed, and a lie I told about it.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "casper",
+    "me"
+   ],
+   "face": "angryTalk",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "So he pawned every memory of me. / For three coins.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "three",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "Today is day seven. / The shop shuts at sunset.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "He thinks the ticket in his pocket is for an old coat.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "He's been wearing my hoodie all week. / He thinks he bought it.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I tried to pay it myself. / The pawnbroker said, owner only.",
+   "at": "shop",
+   "shot": "group",
+   "who": [
+    "broker",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "I told him stories about us. / He backed away slowly.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "casper"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I showed him the scar from the raft we built when we were nine. / He said, nice scar.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "The sun was getting low.",
+   "at": "late",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "So I bet him. / A race to the pawn shop.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "Loser pays off whatever ticket is in his pocket.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "He grinned. / He has never said no to a bet. Even with a stranger.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "grinned",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "We ran. / Past the fountain. Past the market. / Past his actual mom, who waved.",
+   "at": "late",
+   "shot": "run",
+   "who": [
+    "casper",
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "He was ahead in seconds. / He's always ahead.",
+   "at": "late",
+   "shot": "run",
+   "who": [
+    "casper"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "He reached the door first. / Hand on the handle.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I yelled, look, your mom's here!",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "talk": true,
+   "events": [
+    {
+     "word": "mom's",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He had no memory of ever falling for it. / So he turned around.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I slid under his arm and slapped the counter.",
+   "at": "shop",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "slapped",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "He'd lost. / He paid off his ticket, grumbling. Three coins.",
+   "at": "shop",
+   "shot": "group",
+   "who": [
+    "casper",
+    "broker"
+   ],
+   "face": "angryFrown",
+   "others": "smug"
+  },
+  {
+   "say": "Then his face changed.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "hollowShock",
+   "sound": "riser"
+  },
+  {
+   "say": "He remembered everything. The raft. The fight. / Every time I'd said, look, your mom's here.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "He punched my arm, very hard. / Then he hugged me, harder.",
+   "at": "court",
+   "shot": "group",
+   "who": [
+    "casper",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "laugh"
+  },
+  {
+   "say": "We're friends again. / I gave the bike back.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Now when I say, look, your mom's here, he doesn't even blink.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "casper"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "But I've lost the only trick I ever had.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "trick",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#friendship",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Never Pawn What You Love 🎟️ #shorts",
+  "description": "In this world, you can pawn anything you own, even a memory. After our fight, my best friend pawned every memory of me. Today is day seven."
+ }
+}

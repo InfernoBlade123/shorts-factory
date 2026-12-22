@@ -1,0 +1,494 @@
+{
+ "id": "ep056-wrong-answers",
+ "title": "Wrong Exam Answers Come True 📝",
+ "voice": "af_bella",
+ "music": "tense",
+ "names": [
+  "Maren",
+  "Anders"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a3a5a",
+     "strip": "#f4f2ee",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#2a3a5a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "anders": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#e8dcc0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#2a3a5a"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2a3a5a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "yard": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "tower": {
+   "set": "aerialKingdoms",
+   "time": "day"
+  },
+  "after": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "I got thrown out of my final exam with nine minutes left. / For humming.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "humming",
+     "label": "OUT",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "At our school, wrong answers come true when the noon bell rings.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "true",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Get a history date wrong, and a castle turns up in the gym.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Last year, a boy wrote that the sun was cold. / We had snow until Tuesday.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "So people leave the hard ones blank. / Blank is safe. Blank is just a bad grade.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Spelling tests are mostly safe. / Mostly. Our gym is still called the jim.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "There was one good day. / Last spring, pigeons built a nest in the bell, and it didn't ring at noon.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Nothing came true. The whole exam didn't count. / We still call it the best day in school history.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Anders sits next to me. / He has never gotten a single answer wrong.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "anders"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "never",
+     "label": "100%"
+    }
+   ]
+  },
+  {
+   "say": "He finishes every exam with twenty minutes to spare, and spends them reading ahead.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "anders"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Through the window, I watched him finish early, smile, and hand in his paper.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "anders"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Then he looked at his question sheet again. / And screamed.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "anders"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "screamed",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He'd skipped one line. / Every answer was sitting one box too low.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The capital of our country was now seventeen.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The teacher's age was now the Middle Ages.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "Our town's population was now a small pond.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "And next to, what is under our school, he'd written, nothing.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "anders"
+   ],
+   "face": "hollowShock",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "nothing",
+     "label": "NOTHING",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The papers were in a locked box. / Nobody opens that box before the bell.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "And nobody leaves the room during an exam. / Except me. I was already out.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Four minutes to noon.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "No time to find a pigeon. / So I ran for the bell tower.",
+   "at": "plaza",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "Eighty stairs. My legs were screaming. / So was Anders, faintly, from the window.",
+   "at": "plaza",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "scream"
+  },
+  {
+   "say": "At the top, the bell was enormous. / The rope was already starting to move.",
+   "at": "tower",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "move",
+     "shake": "tremble",
+     "sound": "riser"
+    }
+   ]
+  },
+  {
+   "say": "I grabbed the clapper and hugged it. / Arms and legs. Like a koala.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "hugged",
+     "gesture": "reachForward"
+    }
+   ]
+  },
+  {
+   "say": "The bell swung. / I hit the side. / Oof.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "oof",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "It swung back. / Oof.",
+   "at": "tower",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "oof",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Twelve swings. / Not one real ring. / Just twelve very quiet, very sad oofs.",
+   "at": "tower",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Down below, the whole school stood dead silent, waiting.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Anders had his face pressed to the window. / The teacher was holding the locked box like a baby.",
+   "at": "yard",
+   "shot": "group",
+   "who": [
+    "teacher",
+    "anders"
+   ],
+   "face": "worried",
+   "others": "scream"
+  },
+  {
+   "say": "Noon passed.",
+   "at": "plaza",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Nothing came true. / The ground stayed exactly where it was.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "ground",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The exam didn't count. / Anders cried and hugged a pillar.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "anders"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "I came down very slowly. / For about an hour, I could hear colors.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The retake is on Friday.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "The teacher has asked me, very nicely, to be somewhere else.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "else",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#school",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Wrong Exam Answers Come True 📝 #shorts",
+  "description": "At our school, wrong answers come true when the noon bell rings. The smartest kid in class just skipped one line. Every answer is one box too low."
+ }
+}
