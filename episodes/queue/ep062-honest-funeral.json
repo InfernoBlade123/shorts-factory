@@ -1,6 +1,6 @@
 {
  "id": "ep062-honest-funeral",
- "title": "Never Lie At A Funeral ⚰️",
+ "title": "Lie And The Dead Sit Up ⚰️",
  "voice": "am_fenrir",
  "music": "funny",
  "names": [
@@ -139,6 +139,7 @@
    "events": [
     {
      "word": "sat",
+     "label": "SAT UP",
      "shake": "impact",
      "sound": "hit"
     }
@@ -171,7 +172,7 @@
    "talk": true
   },
   {
-   "say": "And if he isn't buried by sunset, he comes home. / He gets my bunk.",
+   "say": "And if my uncle isn't buried by sunset, he comes home. / He gets my bunk.",
    "at": "home",
    "shot": "close",
    "who": [
@@ -299,7 +300,7 @@
    "face": "nervous"
   },
   {
-   "say": "Marty shouted after him that he still owed him a ladder.",
+   "say": "Marty yelled that the mayor still owed him a ladder.",
    "at": "funeral",
    "shot": "close",
    "who": [
@@ -338,7 +339,7 @@
    "crowd": "worried"
   },
   {
-   "say": "And the lid won't close without one speech. / That's the rule.",
+   "say": "And the lid only shuts after one kind speech. / A true one.",
    "at": "funeral",
    "shot": "close",
    "who": [
@@ -355,7 +356,7 @@
    "sound": "clock_tick"
   },
   {
-   "say": "Marty was loudly measuring my bunk with his hands.",
+   "say": "Marty was loudly planning where to hang his socks in my room.",
    "at": "late",
    "shot": "close",
    "who": [
@@ -365,7 +366,7 @@
    "gesture": "shrugOut"
   },
   {
-   "say": "He'd already asked which side of the pillow was mine.",
+   "say": "He'd already asked me if I snored.",
    "at": "late",
    "shot": "close",
    "who": [
@@ -560,7 +561,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Never Lie At A Funeral ⚰️ #shorts",
-  "description": "Where I live, say something untrue about the dead, and they sit up and correct you. My uncle just sat up in his coffin. Mom had called him generous."
+  "youtube_title": "Lie And The Dead Sit Up ⚰️ #shorts",
+  "description": "Where I live, say something untrue about the dead, and they sit up and correct you. My uncle just sat up in his coffin. Mom had called him generous.",
+  "tiktok_caption": "Mom called him generous. He sat up to disagree ⚰️",
+  "instagram_caption": "Lie about the dead here, and they correct you.\nMy uncle has notes.",
+  "pinned_comment": "Was it kind to say he cheated in front of everyone? Yes or no, and why?"
  }
 }

@@ -114,6 +114,22 @@
  },
  "beats": [
   {
+   "say": "I was losing an arm-wrestling match, because a lady outside was doing tai chi too slowly.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "losing",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
    "say": "In this world, your muscles only work while one particular stranger is working out.",
    "at": "gym",
    "shot": "wide",
@@ -254,7 +270,7 @@
    "face": "smug"
   },
   {
-   "say": "Last week, she put her sweaty towel on my head. / And said, thanks, buddy.",
+   "say": "Last week, she put her sweaty towel on my head. / And called me the coat rack.",
    "at": "gym",
    "shot": "group",
    "who": [
@@ -288,7 +304,7 @@
    "talk": true
   },
   {
-   "say": "She laughed. / Then Mr. Oakes stopped for his tea, and she had to sit down for a minute.",
+   "say": "She laughed. / Then she asked if I'd be bringing my own mop.",
    "at": "gym",
    "shot": "close",
    "who": [
@@ -304,7 +320,7 @@
    "crowd": "cheer"
   },
   {
-   "say": "Greer did push-ups while she waited. / One arm.",
+   "say": "Greer tried a push-up while she waited. / She stayed down.",
    "at": "dawn",
    "shot": "medium",
    "who": [
@@ -484,7 +500,7 @@
    "face": "worried"
   },
   {
-   "say": "So I bring him tea. / Every morning.",
+   "say": "When she's rude, / I bring him tea.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -493,7 +509,7 @@
    "face": "smug"
   },
   {
-   "say": "And I sent Mrs. Moss a card. / It says, please never speed up.",
+   "say": "And I sent Mrs. Moss a card. / It says, keep going. You're doing amazing.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -512,6 +528,9 @@
  ],
  "posts": {
   "youtube_title": "Strangers Control Your Muscles 💪 #shorts",
-  "description": "In this world, your muscles only work while one particular stranger is working out. Mine is a lady who does tai chi. Slowly. I just challenged the arm-wrestling champion."
+  "description": "In this world, your muscles only work while one particular stranger is working out. Mine is a lady who does tai chi. Slowly. I just challenged the arm-wrestling champion.",
+  "tiktok_caption": "Arm-wrestling the champion when my muscles run on slow tai chi 💪",
+  "instagram_caption": "Your muscles only work while one stranger works out.\nMine does tai chi. Very slowly.",
+  "pinned_comment": "Was the tea trick cheating, or just smart? Pick a side."
  }
 }

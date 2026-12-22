@@ -184,7 +184,7 @@
    "talk": true
   },
   {
-   "say": "We shake anyone who naps too neatly.",
+   "say": "We shake anyone who sleeps too neatly. / Most of us kick in our sleep anyway.",
    "at": "town",
    "shot": "medium",
    "who": [
@@ -215,7 +215,7 @@
    ]
   },
   {
-   "say": "And at sunrise, a post that nobody is holding stays a post. / Most people never find out who's in their fence.",
+   "say": "And if nobody's holding you at sunrise, you stay wood. / Another day. / Most people never find out who's in their fence.",
    "at": "town",
    "shot": "close",
    "who": [
@@ -242,7 +242,7 @@
    "face": "deadpan"
   },
   {
-   "say": "The farmer is cheap. / He burns any spare posts for firewood in the morning.",
+   "say": "The farmer is new here, and cheap. / He turns any spare wood into firewood.",
    "at": "field",
    "shot": "close",
    "who": [
@@ -517,7 +517,7 @@
    ]
   },
   {
-   "say": "Her little brother came to take her home. / He's sixty now.",
+   "say": "Her little brother came to take her home. / He's forty now.",
    "at": "dawn",
    "shot": "close",
    "who": [
@@ -586,6 +586,9 @@
  ],
  "posts": {
   "youtube_title": "Hold Still And Turn To Wood 🌾 #shorts",
-  "description": "Where I live, hold perfectly still for one hour, and you turn into a fence post. The farmer paid for ten posts. I counted twelve."
+  "description": "Where I live, hold perfectly still for one hour, and you turn into a fence post. The farmer paid for ten posts. I counted twelve.",
+  "tiktok_caption": "He paid for ten fence posts. I counted twelve 🌾",
+  "instagram_caption": "Hold still for an hour here and you turn to wood.\nOne fence post is wearing a hair ribbon.",
+  "pinned_comment": "One post was left over. Would you stay another night to hold it?"
  }
 }

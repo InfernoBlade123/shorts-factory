@@ -1,6 +1,6 @@
 {
  "id": "ep061-heavy-house",
- "title": "Your House Chases Heavy Things 🏠",
+ "title": "Your House Can Crush Anyone 🏠",
  "voice": "af_heart",
  "music": "tense",
  "names": [
@@ -100,7 +100,7 @@
  },
  "beats": [
   {
-   "say": "On my first night as a mover, we got a piano stuck in the middle of the town square.",
+   "say": "On my first night as a mover, we nearly dropped a whole house on the town square.",
    "at": "square",
    "shot": "medium",
    "who": [
@@ -109,14 +109,14 @@
    "face": "hollowShock",
    "events": [
     {
-     "word": "stuck",
+     "word": "dropped",
      "shake": "impact",
      "sound": "hit"
     }
    ]
   },
   {
-   "say": "And fifty people were asleep in tents all around it, for the spring fair.",
+   "say": "Fifty people were asleep there in tents, for the spring fair.",
    "at": "square",
    "shot": "wide",
    "who": [],
@@ -226,7 +226,7 @@
    "face": "bigHappy"
   },
   {
-   "say": "We drained their bath, like always, and wheeled the piano out.",
+   "say": "We drained their bath, like you're supposed to, and wheeled the piano out.",
    "at": "house",
    "shot": "medium",
    "who": [
@@ -288,7 +288,7 @@
    "gesture": "reachForward"
   },
   {
-   "say": "We woke six people. / They lifted it one inch, and dropped it on Harlan's foot.",
+   "say": "Most of the fair had drunk the sleepy cider. / Six woke up, lifted it one inch, and dropped it on Harlan's foot.",
    "at": "square",
    "shot": "medium",
    "who": [
@@ -470,7 +470,7 @@
    "crowd": "stunned"
   },
   {
-   "say": "Nobody believed us. / We've stopped trying.",
+   "say": "Nobody asked how. / We didn't mention the house.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -479,7 +479,7 @@
    "face": "deadpan"
   },
   {
-   "say": "The Pembertons now have a bath in the middle of their living room.",
+   "say": "The Pembertons now have a full bath in the middle of their living room.",
    "at": "house",
    "shot": "close",
    "who": [
@@ -495,7 +495,7 @@
    "crowd": "calm"
   },
   {
-   "say": "Mrs. Pemberton visits it on weekends. / She calls it her holiday home.",
+   "say": "When Mrs. Pemberton wants a holiday, / she pulls the plug.",
    "at": "after",
    "shot": "medium",
    "who": [
@@ -519,7 +519,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Your House Chases Heavy Things 🏠 #shorts",
-  "description": "Where I live, every house jumps at sunrise to wherever its heaviest thing is. On my first night as a mover, we got a piano stuck in the town square."
+  "youtube_title": "Your House Can Crush Anyone 🏠 #shorts",
+  "description": "Where I live, every house jumps at sunrise to wherever its heaviest thing is. On my first night as a mover, we got a piano stuck in the town square.",
+  "tiktok_caption": "Their piano is in the square. Their house is coming for it at sunrise 🏠",
+  "instagram_caption": "Every house here jumps to its heaviest thing at sunrise.\nWe left a piano next to fifty sleeping people.",
+  "pinned_comment": "Your house jumps to your heaviest thing tonight. Where do you wake up?"
  }
 }

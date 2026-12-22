@@ -301,7 +301,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Last week, a gust of wind blew a strip out of my booth. / Dana's strip. Her big grin.",
+   "say": "Last week, Dana grinned in my booth by accident. / Then the wind stole the strip.",
    "at": "booth",
    "shot": "close",
    "who": [
@@ -403,7 +403,7 @@
    "crowd": "stunned"
   },
   {
-   "say": "Dana's mom started to cry. / Ferris asked her to hold that face.",
+   "say": "Dana's mom started to cry. / Ferris asked if he could have that face too.",
    "at": "wedding",
    "shot": "close",
    "who": [
@@ -509,12 +509,13 @@
    "events": [
     {
      "word": "tore",
+     "label": "TORN",
      "sound": "pop"
     }
    ]
   },
   {
-   "say": "Her whole face came back. All at once.",
+   "say": "Her big grin came back. All at once.",
    "at": "wedding",
    "shot": "close",
    "who": [
@@ -558,7 +559,7 @@
    "crowd": "cheer"
   },
   {
-   "say": "I did the only other happy face I have left.",
+   "say": "I did the happiest face I had left. / Happy crying.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -567,7 +568,7 @@
    "face": "dotSmile"
   },
   {
-   "say": "Everyone said I looked very moved.",
+   "say": "Everyone said I looked so moved.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -586,6 +587,9 @@
  ],
  "posts": {
   "youtube_title": "Every Photo Steals A Face 📸 #shorts",
-  "description": "In this world, when someone takes your photo, they take that face with it. A collector has the bride's grin, and the wedding is today."
+  "description": "In this world, when someone takes your photo, they take that face with it. A collector has the bride's grin, and the wedding is today.",
+  "tiktok_caption": "A collector has her grin, and the wedding is right now 📸",
+  "instagram_caption": "One photo took the bride's grin.\nThe man who owns it won't sell. He only swaps for something rarer.",
+  "pinned_comment": "A stranger owns your best smile. Which face do you trade to get it back?"
  }
 }
