@@ -1,0 +1,801 @@
+{
+ "id": "ep008-jar-prophecy",
+ "title": "Prophecies Always Come True 📜",
+ "voice": "af_heart",
+ "music": "chill",
+ "names": [
+  "Juno",
+  "Pickle"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#e8c4a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#f07ab0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#c8282c",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "juno": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#f2c230"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#f2c230"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#e8d8a0",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "seer": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "long",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#5a3a8a",
+     "trim": "#f2c230"
+    },
+    "sleeves": {
+     "color": "#5a3a8a",
+     "length": 1.0
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "cousin": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#c8382c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c8382c",
+     "color2": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#c8382c",
+     "cuff": "#1c1c22"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "strong": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#6a7a8a"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "chef": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#5a3a24"
+    },
+    "sleeves": {
+     "color": "#2b2726",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "smart": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "bun",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#2a6f6a"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "yard": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "dark": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "cold": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "after": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, a seer reads your whole life off a scroll the day you're born.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "seer"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "You see, it's usually just one line.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "seer"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "line",
+     "gesture": "pointUp"
+    }
+   ]
+  },
+  {
+   "say": "My cousin's said, will slay a giant.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "cousin"
+   ],
+   "face": "smug",
+   "gesture": "armsUp"
+  },
+  {
+   "say": "He cuts down trees now. / Giant ones.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "cousin"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "giant",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / A prophecy comes true. Word for word.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "seer"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / Right in the castle courtyard sits an old stone jar with a lid.",
+   "at": "yard",
+   "shot": "empty",
+   "who": [],
+   "whip": true,
+   "crowd": "calm"
+  },
+  {
+   "say": "The stone is always warm.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "happyArcs",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Nobody has opened it in a thousand years.",
+   "at": "yard",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Me? My prophecy said, will open a jar.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "jar",
+     "label": "Open A Jar"
+    }
+   ]
+  },
+  {
+   "say": "That's it. Four words.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "gesture": "shrugOut"
+  },
+  {
+   "say": "So I open jars. Pickles. Jam.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "pickles",
+     "sound": "pop"
+    },
+    {
+     "word": "jam",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Mrs. Okafor's honey, stuck since spring.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "me",
+    "baker"
+   ],
+   "face": "dotSmile",
+   "others": "bigHappy",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "I can open anything with a lid in three seconds. Three taps on the rim, then a twist.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Hero kids get swords for their birthday. / I get jars.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "cousin",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile",
+   "gesture": "armsUp",
+   "events": [
+    {
+     "word": "jars",
+     "who": "me",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "Juno from the castle has the best prophecy in town. Will carry the light.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "juno"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "She calls me Pickle.",
+   "at": "yard",
+   "shot": "group",
+   "who": [
+    "juno",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "pickle",
+     "who": "me",
+     "label": "Pickle"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Pickle.",
+   "at": "town",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "pickle",
+     "label": "Pickle"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / Big doors turn on small hinges.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the longest night of the winter.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "sound": "riser"
+  },
+  {
+   "say": "The wind came down the mountain, and every fire in town went out.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "fx": "flameout",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Every stove. Every torch. Every candle.",
+   "at": "dark",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Nobody could light them again. Not with flint. Not with anything.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "By midnight, the whole town was freezing.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Juno stood in the courtyard and waited for her light. / Nothing happened.",
+   "at": "cold",
+   "shot": "medium",
+   "who": [
+    "juno"
+   ],
+   "face": "worried",
+   "gesture": "armsUp",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The strongest man in town pulled on the old stone jar. / It didn't budge.",
+   "at": "cold",
+   "shot": "medium",
+   "who": [
+    "strong"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "budge",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The blacksmith rubbed two sticks together until his hands hurt. / Nothing.",
+   "at": "cold",
+   "shot": "medium",
+   "who": [
+    "chef"
+   ],
+   "face": "grittedAngry",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "The smartest woman in town read every book about it. / There weren't any.",
+   "at": "cold",
+   "shot": "medium",
+   "who": [
+    "smart"
+   ],
+   "face": "neutralTalk",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "any",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "And suddenly Grandma's saying made sense. Big doors turn on small hinges.",
+   "at": "cold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "hinges",
+     "face": "neutralTalk"
+    }
+   ]
+  },
+  {
+   "say": "That jar wasn't decoration. It was waiting, and nobody had thought to ask the jar kid.",
+   "at": "cold",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "And opening jars was my whole prophecy.",
+   "at": "cold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "sound": "hit"
+  },
+  {
+   "say": "I put both hands on the lid.",
+   "at": "cold",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "My first try, my fingers were too cold to grip. / It slipped.",
+   "at": "cold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "slipped",
+     "face": "hollowShock",
+     "shake": "impact",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So I did what I do with every stuck jar.",
+   "at": "cold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Tap. Tap. Tap.",
+   "at": "cold",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "gesture": "handUpQuick",
+   "events": [
+    {
+     "word": "tap",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And twist. / Pop.",
+   "at": "cold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "pop",
+     "fx": "flame",
+     "sound": "pop",
+     "shake": "impact",
+     "face": "hollowShock",
+     "label": "Pop"
+    }
+   ]
+  },
+  {
+   "say": "Inside was a single flame, small and gold and still burning after a thousand years.",
+   "at": "cold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "The first fire. / The whole town stood there, glowing.",
+   "at": "cold",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Then Juno lit a torch from it, and she carried the light to every house in town.",
+   "at": "cold",
+   "shot": "group",
+   "who": [
+    "juno",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "happyArcs",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "torch",
+     "who": "juno",
+     "fx": "flame"
+    }
+   ]
+  },
+  {
+   "say": "Just like her prophecy said.",
+   "at": "dark",
+   "shot": "walk",
+   "who": [
+    "juno"
+   ],
+   "face": "happyArcs",
+   "fx": [
+    "handflame"
+   ],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Now I'm the keeper of the jar. Juno is the keeper of the torch.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "juno"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "She still can't open pickles.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "juno",
+    "me"
+   ],
+   "face": "grittedAngry",
+   "others": "laugh",
+   "gesture": "reachForward"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Prophecies Always Come True 📜 #shorts",
+  "description": "In this world, every prophecy comes true. Mine said I'd open a jar. Then the longest night put out every fire in town.",
+  "tiktok_caption": "Everyone gets a prophecy at birth. Mine says I'll open a jar 📜 Wait for the longest night.",
+  "instagram_caption": "My prophecy says I'll open a jar. 📜\n\nIn this world, every prophecy comes true. My cousin's says he'll slay a giant. Mine is four words long: will open a jar.",
+  "pinned_comment": "Your prophecy is four words long. What does it say?",
+  "cover": {
+   "at": 27.5,
+   "text": "My prophecy: open a jar",
+   "y": 0.17
+  }
+ }
+}

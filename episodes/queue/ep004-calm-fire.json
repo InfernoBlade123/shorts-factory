@@ -1,0 +1,805 @@
+{
+ "id": "ep004-calm-fire",
+ "title": "Fire Obeys The Calmest Person 🔥",
+ "voice": "af_heart",
+ "music": "tense",
+ "names": [
+  "Wren",
+  "Panic"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#2a1a14"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#6cbf3a",
+     "strip": "#f4f2ee",
+     "trim": "#2b2726"
+    },
+    "sleeves": {
+     "color": "#6cbf3a",
+     "cuff": "#2b2726"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "chief": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "rainHat",
+    "color": "#b02a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#b02a2a",
+     "trim": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "wren": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#b8a8e0"
+    },
+    "sleeves": {
+     "color": "#b8a8e0",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "school": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "fire": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "out": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, fire does whatever the calmest person nearby tells it to.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "chief"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "You see, if you're calm, you can tell a candle to sit, and it sits.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "sit",
+     "gesture": "handUpQuick"
+    }
+   ]
+  },
+  {
+   "say": "My dad lights the stove by saying please.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "please",
+     "fx": "flame"
+    }
+   ]
+  },
+  {
+   "say": "The baker turns her oven down with one slow breath.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "breath",
+     "fx": "flameout"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / If you panic, fire stops listening.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "chief"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / Our fire chief is the calmest man alive, and he has never once practiced.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "chief",
+    "mayor"
+   ],
+   "face": "deadpan",
+   "others": "dotSmile",
+   "whip": true,
+   "events": [
+    {
+     "word": "practiced",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "say": "Me? I panic. About everything.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "panic",
+     "face": "scream"
+    },
+    {
+     "word": "everything",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "I check the stove nine times before bed.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "I carry a bucket to school. Just in case.",
+   "at": "school",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "case",
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "say": "I keep a notebook called What If. It's four hundred pages long.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "if",
+     "label": "What If"
+    }
+   ]
+  },
+  {
+   "say": "What if the bread catches fire. What if the cat does. / What if it's Tuesday.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "tuesday",
+     "face": "hollowShock",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "When I walk past a candle, it gets bigger.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "me",
+    "baker"
+   ],
+   "face": "nervous",
+   "others": "hollowShock",
+   "events": [
+    {
+     "word": "bigger",
+     "who": "baker",
+     "fx": "jet",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Wren from my class can put out a bonfire by yawning at it.",
+   "at": "school",
+   "shot": "medium",
+   "who": [
+    "wren"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "yawning",
+     "fx": "flameout"
+    }
+   ]
+  },
+  {
+   "say": "She calls me Panic.",
+   "at": "school",
+   "shot": "group",
+   "who": [
+    "wren",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "panic",
+     "who": "me",
+     "label": "Panic"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Panic.",
+   "at": "school",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "panic",
+     "label": "Panic"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / Calm isn't a feeling. Calm is knowing what to do next.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night of the bakery fire.",
+   "at": "fire",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "sound": "riser",
+   "fx": [
+    "flames",
+    "smoke"
+   ]
+  },
+  {
+   "say": "A spark jumped. / The flour went up like a firework.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "firework",
+     "shake": "impact",
+     "sound": "hit",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "Then the roof. / Then the house next door.",
+   "at": "fire",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "flames",
+    "smoke"
+   ]
+  },
+  {
+   "say": "The chief walked up, calm as a pond, and said, sit.",
+   "at": "fire",
+   "shot": "walk",
+   "who": [
+    "chief"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "sit",
+     "gesture": "handUpQuick"
+    }
+   ]
+  },
+  {
+   "say": "The fire stood up.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "chief"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "up",
+     "shake": "rumble",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "The chief had never seen a fire that big. Nobody had.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "chief"
+   ],
+   "face": "worried",
+   "fx": [
+    "flames"
+   ],
+   "crowd": "stunned"
+  },
+  {
+   "say": "And for the first time in his life, he panicked.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "chief"
+   ],
+   "face": "nervous",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "panicked",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "Wren tried yawning. Her yawn shook.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "wren"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "shook",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "The flames just climbed higher.",
+   "at": "fire",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "flames",
+    "smoke"
+   ]
+  },
+  {
+   "say": "Every calm person in town panicked, and none of them knew how.",
+   "at": "fire",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "baker",
+    "dad"
+   ],
+   "face": "scream",
+   "others": "scream",
+   "fx": [
+    "flames"
+   ],
+   "crowd": "panic"
+  },
+  {
+   "say": "And then I finally got Grandma. Calm isn't a feeling. It's knowing what to do next.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "next",
+     "face": "neutralTalk"
+    }
+   ]
+  },
+  {
+   "say": "And I had already panicked about this exact fire. Four hundred times.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "Page one hundred and twelve. / What if the bakery burns.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "events": [
+    {
+     "word": "twelve",
+     "label": "Page 112"
+    }
+   ]
+  },
+  {
+   "say": "I opened my notebook. My hands were shaking.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "fx": [
+    "flames"
+   ],
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "I said, sit. / The fire roared right at me.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "roared",
+     "shake": "impact",
+     "face": "scream",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Wrong order. I'd skipped step one.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Step one, in my own handwriting. Breathe out longer than you breathe in. So I did.",
+   "at": "fire",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "Step two. Talk to it like a sleepy dog. / Down, I said. Good fire. Down.",
+   "at": "fire",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "talk": true,
+   "gesture": "castForward",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "The flames lay down.",
+   "at": "out",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "steam",
+    "smoke"
+   ],
+   "sound": "hiss"
+  },
+  {
+   "say": "Roof by roof, the whole street went dark.",
+   "at": "out",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The whole street just stood there. / Then Wren walked over and handed me a bucket.",
+   "at": "out",
+   "shot": "group",
+   "who": [
+    "wren",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "bigHappy",
+   "crowd": "stunned",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Now the chief and I practice every Tuesday.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "chief",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy"
+  },
+  {
+   "say": "I still panic about everything.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Wren still calls me Panic.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "wren",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "bigHappy"
+  },
+  {
+   "say": "It's on my helmet.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "on",
+     "label": "Panic"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Fire Obeys The Calmest Person 🔥 #shorts",
+  "description": "In this world, fire does whatever the calmest person nearby tells it to. I panic about everything. Then the bakery caught fire.",
+  "tiktok_caption": "Fire only listens to calm people. I'm the kid they call Panic 🔥",
+  "instagram_caption": "Fire only obeys the calmest person in town. 🔥\n\nIn this world, you can tell a flame to sit, if you stay calm. I check the stove nine times before bed.",
+  "pinned_comment": "Be honest: could you stay calm enough to make a fire listen?",
+  "cover": {
+   "at": 74.5,
+   "text": "Even the calm one panicked",
+   "y": 0.17
+  }
+ }
+}

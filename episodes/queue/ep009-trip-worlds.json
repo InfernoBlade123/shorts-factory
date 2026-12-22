@@ -1,0 +1,734 @@
+{
+ "id": "ep009-trip-worlds",
+ "title": "Every Trip Opens Another World 🌀",
+ "voice": "af_bella",
+ "music": "funny",
+ "names": [
+  "Kenji",
+  "Penn",
+  "Banana"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#4fb3e8"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#f2c230",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "kenji": {
+   "skin": "#e8c4a0",
+   "hair": {
+    "style": "sidePart",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#1f2f5a",
+     "strip": "#f4f2ee",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1f2f5a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "penn": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#6cbf3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#6cbf3a",
+     "color2": "#2a5a1a"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "sky": {
+   "set": "aerialKingdoms",
+   "time": "day"
+  },
+  "other": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "school": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "flood": {
+   "set": "waterStreet",
+   "time": "rain"
+  },
+  "hill": {
+   "set": "nightField",
+   "time": "golden"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, if you trip, you fall into another world.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "events": [
+    {
+     "word": "trip",
+     "shake": "impact",
+     "sound": "whoosh",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "You see, one wrong step and you wake up in a field with two moons and a fancy new title.",
+   "at": "other",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "gesture": "armsUp",
+   "whip": true
+  },
+  {
+   "say": "You come back by dinner.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "dotSmile",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Mister Penn tripped on a rake and came back as the Baron of Brooms.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "penn"
+   ],
+   "face": "smug",
+   "gesture": "armsUp",
+   "events": [
+    {
+     "word": "baron",
+     "label": "Baron"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / You can't trip on purpose.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / Over there, there's an old gate that nobody uses.",
+   "at": "sky",
+   "shot": "empty",
+   "who": [],
+   "whip": true
+  },
+  {
+   "say": "Walk through it, and you come home on the hill above town.",
+   "at": "hill",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Me? I trip on everything.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "everything",
+     "shake": "impact",
+     "sound": "whoosh",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "Stairs. Shadows. Nothing at all.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "deadpan",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I've been to the other world four hundred times. Once I tripped holding my cousin's hand. He came too.",
+   "at": "other",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My titles are terrible. Lady of Spoons.",
+   "at": "other",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust",
+   "events": [
+    {
+     "word": "spoons",
+     "label": "Lady of Spoons"
+    }
+   ]
+  },
+  {
+   "say": "Keeper of the Third Puddle.",
+   "at": "other",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "gesture": "shrugOut"
+  },
+  {
+   "say": "I know every road over there by heart.",
+   "at": "other",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Kenji from my class has perfect balance. Never tripped once.",
+   "at": "school",
+   "shot": "medium",
+   "who": [
+    "kenji"
+   ],
+   "face": "smug",
+   "gesture": "armsUp"
+  },
+  {
+   "say": "He calls me Banana.",
+   "at": "school",
+   "shot": "group",
+   "who": [
+    "kenji",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "banana",
+     "who": "me",
+     "label": "Banana"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Banana.",
+   "at": "school",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "banana",
+     "label": "Banana"
+    }
+   ]
+  },
+  {
+   "say": "Mom always says one thing. / Every fall is a door.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night the river came over the wall.",
+   "at": "flood",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "sound": "riser"
+  },
+  {
+   "say": "It had rained for a week, and then came a sound like thunder that didn't stop.",
+   "at": "flood",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "thunder",
+     "shake": "rumble",
+     "sound": "thunder"
+    }
+   ]
+  },
+  {
+   "say": "The guards stacked sandbags. / The river ate them.",
+   "at": "flood",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "ate",
+     "face": "hollowShock",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "The water reached the market. Then the school. Then our porch swing.",
+   "at": "flood",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Everybody tried to trip on purpose, to escape.",
+   "at": "flood",
+   "shot": "group",
+   "who": [
+    "penn",
+    "mom",
+    "guard"
+   ],
+   "face": "scream",
+   "others": "worried",
+   "crowd": "panic",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Grown-ups threw themselves on the ground. / Nothing.",
+   "at": "flood",
+   "shot": "medium",
+   "who": [
+    "penn"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "nothing",
+     "face": "deadpan",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "You can't trip if you mean it.",
+   "at": "flood",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Kenji tried hardest of all. He just stood there, perfectly balanced, getting wet.",
+   "at": "flood",
+   "shot": "medium",
+   "who": [
+    "kenji"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "wet",
+     "face": "disgust"
+    }
+   ]
+  },
+  {
+   "say": "Then I finally understood Mom. Every fall is a door.",
+   "at": "flood",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "door",
+     "face": "neutralTalk"
+    }
+   ]
+  },
+  {
+   "say": "And I'm the only one who falls without meaning to.",
+   "at": "flood",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "If I trip, I go. / And if you hold my hand, you come too.",
+   "at": "flood",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "fx": [
+    "rain"
+   ],
+   "sound": "hit"
+  },
+  {
+   "say": "I lined up the whole town behind me, hand in hand.",
+   "at": "flood",
+   "shot": "group",
+   "who": [
+    "me",
+    "mom",
+    "kenji",
+    "penn"
+   ],
+   "face": "grittedAngry",
+   "others": "worried",
+   "gesture": "reachForward",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "My first try, I was so nervous I walked perfectly. / Twice.",
+   "at": "flood",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "twice",
+     "face": "deadpan",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So I stopped thinking. / I looked up at the rain.",
+   "at": "flood",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I missed a step. / Whoosh.",
+   "at": "flood",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "whoosh",
+     "shake": "impact",
+     "sound": "whoosh",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "Two thousand people landed, soaking wet, in a field with two moons.",
+   "at": "other",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "crowd": "stunned",
+   "whip": true
+  },
+  {
+   "say": "I led them down every road I knew, right up to the old gate.",
+   "at": "other",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "It opened onto the hill. / High and dry.",
+   "at": "hill",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Below us, the river ran through town and drained away by morning.",
+   "at": "hill",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Two thousand people said nothing.",
+   "at": "hill",
+   "shot": "group",
+   "who": [
+    "me",
+    "mom",
+    "penn"
+   ],
+   "face": "nervous",
+   "others": "hollowShock",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Then Kenji tripped on a pebble. / His first time ever.",
+   "at": "hill",
+   "shot": "medium",
+   "who": [
+    "kenji"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "tripped",
+     "shake": "impact",
+     "sound": "whoosh"
+    },
+    {
+     "word": "ever",
+     "face": "bigHappy"
+    }
+   ]
+  },
+  {
+   "say": "Now my title over there is Mayor.",
+   "at": "other",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "mayor",
+     "label": "Mayor"
+    }
+   ]
+  },
+  {
+   "say": "Kenji trips all the time now.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "kenji"
+   ],
+   "face": "laugh",
+   "events": [
+    {
+     "word": "trips",
+     "shake": "impact",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "He says I'm contagious.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "kenji",
+    "me"
+   ],
+   "face": "smug",
+   "others": "laugh",
+   "events": [
+    {
+     "word": "contagious",
+     "who": "me",
+     "label": "Contagious"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#isekai",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Trip Opens Another World 🌀 #shorts",
+  "description": "In this world, tripping sends you to another world. I trip on everything. Then the river came over the wall.",
+  "tiktok_caption": "If you trip, you fall into another world. I've been there four hundred times 🌀 Wait for the river.",
+  "instagram_caption": "One wrong step and you're in another world. 🌀\n\nYou can't trip on purpose. I've never had to. My titles over there are terrible.",
+  "pinned_comment": "What's your terrible title in the other world? Mine is Lady of Spoons.",
+  "cover": {
+   "at": 37.6,
+   "text": "My title: Lady of Spoons",
+   "y": 0.17
+  }
+ }
+}

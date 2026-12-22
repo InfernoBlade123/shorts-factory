@@ -1,0 +1,763 @@
+{
+ "id": "ep005-one-dream",
+ "title": "Everyone Shares One Dream 💤",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Blaze",
+  "Snooze"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "tufts",
+    "color": "#6a4a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#3f7fd8",
+     "color2": "#dce8f8",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#3f7fd8"
+    },
+    "legs": {
+     "color": "#3f7fd8",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "blaze": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#d8401c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#1c1a1a",
+     "strip": "#f2a030",
+     "trim": "#d8401c"
+    },
+    "sleeves": {
+     "color": "#1c1a1a"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#8a5a3a",
+     "color2": "#4a2e1e"
+    },
+    "sleeves": {
+     "color": "#8a5a3a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "hill": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "dark": {
+   "set": "tabletPlaza",
+   "time": "night"
+  },
+  "dream": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "mountain": {
+   "set": "volcano",
+   "time": "night"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, the whole town has the same dream every night.",
+   "at": "dark",
+   "shot": "group",
+   "who": [
+    "baker",
+    "teacher"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "eyesClosedTalk",
+   "fx": [
+    "clouds"
+   ],
+   "crowd": "calm"
+  },
+  {
+   "say": "You see, one person does the dreaming, and everyone else just watches.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Last year's Dreamer loved boats, so we all spent the year seasick.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "baker",
+    "guard"
+   ],
+   "face": "disgust",
+   "others": "nervous"
+  },
+  {
+   "say": "The year before, it was a lady who loved soup. / So much soup.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "soup",
+     "face": "disgust"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / However the Dreamer sleeps, the whole town sleeps.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / The best sleep this town ever had was forty years ago, and nobody remembers why.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "baker"
+   ],
+   "face": "deadpan",
+   "others": "blank",
+   "whip": true
+  },
+  {
+   "say": "Not one person.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Me? I dream about the most boring things in the world.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Folding socks. / Waiting in line. / A beige wall.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "I once dreamed about a puddle drying. It took all night.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "night",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "I'm not embarrassed. I just think beige is underrated.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "talk": true
+  },
+  {
+   "say": "Blaze from up the hill dreams about dragons, space battles, and falling off cliffs on purpose.",
+   "at": "hill",
+   "shot": "medium",
+   "who": [
+    "blaze"
+   ],
+   "face": "bigHappy",
+   "gesture": "armsUp",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "dragons",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "He was picked as the next Dreamer.",
+   "at": "square",
+   "shot": "wide",
+   "who": [
+    "blaze"
+   ],
+   "face": "smug",
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "dreamer",
+     "label": "Dreamer"
+    }
+   ]
+  },
+  {
+   "say": "He calls me Snooze.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "blaze",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "snooze",
+     "who": "me",
+     "label": "Snooze"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Snooze.",
+   "at": "square",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "snooze",
+     "label": "Snooze"
+    }
+   ]
+  },
+  {
+   "say": "Grandpa always says one thing. / The best dreams are the ones you can't remember.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came Blaze's first night as Dreamer.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [
+    "blaze"
+   ],
+   "face": "eyesClosedTalk",
+   "crowd": "calm",
+   "sound": "riser",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "At midnight, the whole town fell off a cliff.",
+   "at": "dream",
+   "shot": "group",
+   "who": [
+    "baker",
+    "teacher"
+   ],
+   "face": "scream",
+   "others": "scream",
+   "events": [
+    {
+     "word": "cliff",
+     "shake": "impact",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Then a dragon ate the moon. / Then the cliff fell off another cliff.",
+   "at": "dream",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "moon",
+     "sound": "hit"
+    },
+    {
+     "word": "another",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "At three in the morning, two thousand people sat up screaming.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "events": [
+    {
+     "word": "screaming",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "Nobody slept well for a week.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The baker burned every loaf.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The mayor fell asleep standing up and screamed again.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "screamed",
+     "face": "scream",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "The teacher tried counting sheep. / The sheep were on fire.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "nervous",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "fire",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "Blaze tried dreaming something calm.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "blaze"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "He dreamed about a calm volcano. / It exploded.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "erupt"
+   ],
+   "events": [
+    {
+     "word": "exploded",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "That's when Grandpa's words made sense. The best dreams are the ones you can't remember.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "remember",
+     "face": "neutralTalk"
+    }
+   ]
+  },
+  {
+   "say": "Forty years ago, the Dreamer was Grandpa.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "smug",
+   "others": "hollowShock"
+  },
+  {
+   "say": "He dreamed about a lawn. All night. / That's why nobody remembers it.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandpa"
+   ],
+   "face": "dotSmile",
+   "talk": true
+  },
+  {
+   "say": "A boring dream isn't a bad dream. It's a rest.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "I asked the mayor for one night.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "me",
+    "mayor"
+   ],
+   "face": "neutralTalk",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "I lay down in the square, and the whole town lay down around me.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "crowd": "calm",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "My first try, I was so nervous I dreamed about a dragon. A small one. / Two thousand people whimpered.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "whimpered",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "So I thought about Dad folding towels. Slowly. One corner. Then the other.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "dotSmile",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Then a beige wall. Then a very long line.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "The whole town snored. Fourteen hours.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "crowd": "calm",
+   "fx": [
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "snored",
+     "label": "Zzz"
+    }
+   ]
+  },
+  {
+   "say": "Nobody said anything when we woke up. Nobody remembered a thing.",
+   "at": "after",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Then Blaze shook my hand.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "blaze",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Now I'm the Dreamer. Blaze dreams on weekends.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "blaze"
+   ],
+   "face": "smug",
+   "others": "laugh",
+   "events": [
+    {
+     "word": "dreamer",
+     "who": "me",
+     "label": "Dreamer"
+    }
+   ]
+  },
+  {
+   "say": "Tonight's dream is a closed shop. / Grandpa says it's my best one yet.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Everyone Shares One Dream 💤 #shorts",
+  "description": "In this world, one kid dreams and the whole town watches. My dreams are about folding socks. Then the new Dreamer gave everyone nightmares.",
+  "tiktok_caption": "The whole town shares one dream. Mine is folding socks. Then Blaze got the job 💤",
+  "instagram_caption": "One kid dreams. Two thousand people watch. 💤\n\nIn this world, whoever sleeps decides the whole town's night. My dreams are beige on purpose.",
+  "pinned_comment": "You get to pick the whole town's dream for one night. What is it?",
+  "cover": {
+   "at": 107.0,
+   "text": "2,000 people watch my dream",
+   "y": 0.17
+  }
+ }
+}

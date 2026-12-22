@@ -1,0 +1,832 @@
+{
+ "id": "ep006-seen-at-night",
+ "title": "Adults Can't See Kids At Night 🌙",
+ "voice": "af_bella",
+ "music": "chill",
+ "names": [
+  "Pip",
+  "Night Light"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bob",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1fa39a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1fa39a"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2c230"
+    }
+   }
+  },
+  "pip": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#e8c060"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#3a8a3a",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#3a8a3a"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "cousin": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "beanie",
+    "color": "#c8382c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f2c230"
+    },
+    "sleeves": {
+     "color": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "twin": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e04a8a"
+    },
+    "sleeves": {
+     "color": "#e04a8a"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "little1": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8c060"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "little2": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e0701e"
+    },
+    "sleeves": {
+     "color": "#e0701e"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "storm": {
+   "set": "waterStreet",
+   "time": "rain"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "rain"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, after sunset, grown-ups can't see kids. Or hear them.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "cousin",
+    "mom"
+   ],
+   "face": "laugh",
+   "others": "blank",
+   "gesture": "wave"
+  },
+  {
+   "say": "You see, at night, kids pretty much run the town.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "cousin",
+    "pip"
+   ],
+   "face": "bigHappy",
+   "others": "laugh",
+   "crowd": "cheer"
+  },
+  {
+   "say": "My cousin eats dessert on the kitchen table, right in front of his mom.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "cousin",
+    "mom"
+   ],
+   "face": "bigHappy",
+   "others": "blank",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The twins next door play drums at midnight. / Their dad sleeps right through it.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "twin",
+    "dad"
+   ],
+   "face": "laugh",
+   "others": "eyesClosedTalk",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "And there's only one rule. / Be in bed by sunrise, or the grown-ups see everything.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "pip"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / Every town has one kid the grown-ups can still see at night. Just one.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "deadpan",
+   "whip": true
+  },
+  {
+   "say": "Nobody knows why.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Me? I'm that kid.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Mom can see me at midnight.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "nervous"
+  },
+  {
+   "say": "Dad can hear me sneeze through two walls.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "sneeze",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I have never once gotten away with a cookie. Not once.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Pip from next door is the best at night.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "pip"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "He once walked through a grown-up dinner party wearing a lampshade.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "pip",
+    "mayor"
+   ],
+   "face": "laugh",
+   "others": "blank"
+  },
+  {
+   "say": "He calls me Night Light.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "pip",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "light",
+     "who": "me",
+     "label": "Night Light"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Night Light.",
+   "at": "street",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "light",
+     "label": "Night Light"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / Somebody has to be seen, or nobody gets found.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night of the big storm.",
+   "at": "storm",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "sound": "riser",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "The little kids from the field school were walking home late, and the rain came down sideways.",
+   "at": "field",
+   "shot": "walk",
+   "who": [
+    "little1",
+    "little2"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Then the lights went out. / Then the little kids were gone.",
+   "at": "field",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The grown-ups grabbed lanterns and ran into the field.",
+   "at": "field",
+   "shot": "run",
+   "who": [
+    "dad",
+    "guard"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain",
+    "handflame"
+   ]
+  },
+  {
+   "say": "They walked right past the kids. Twice.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "guard",
+    "little1"
+   ],
+   "face": "blank",
+   "others": "scream",
+   "fx": [
+    "rain",
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "twice",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "The kids screamed for help. Nobody heard.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "little2"
+   ],
+   "face": "scream",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "heard",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Pip ran into the storm, because nobody is faster in the dark.",
+   "at": "field",
+   "shot": "run",
+   "who": [
+    "pip"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "whip": true
+  },
+  {
+   "say": "He found the kids.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "pip",
+    "little1",
+    "little2"
+   ],
+   "face": "bigHappy",
+   "others": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "But no grown-up could see him either.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "mom",
+    "pip"
+   ],
+   "face": "blank",
+   "others": "scream",
+   "fx": [
+    "rain",
+    "handflame"
+   ]
+  },
+  {
+   "say": "Now there were eleven lost kids, not ten.",
+   "at": "field",
+   "shot": "medium",
+   "who": [
+    "pip"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "eleven",
+     "label": "11 lost"
+    }
+   ]
+  },
+  {
+   "say": "That's when Grandma's words made sense. Somebody has to be seen, or nobody gets found.",
+   "at": "storm",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "found",
+     "face": "neutralTalk"
+    }
+   ]
+  },
+  {
+   "say": "Kids can see kids. Grown-ups can see me.",
+   "at": "storm",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I'm not a night light. I'm a bridge.",
+   "at": "storm",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "fx": [
+    "rain"
+   ],
+   "sound": "hit",
+   "events": [
+    {
+     "word": "bridge",
+     "label": "Bridge"
+    }
+   ]
+  },
+  {
+   "say": "I ran into the field.",
+   "at": "field",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "whip": true
+  },
+  {
+   "say": "I slipped. Face first.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "slipped",
+     "shake": "impact",
+     "sound": "splash"
+    },
+    {
+     "word": "first",
+     "face": "disgust"
+    }
+   ]
+  },
+  {
+   "say": "I yelled until I found them.",
+   "at": "field",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "talk": true,
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Pip grabbed my hand. Then a little kid grabbed his. Then another.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "me",
+    "pip",
+    "little1"
+   ],
+   "face": "worried",
+   "others": "worried",
+   "gesture": "reachForward",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Eleven kids in a chain, all holding on to me.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "me",
+    "pip",
+    "little1",
+    "little2"
+   ],
+   "face": "grittedAngry",
+   "others": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I walked toward the lanterns. / Mom, I said. Over here.",
+   "at": "field",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "She saw me.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain",
+    "handflame"
+   ],
+   "sound": "hit"
+  },
+  {
+   "say": "She grabbed my other hand, and she pulled all twelve of us out.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "grittedAngry",
+   "others": "bigHappy",
+   "gesture": "reachForward",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Twelve kids stood there dripping. / Then Pip hugged me.",
+   "at": "storm",
+   "shot": "group",
+   "who": [
+    "pip",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "happyArcs",
+   "crowd": "stunned",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Now on stormy nights, I walk the field with a lantern.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Mom still catches me with cookies. / Now she just asks for half.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "smug",
+   "others": "laugh",
+   "gesture": "presentPlate"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Adults Can't See Kids At Night 🌙 #shorts",
+  "description": "In this world, grown-ups can't see kids after sunset. Except me. Then the storm hit.",
+  "tiktok_caption": "Grown-ups can't see kids after dark. Except me. I never get the cookie 🌙",
+  "instagram_caption": "After sunset, grown-ups can't see kids. 🌙\n\nEvery town has one kid they can still see at night. In this one, it's me. Then the storm hit.",
+  "pinned_comment": "If grown-ups couldn't see you after dark, what's the first thing you'd do?",
+  "cover": {
+   "at": 88.0,
+   "text": "I'm not a night light",
+   "y": 0.17
+  }
+ }
+}

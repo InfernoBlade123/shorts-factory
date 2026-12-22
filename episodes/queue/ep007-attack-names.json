@@ -1,0 +1,812 @@
+{
+ "id": "ep007-attack-names",
+ "title": "Every Attack Needs A Name 🔥",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Ryo",
+  "Hana",
+  "Whisper"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#2f7de0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#f4f2ee",
+     "strip": "#2f7de0",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#1c1c22",
+     "cuff": "#2f7de0"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "ryo": {
+   "skin": "#e8c4a0",
+   "hair": {
+    "style": "tufts",
+    "color": "#dcdce6"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "hana": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#f08ab8"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#c8282c",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#7a5a3a",
+     "color2": "#4a3420"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "student1": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "student2": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#3fbf7a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "dojo": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "falls": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "mountain": {
+   "set": "volcano",
+   "time": "night"
+  },
+  "gate": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "after": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every attack needs a name, and you have to shout it.",
+   "at": "dojo",
+   "shot": "medium",
+   "who": [
+    "ryo"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "shout",
+     "shake": "impact",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "You see, the longer and louder the name, the stronger the move.",
+   "at": "dojo",
+   "shot": "medium",
+   "who": [
+    "hana"
+   ],
+   "face": "eyesClosedTalk",
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "stronger",
+     "fx": "jet",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "The baker kneads bread with Thousand Loaf Dough Breaker.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "breaker",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "My mom opens the mail with Paper Cutter Deluxe Edition.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "castUpBoth",
+   "events": [
+    {
+     "word": "edition",
+     "sound": "whoosh",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / No name, no power.",
+   "at": "dojo",
+   "shot": "close",
+   "who": [
+    "hana"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / The oldest move in the book has one word. Stop. Nobody uses it. It sounds too small.",
+   "at": "dojo",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "hana"
+   ],
+   "face": "deadpan",
+   "others": "blank",
+   "whip": true
+  },
+  {
+   "say": "Me? My names are short. Really short.",
+   "at": "dojo",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "really",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "My strongest move is called Poke. / My fire attack is called Warm.",
+   "at": "dojo",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "poke",
+     "label": "Poke"
+    },
+    {
+     "word": "warm",
+     "fx": "flame"
+    }
+   ]
+  },
+  {
+   "say": "When I shout, it comes out as a polite cough.",
+   "at": "dojo",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "cough",
+     "face": "mouthSmall",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Ryo from the dojo has an attack name that takes forty seconds to say.",
+   "at": "dojo",
+   "shot": "medium",
+   "who": [
+    "ryo"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "fx": [
+    "handflames"
+   ],
+   "gesture": "castUpBoth"
+  },
+  {
+   "say": "He trains by yelling at waterfalls.",
+   "at": "falls",
+   "shot": "medium",
+   "who": [
+    "ryo"
+   ],
+   "face": "scream",
+   "talk": true,
+   "gesture": "armsUp"
+  },
+  {
+   "say": "He calls me Whisper.",
+   "at": "dojo",
+   "shot": "group",
+   "who": [
+    "ryo",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "whisper",
+     "who": "me",
+     "label": "Whisper"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Whisper.",
+   "at": "dojo",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "whisper",
+     "label": "Whisper"
+    }
+   ]
+  },
+  {
+   "say": "Grandpa always says one thing. / A big move that comes late is a small one.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the morning the mountain woke up.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "sound": "riser",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Smoke first. Then fire. / Then a river of lava, slow and orange and loud, rolling straight for town.",
+   "at": "mountain",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "erupt",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "lava",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The whole dojo ran to the gate.",
+   "at": "gate",
+   "shot": "run",
+   "who": [
+    "ryo"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Master Hana took a deep breath and started. / Supreme Heaven Splitting Storm Wave of the...",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "hana"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "supreme",
+     "face": "angryTalk",
+     "gesture": "castUpBoth"
+    }
+   ]
+  },
+  {
+   "say": "The lava was already at the farms.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "erupt",
+    "flames"
+   ]
+  },
+  {
+   "say": "Ryo started his forty-second name. / Burning Lion Thunder...",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "ryo"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "He got eleven words in. / The lava got the mill.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "ryo"
+   ],
+   "face": "angryTalk",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "mill",
+     "shake": "impact",
+     "sound": "hit",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "Then the fountain. Then the fence.",
+   "at": "gate",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "flames",
+    "smoke"
+   ]
+  },
+  {
+   "say": "Every big move in town was still being shouted.",
+   "at": "gate",
+   "shot": "group",
+   "who": [
+    "hana",
+    "baker",
+    "mom"
+   ],
+   "face": "angryTalk",
+   "others": "scream",
+   "crowd": "panic",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "That's when Grandpa's words made sense. A big move that comes late is a small one.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "late",
+     "face": "neutralTalk"
+    }
+   ]
+  },
+  {
+   "say": "Long names are strong. Long names are slow. And every one of them is just Stop in a costume.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "I didn't need loud. I needed now.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "sound": "hit"
+  },
+  {
+   "say": "I ran to the front.",
+   "at": "gate",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "My first try, I panicked and shouted Poke. / A tiny puff of air.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "talk": true,
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "puff",
+     "fx": "cloud",
+     "sound": "pop",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The lava didn't even slow down.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "erupt",
+    "flames"
+   ]
+  },
+  {
+   "say": "So I took one breath. One word. The first name ever shouted.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Stop.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "stop",
+     "fx": "jet",
+     "shake": "impact",
+     "sound": "whoosh",
+     "label": "Stop"
+    }
+   ]
+  },
+  {
+   "say": "A blast shot out of my hands, and the lava hissed into stone.",
+   "at": "mountain",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "steam",
+    "smoke"
+   ],
+   "sound": "hiss"
+  },
+  {
+   "say": "Then I did it again. / Stop. Stop. Stop.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "stop",
+     "fx": "jet",
+     "shake": "impact",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Forty times in forty seconds.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "The lava cooled into rock, right at our gate.",
+   "at": "gate",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The whole dojo just stared. / Then Ryo finished his name.",
+   "at": "gate",
+   "shot": "group",
+   "who": [
+    "ryo",
+    "hana"
+   ],
+   "face": "hollowShock",
+   "others": "hollowShock",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Burning Lion Thunder Mountain Strike. / The rock cracked a little.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "ryo"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "castForward",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "cracked",
+     "face": "deadpan",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Nobody called me Whisper again. / Now I teach the one-word class at the dojo.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "student1",
+    "student2"
+   ],
+   "face": "bigHappy",
+   "others": "happyArcs",
+   "gesture": "castForward"
+  },
+  {
+   "say": "Ryo is my best student. He still takes forty seconds.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "ryo"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "He says it to the rocks every morning, for practice. / We call it his warm-up.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "ryo"
+   ],
+   "face": "laugh",
+   "others": "angryTalk",
+   "events": [
+    {
+     "word": "warm-up",
+     "who": "ryo",
+     "label": "Warm-up"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#worldbuilding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Attack Needs A Name 🔥 #shorts",
+  "description": "In this world, the longer you shout an attack's name, the stronger it hits. My strongest move is called Poke. Then the mountain woke up.",
+  "tiktok_caption": "The longer you shout the attack name, the stronger it hits. Mine is called Poke 🔥 Wait for the lava.",
+  "instagram_caption": "Longer name, stronger hit. Mine is Poke. 🔥\n\nIn this world, the longer and louder you shout an attack's name, the stronger the move. Ryo's takes forty seconds. Mine is called Poke.",
+  "pinned_comment": "What would your attack be called? Long and loud, or one word?",
+  "cover": {
+   "at": 27.7,
+   "text": "My best move is Poke",
+   "y": 0.17
+  }
+ }
+}
