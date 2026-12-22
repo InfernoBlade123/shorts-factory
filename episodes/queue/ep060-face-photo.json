@@ -1,0 +1,591 @@
+{
+ "id": "ep060-face-photo",
+ "title": "Every Photo Steals A Face 📸",
+ "voice": "af_bella",
+ "music": "sad",
+ "names": [
+  "Calla",
+  "Dana",
+  "Ferris"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "bride": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "long",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#f4f2ee",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "groom": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a3a3a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#3a3a3a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "ferris": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "sidePart",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a6a3a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#3a6a3a"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "wedding": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "booth": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "after": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "The bride was standing at the altar, trying to smile. / Her face just wouldn't do it.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "wouldn't",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The groom thought she didn't want to marry him.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "groom"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "In this world, when someone takes your photo, they take that face with it.",
+   "at": "booth",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "face",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The face stays in the picture. / You can't make it again until the photo gets torn.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "So people pose with faces they can spare.",
+   "at": "booth",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Every ID photo in town looks bored. / Bored is a face nobody needs.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "That's why brides save their real grin for the wedding photo. / Nobody gets to snap it early.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "My aunt once posed looking surprised. / We threw her a surprise party. She just stood there.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I run the photo booth in the square. / Nobody has ever taken my picture. Not once.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Ferris collects faces.",
+   "at": "booth",
+   "shot": "medium",
+   "who": [
+    "ferris"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "faces",
+     "label": "COLLECTOR",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He buys lost photo strips and keeps the rare ones in a velvet box.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "ferris"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "He has a frown from a judge, a laugh from a clown and a sneeze from a famous singer.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He never sells. / He only swaps, for something rarer.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "ferris"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Once, he swapped a bishop's yawn for a baby's first laugh.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Last week, a gust of wind blew a strip out of my booth. / Dana's strip. Her big grin.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Ferris found it.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "ferris"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "found",
+     "label": "GRIN"
+    }
+   ]
+  },
+  {
+   "say": "Now he had her grin. / And she had a wedding.",
+   "at": "wedding",
+   "shot": "group",
+   "who": [
+    "bride",
+    "groom"
+   ],
+   "face": "blank",
+   "others": "worried"
+  },
+  {
+   "say": "Ferris was standing right next to the altar candles.",
+   "at": "wedding",
+   "shot": "medium",
+   "who": [
+    "ferris"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Her mother offered him money. / He laughed.",
+   "at": "wedding",
+   "shot": "group",
+   "who": [
+    "mom",
+    "ferris"
+   ],
+   "face": "worried",
+   "others": "laugh",
+   "talk": true
+  },
+  {
+   "say": "The groom offered his gold watch. / Ferris said he already owned a watch.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "groom"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "A cousin tried to grab the strip. / Ferris held it over a candle.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "ferris"
+   ],
+   "face": "angryFrown",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "candle",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Burnt isn't torn. / Burn it, and her grin is gone for good.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Everyone froze.",
+   "at": "wedding",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Dana's mom started to cry. / Ferris asked her to hold that face.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "ferris"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "Then I thought about rare.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "rare",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "A face nobody has ever photographed is the rarest thing in this town.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "And I had one.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I ran to my booth, sat down in it for the first time in my life, and smiled.",
+   "at": "booth",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Flash.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "flash",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "My face went still. / Just like that.",
+   "at": "booth",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I held up my strip. / One brand-new smile. Never taken. Never used.",
+   "at": "wedding",
+   "shot": "group",
+   "who": [
+    "me",
+    "ferris"
+   ],
+   "face": "blank",
+   "others": "hollowShock"
+  },
+  {
+   "say": "Ferris swapped without a single word.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "ferris"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Dana tore her strip in half.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "tore",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Her whole face came back. All at once.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "back",
+     "label": "GRIN",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "She grinned at the groom so hard that he cried.",
+   "at": "wedding",
+   "shot": "group",
+   "who": [
+    "bride",
+    "groom"
+   ],
+   "face": "bigHappy",
+   "others": "worried",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Ferris never tears anything. / My smile lives in his velvet box now.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "ferris"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "For the group photo, everybody smiled.",
+   "at": "after",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "I did the only other happy face I have left.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Everyone said I looked very moved.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#wedding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Photo Steals A Face 📸 #shorts",
+  "description": "In this world, when someone takes your photo, they take that face with it. A collector has the bride's grin, and the wedding is today."
+ }
+}

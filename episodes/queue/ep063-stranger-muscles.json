@@ -1,0 +1,517 @@
+{
+ "id": "ep063-stranger-muscles",
+ "title": "Strangers Control Your Muscles 💪",
+ "voice": "am_fenrir",
+ "music": "chill",
+ "names": [
+  "Nico",
+  "Greer",
+  "Oakes",
+  "Moss"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#7ad0e0"
+    },
+    "sleeves": {
+     "color": "#7ad0e0"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "greer": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#1c1c22",
+     "strip": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1c1c22",
+     "cuff": "#c8282c"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "oakes": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e8dcc0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#3fbf7a"
+    },
+    "sleeves": {
+     "color": "#3fbf7a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "moss": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e87aa8",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#e87aa8"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "gym": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "dawn": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, your muscles only work while one particular stranger is working out.",
+   "at": "gym",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "stranger",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You don't pick them. / The gym keeps a chart on the wall of who is linked to who.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "At six in the morning, when the gyms open, the whole town is huge.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "huge",
+     "label": "JACKED"
+    }
+   ]
+  },
+  {
+   "say": "By nap time, the strongest woman in town can't open a jar.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "greer"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "jar",
+     "label": "NOODLE"
+    }
+   ]
+  },
+  {
+   "say": "People send their strangers little cards. / Keep going. You're doing amazing. Please do legs.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I clean the gym. / Mops, towels, the lot.",
+   "at": "gym",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "My stranger is Mrs. Moss. / She does tai chi on the bench outside, every morning at six. Slowly.",
+   "at": "gym",
+   "shot": "medium",
+   "who": [
+    "moss"
+   ],
+   "face": "eyesClosedTalk",
+   "gesture": "castForward"
+  },
+  {
+   "say": "So I'm strong for exactly one hour a day. / Gently.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The rest of the day, I mop like a wet leaf.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Greer is the arm-wrestling champion. / Her stranger is Mr. Oakes.",
+   "at": "gym",
+   "shot": "medium",
+   "who": [
+    "greer"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "champion",
+     "label": "CHAMPION",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Mr. Oakes rows every morning, right next to the wrestling table. / And he has never once said no to tea.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "oakes"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Whenever he stops for a sip, Greer has to sit down.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "greer"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Greer thinks cleaners are furniture.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "greer"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Last week, she put her sweaty towel on my head. / And said, thanks, buddy.",
+   "at": "gym",
+   "shot": "group",
+   "who": [
+    "greer",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "So I challenged her. / Six tomorrow morning.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "First hand to touch the table loses. / If I lose, I clean the gym for free for a year. / If she loses, she does.",
+   "at": "gym",
+   "shot": "group",
+   "who": [
+    "greer",
+    "me"
+   ],
+   "face": "smug",
+   "others": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "She laughed. / Then Mr. Oakes stopped for his tea, and she had to sit down for a minute.",
+   "at": "gym",
+   "shot": "close",
+   "who": [
+    "greer"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "Six the next morning, the whole gym came to watch.",
+   "at": "dawn",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Greer did push-ups while she waited. / One arm.",
+   "at": "dawn",
+   "shot": "medium",
+   "who": [
+    "greer"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Mrs. Moss started her tai chi. / Mr. Oakes started rowing.",
+   "at": "dawn",
+   "shot": "group",
+   "who": [
+    "moss",
+    "oakes"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "grittedAngry"
+  },
+  {
+   "say": "Greer grabbed my hand. / It was like arm-wrestling a door.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "door",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "My arm went down. / Halfway. Then further.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream"
+  },
+  {
+   "say": "I yelled at Mrs. Moss to go faster. / She waved.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "moss"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "waved",
+     "gesture": "wave"
+    }
+   ]
+  },
+  {
+   "say": "My knuckles were an inch from the table.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "With my free hand, I picked up the cup of tea I'd brought. / And set it next to Mr. Oakes.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "tea",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "He stopped rowing.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "oakes"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "He held the cup in both hands. / Delighted.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "oakes"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Greer's arm went soft as a noodle.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "greer"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "noodle",
+     "label": "NOODLE",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Now it was her arm against mine. / Three years of mopping against nothing. / And Mrs. Moss was still going. Slowly.",
+   "at": "dawn",
+   "shot": "group",
+   "who": [
+    "me",
+    "greer"
+   ],
+   "face": "grittedAngry",
+   "others": "hollowShock"
+  },
+  {
+   "say": "I pushed her hand down, very gently, the whole way.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "gently",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The gym went wild.",
+   "at": "dawn",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Mr. Oakes asked for a second cup.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "oakes"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Greer cleans the gym now.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "greer"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "Badly. / She can only lift the mop while Mr. Oakes is rowing.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "greer"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "So I bring him tea. / Every morning.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "And I sent Mrs. Moss a card. / It says, please never speed up.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "moss"
+   ],
+   "face": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#gym",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Strangers Control Your Muscles 💪 #shorts",
+  "description": "In this world, your muscles only work while one particular stranger is working out. Mine is a lady who does tai chi. Slowly. I just challenged the arm-wrestling champion."
+ }
+}

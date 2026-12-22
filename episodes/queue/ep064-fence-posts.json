@@ -1,0 +1,591 @@
+{
+ "id": "ep064-fence-posts",
+ "title": "Hold Still And Turn To Wood 🌾",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Ilse"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "beanie",
+    "color": "#c9a878"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c9a878",
+     "trim": "#8a6a3a"
+    },
+    "sleeves": {
+     "color": "#c9a878"
+    },
+    "legs": {
+     "color": "#6a5a3a",
+     "shoes": "#3a2a1c"
+    }
+   }
+  },
+  "farmer": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a3a",
+     "color2": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "ilse": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#8a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a6a3a",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#8a6a3a"
+    },
+    "legs": {
+     "color": "#6a5a3a",
+     "shoes": "#3a2a1c"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "field": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "night": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "dawn": {
+   "set": "nightField",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "The farmer paid for ten fence posts. / I counted twelve.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "twelve",
+     "label": "12",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Where I live, hold perfectly still for one hour, and you turn into a fence post.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Real wood. Splinters and all.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Grandpa says every old fence in town is a little bit related to us.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "So nobody here queues politely. / Teachers pace the whole lesson.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "We shake anyone who naps too neatly.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Our cinema flicks the lights on and off all through the film, to keep people wriggling.",
+   "at": "town",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "The only way back is if someone holds your hand all night, until sunrise.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "hand",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And at sunrise, a post that nobody is holding stays a post. / Most people never find out who's in their fence.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I took a job as a scarecrow. / Straw coat. Stand in a field all night. Twitch every few minutes.",
+   "at": "field",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "The pay is terrible. / The twitching never stops.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The farmer is cheap. / He burns any spare posts for firewood in the morning.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "farmer"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "firewood",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "On my first night, I counted his posts. Twelve.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "He'd paid for ten.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "One of the extra posts had a red hair ribbon tied around the top.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "ribbon",
+     "label": "RIBBON",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Posts don't wear ribbons.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "And this one was leaning, just slightly, toward the road into town.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I told the farmer. / He said posts are posts, and lit his pipe.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "farmer",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "At sunrise, the spare ones go on the fire.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "farmer"
+   ],
+   "face": "smug",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "I walked over to the ribbon post.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I took off my glove. / I put my hand where a hand would be.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Cold wood. / Splinters.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I talked to it, so I wouldn't fall asleep. / About school. About the weather. About nothing.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "And I held on.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "My arm went numb after an hour. / I couldn't switch hands. I didn't dare.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I had to keep twitching, too. / Or I'd be the next post.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Around three in the morning, the wood felt a little warmer.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "warmer",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The sky turned grey. / The farmer came out with his axe.",
+   "at": "dawn",
+   "shot": "medium",
+   "who": [
+    "farmer"
+   ],
+   "face": "deadpan",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "He asked why I was holding hands with his fence. / I said it was a scarecrow thing.",
+   "at": "dawn",
+   "shot": "group",
+   "who": [
+    "farmer",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "I didn't let go.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "The sun came up.",
+   "at": "dawn",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "sun",
+     "sound": "riser"
+    }
+   ]
+  },
+  {
+   "say": "And the wood squeezed back.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "squeezed",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "There was a girl in a red ribbon, holding my hand. / She asked what year it was.",
+   "at": "dawn",
+   "shot": "group",
+   "who": [
+    "ilse",
+    "me"
+   ],
+   "face": "hollowShock",
+   "others": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "Her name is Ilse. / She'd fallen asleep in the field watching clouds. / Thirty-one years ago.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "ilse"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "Thirty-one",
+     "label": "31 YEARS"
+    }
+   ]
+  },
+  {
+   "say": "The farmer dropped his axe.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "farmer"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "dropped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Her little brother came to take her home. / He's sixty now.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "ilse"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "I stayed to count the posts again. / Just to feel good about it.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Eleven.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "eleven",
+     "label": "11"
+    }
+   ]
+  },
+  {
+   "say": "He paid for ten.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I only held one hand.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "one",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#creepy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Hold Still And Turn To Wood 🌾 #shorts",
+  "description": "Where I live, hold perfectly still for one hour, and you turn into a fence post. The farmer paid for ten posts. I counted twelve."
+ }
+}

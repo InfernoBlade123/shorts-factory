@@ -1,0 +1,525 @@
+{
+ "id": "ep061-heavy-house",
+ "title": "Your House Chases Heavy Things 🏠",
+ "voice": "af_heart",
+ "music": "tense",
+ "names": [
+  "Josie",
+  "Harlan"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c86a2a",
+     "color2": "#3a2a1c"
+    },
+    "sleeves": {
+     "color": "#2f8f83",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#2a4a8a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "harlan": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e8c040",
+     "trim": "#3a3a3a"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "client": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bun",
+    "color": "#c9a878"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#7a6ac8",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#7a6ac8"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "night"
+  },
+  "day": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "house": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "dawn": {
+   "set": "nightField",
+   "time": "golden"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "On my first night as a mover, we got a piano stuck in the middle of the town square.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "stuck",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And fifty people were asleep in tents all around it, for the spring fair.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Where I live, every house jumps at sunrise. / To wherever its heaviest thing is.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "jumps",
+     "shake": "tremble",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "So moving is easy. / Carry the heaviest thing, and your house follows it.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Anvils are banned as gifts.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Thieves who steal a safe wake up in the owner's living room. / With the owner.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My little brother once took a bowling ball to a sleepover. / We had to go and get the house back.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Movers work at night. / By sunrise, the heaviest thing has to be sitting on the new lot.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "harlan"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "My boss, Harlan, has moved six hundred houses.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "harlan"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "six",
+     "label": "600 HOUSES"
+    }
+   ]
+  },
+  {
+   "say": "On my first day, he taught me one thing. / Drain the bath. A full bath outweighs almost anything people own.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "harlan"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "bath",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "Tonight's job was the Pemberton house. / Their heaviest thing is a grand piano.",
+   "at": "house",
+   "shot": "medium",
+   "who": [
+    "client"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "We drained their bath, like always, and wheeled the piano out.",
+   "at": "house",
+   "shot": "medium",
+   "who": [
+    "harlan"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Halfway to their new lot, our cart wheel snapped.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "snapped",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Right in the square. / In the middle of the fair.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "sound": "riser"
+  },
+  {
+   "say": "If that piano was still there at sunrise, their whole house would land on it.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "On top of fifty sleeping people.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Harlan pushed it. / Nothing.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "harlan"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "We woke six people. / They lifted it one inch, and dropped it on Harlan's foot.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "harlan"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "dropped",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Mrs. Pemberton dragged her wardrobe out to the field. / Nowhere near heavy enough.",
+   "at": "field",
+   "shot": "medium",
+   "who": [
+    "client"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Three hours to sunrise.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I couldn't move a piano. / But I didn't need to.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I just needed something heavier, somewhere else.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "heavier",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Their bathtub was sitting at home. Empty. / Drained, like Harlan taught me.",
+   "at": "house",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Harlan and I carried it out to their new lot.",
+   "at": "field",
+   "shot": "walk",
+   "who": [
+    "harlan",
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Then I ran a hose from the pump.",
+   "at": "field",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "hose",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "A full tub is heavier than a piano. / It's also very, very slow to fill.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The sky went grey. / The tub was half full.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I poured in my water bottle. / Harlan poured in the soup from his flask.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "harlan",
+    "me"
+   ],
+   "face": "grittedAngry",
+   "others": "worried"
+  },
+  {
+   "say": "The sky went pink.",
+   "at": "dawn",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "The last drop hit the top.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "drop",
+     "sound": "drip"
+    }
+   ]
+  },
+  {
+   "say": "Then the sun came up.",
+   "at": "dawn",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "sun",
+     "sound": "riser"
+    }
+   ]
+  },
+  {
+   "say": "Pop. / A whole house landed around our bathtub.",
+   "at": "dawn",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "pop",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The fair woke up next to a piano, and no house.",
+   "at": "after",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Nobody believed us. / We've stopped trying.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The Pembertons now have a bath in the middle of their living room.",
+   "at": "house",
+   "shot": "close",
+   "who": [
+    "client"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The piano still sits in the square.",
+   "at": "after",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Mrs. Pemberton visits it on weekends. / She calls it her holiday home.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "client"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "holiday",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#moving",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Your House Chases Heavy Things 🏠 #shorts",
+  "description": "Where I live, every house jumps at sunrise to wherever its heaviest thing is. On my first night as a mover, we got a piano stuck in the town square."
+ }
+}

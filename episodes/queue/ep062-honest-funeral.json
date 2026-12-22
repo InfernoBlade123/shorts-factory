@@ -1,0 +1,566 @@
+{
+ "id": "ep062-honest-funeral",
+ "title": "Never Lie At A Funeral ⚰️",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Rudy",
+  "Marty"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "marty": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c8282c",
+     "color2": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "neighbor": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#3a2a5a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "funeral": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "late": {
+   "set": "waterCourtyard",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "My uncle just sat up in his coffin.",
+   "at": "funeral",
+   "shot": "medium",
+   "who": [
+    "marty"
+   ],
+   "face": "angryFrown",
+   "events": [
+    {
+     "word": "sat",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Mom had called him generous.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Where I live, say something untrue about the dead, and they sit up and correct you.",
+   "at": "funeral",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "He loved children, someone says. / Up he comes. / Name one.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "And if he isn't buried by sunset, he comes home. / He gets my bunk.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "bunk",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So funerals here are short, honest and a little bit rude.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Grandma's funeral took four minutes. / She was lovely, someone said. / She stayed down.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Uncle Marty was not an easy man.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He shouted at weather. / He returned birthday presents, opened.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "marty"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "He once took a neighbor's tree to court for leaning.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "And every Sunday, he played cards with me. / And cheated. Every single time.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "marty",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan"
+  },
+  {
+   "say": "I always knew. / I always let him.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Mom tried again. / He was a kind man.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Marty sat up. / Name one time.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "sat",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The mayor said he'd be missed by everybody. / Marty asked him to name three people.",
+   "at": "funeral",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "marty"
+   ],
+   "face": "nervous",
+   "others": "smug",
+   "talk": true
+  },
+  {
+   "say": "The mayor named himself. / Then he left.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Marty shouted after him that he still owed him a ladder.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "A neighbor read a poem she said she'd written for him. / Marty said she copied it off a birthday card.",
+   "at": "funeral",
+   "shot": "group",
+   "who": [
+    "neighbor",
+    "marty"
+   ],
+   "face": "hollowShock",
+   "others": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "Mom tried saying nothing at all. / Marty said it was the nicest thing she'd ever said about him.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "After that, nobody else wanted to speak.",
+   "at": "funeral",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "And the lid won't close without one speech. / That's the rule.",
+   "at": "funeral",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The sun was getting low.",
+   "at": "late",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Marty was loudly measuring my bunk with his hands.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "smug",
+   "gesture": "shrugOut"
+  },
+  {
+   "say": "He'd already asked which side of the pillow was mine.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Every nice thing anyone said about him was a lie. / Every true thing was rude.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "So I stood up.",
+   "at": "late",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "crowd": "stunned",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I didn't say he was generous. Or kind.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "talk": true
+  },
+  {
+   "say": "I said, I knew you cheated. / Every Sunday. For six years. / You kept aces in your sock.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "cheated",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Marty looked at me.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I kept playing anyway. / Because it was the only hour all week that anyone asked for me.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Everyone waited for him to correct me.",
+   "at": "late",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "The neighbor leaned in. / The mayor came back, just to watch.",
+   "at": "late",
+   "shot": "group",
+   "who": [
+    "neighbor",
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "others": "nervous"
+  },
+  {
+   "say": "He opened his mouth. / He closed it.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "blank",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Nothing to correct.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "He nodded at me, once. / Then he lay back down.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "marty"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "down",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The lid closed by itself.",
+   "at": "late",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "closed",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Mom held my hand the whole way home.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "worried",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Mom plays cards with me on Sundays now. / She cheats too. Much worse.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "smug",
+   "others": "laugh"
+  },
+  {
+   "say": "We buried him with his deck of cards.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "All five aces.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "aces",
+     "label": "5 ACES",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Never Lie At A Funeral ⚰️ #shorts",
+  "description": "Where I live, say something untrue about the dead, and they sit up and correct you. My uncle just sat up in his coffin. Mom had called him generous."
+ }
+}
