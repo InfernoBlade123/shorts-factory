@@ -213,7 +213,7 @@
    "time": "day"
   },
   "river": {
-   "set": "waterCourtyard",
+   "set": "waterStreet",
    "time": "golden"
   },
   "harbor": {
@@ -383,13 +383,11 @@
   {
    "say": "He has a fan club. / They follow him around with buckets.",
    "at": "market",
-   "shot": "group",
+   "shot": "medium",
    "who": [
-    "flint",
-    "me"
+    "flint"
    ],
    "face": "smug",
-   "others": "deadpan",
    "crowd": "cheer"
   },
   {
@@ -442,8 +440,12 @@
   {
    "say": "Only the beacon on the hill guides them home. / And the beacon wouldn't light.",
    "at": "hill",
-   "shot": "reveal",
-   "who": [],
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried",
+   "crowd": "worried",
    "fx": [
     "rain"
    ],

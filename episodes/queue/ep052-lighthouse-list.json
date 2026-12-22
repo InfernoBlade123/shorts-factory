@@ -1,6 +1,6 @@
 {
  "id": "ep052-lighthouse-list",
- "title": "The Lighthouse Keeps What It Sees 🌊",
+ "title": "What The Light Misses Vanishes 🌊",
  "voice": "am_fenrir",
  "music": "tense",
  "names": [
@@ -116,7 +116,7 @@
    ]
   },
   {
-   "say": "Behind me, our lighthouse was stuck. / Pointing out to sea.",
+   "say": "Above me, our lighthouse was stuck. / Pointing out to sea.",
    "at": "hill",
    "shot": "empty",
    "who": [],
@@ -313,7 +313,7 @@
    ]
   },
   {
-   "say": "Bounced light still counts. / It's been ruining my sleep for years.",
+   "say": "Bounced light still counts. / My room has never lost a single sock.",
    "at": "hillrain",
    "shot": "close",
    "who": [
@@ -325,7 +325,7 @@
    ]
   },
   {
-   "say": "Before I left the beam, I wrote down every house on our street and stuffed the list in my shirt.",
+   "say": "Before I left the beam, I wrote down every house on our street and stuffed the list in my shirt. / Then I never looked at it. I knew our street by heart.",
    "at": "hillrain",
    "shot": "close",
    "who": [
@@ -426,11 +426,11 @@
    "sound": "clock_tick"
   },
   {
-   "say": "I lit the last roof as the sun came up.",
+   "say": "The sun came up with one roof still dark.",
    "at": "after",
    "shot": "wide",
    "who": [],
-   "crowd": "cheer",
+   "crowd": "stunned",
    "events": [
     {
      "word": "sun",
@@ -439,7 +439,7 @@
    ]
   },
   {
-   "say": "Seven houses on our street made it.",
+   "say": "I really thought I'd got everyone.",
    "at": "after",
    "shot": "empty",
    "who": [],
@@ -478,7 +478,7 @@
    ]
   },
   {
-   "say": "Next to number seven, in my own handwriting, it says, / Do hers first.",
+   "say": "Next to line seven, in my own handwriting, it says, / Do hers first.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -503,7 +503,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "The Lighthouse Keeps What It Sees 🌊 #shorts",
-  "description": "In my town, anything the lighthouse misses at night is gone by sunrise, and everyone forgets it was there. Last week the lamp jammed, pointing out to sea."
+  "youtube_title": "What The Light Misses Vanishes 🌊 #shorts",
+  "description": "In my town, anything the lighthouse misses at night is gone by sunrise, and everyone forgets it was there. Last week the lamp jammed, pointing out to sea.",
+  "tiktok_caption": "If our lighthouse misses it, it's gone by sunrise. Tonight the lamp jammed.",
+  "instagram_caption": "Anything the lighthouse misses at night is gone by sunrise.\nThen the lamp got stuck, pointing out to sea.",
+  "pinned_comment": "The beam jams and you only have time to save one place in your town. Which one?"
  }
 }

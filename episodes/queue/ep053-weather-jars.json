@@ -420,7 +420,7 @@
    ]
   },
   {
-   "say": "A kid bought one for a marble. / He calls it his bath.",
+   "say": "A kid bought one for a marble. / That's bath night sorted.",
    "at": "rain",
    "shot": "close",
    "who": [
@@ -467,6 +467,18 @@
    ]
   },
   {
+   "say": "A girl bought a small grey drizzle, to look mysterious at school.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
    "say": "Scoop. Sell. Shake hands. / The storm got smaller every time.",
    "at": "rain",
    "shot": "close",
@@ -485,7 +497,7 @@
    ]
   },
   {
-   "say": "By midnight, it was ninety-nine little clouds, floating home behind ninety-nine people.",
+   "say": "By midnight, it was all little clouds, floating home behind half the town.",
    "at": "night",
    "shot": "wide",
    "who": [],
@@ -527,7 +539,7 @@
    "others": "smug"
   },
   {
-   "say": "One lawn-sized cloud for one lawn.",
+   "say": "One little cloud, for one lawn.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -536,7 +548,7 @@
    "face": "smug"
   },
   {
-   "say": "Except bought weather follows the buyer. / Not the lawn.",
+   "say": "He forgot who it would follow. / Him. Not the lawn.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -585,6 +597,9 @@
  ],
  "posts": {
   "youtube_title": "Bought Weather Follows You Home ☁️ #shorts",
-  "description": "In this world, weather comes in jars. Buy one, and it follows you until you sell it on. Our mayor just bought the big storm. For his lawn."
+  "description": "In this world, weather comes in jars. Buy one, and it follows you until you sell it on. Our mayor just bought the big storm. For his lawn.",
+  "tiktok_caption": "Our mayor bought a whole storm for his lawn. Nobody reads the lid.",
+  "instagram_caption": "Here, weather comes in jars, and it follows whoever buys it.\nThe mayor just opened the big one.",
+  "pinned_comment": "You can buy one jar of weather to follow you all week. What are you picking?"
  }
 }

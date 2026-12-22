@@ -401,7 +401,7 @@
    "who": [
     "keeper"
    ],
-   "face": "eyesClosedTalk",
+   "face": "blank",
    "fx": [
     "embers"
    ],
@@ -520,7 +520,7 @@
    ]
   },
   {
-   "say": "I climbed up the mountain and sat at the very top.",
+   "say": "I climbed up to the mountain, right where the rocks were warm, and sat down.",
    "at": "night",
    "shot": "walk",
    "who": [

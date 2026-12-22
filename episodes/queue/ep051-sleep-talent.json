@@ -107,12 +107,12 @@
    "time": "dusk"
   },
   "rain": {
-   "set": "tabletPlaza",
-   "time": "rain"
+   "set": "waterStreet",
+   "time": "night"
   },
   "riverrain": {
    "set": "waterStreet",
-   "time": "rain"
+   "time": "night"
   },
   "after": {
    "set": "tabletPlaza",
@@ -289,7 +289,7 @@
    "crowd": "worried"
   },
   {
-   "say": "People challenged him, to win their skills back and fix the wall. / They lost. He collected two more talents.",
+   "say": "People challenged him, to win their skills back and fix the wall. / They lost. Without your talent, you can't beat the man who has it.",
    "at": "plazadusk",
    "shot": "wide",
    "who": [],
@@ -321,9 +321,6 @@
    "shot": "empty",
    "who": [],
    "crowd": "none",
-   "fx": [
-    "rain"
-   ],
    "sound": "heartbeat"
   },
   {
@@ -335,9 +332,6 @@
    ],
    "face": "grittedAngry",
    "talk": true,
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "challenged",
@@ -352,13 +346,10 @@
    "who": [
     "rufus"
    ],
-   "face": "laugh",
-   "fx": [
-    "rain"
-   ]
+   "face": "laugh"
   },
   {
-   "say": "We lay down on two benches in the rain.",
+   "say": "We lay down on two benches by the river.",
    "at": "rain",
    "shot": "group",
    "who": [
@@ -366,10 +357,7 @@
     "rufus"
    ],
    "face": "blank",
-   "others": "smug",
-   "fx": [
-    "rain"
-   ]
+   "others": "smug"
   },
   {
    "say": "Then I did the hardest thing I have ever done. / I stayed awake.",
@@ -379,9 +367,6 @@
     "me"
    ],
    "face": "grittedAngry",
-   "fx": [
-    "rain"
-   ],
    "sound": "heartbeat"
   },
   {
@@ -391,10 +376,7 @@
    "who": [
     "me"
    ],
-   "face": "grittedAngry",
-   "fx": [
-    "rain"
-   ]
+   "face": "grittedAngry"
   },
   {
    "say": "My eyelids weighed about a hundred pounds each. / I had never once tried to stay awake before.",
@@ -403,10 +385,7 @@
    "who": [
     "me"
    ],
-   "face": "worried",
-   "fx": [
-    "rain"
-   ]
+   "face": "worried"
   },
   {
    "say": "Rufus pretended to snore. / Then, slowly, he really did.",
@@ -415,10 +394,7 @@
    "who": [
     "rufus"
    ],
-   "face": "eyesClosedTalk",
-   "fx": [
-    "rain"
-   ]
+   "face": "eyesClosedTalk"
   },
   {
    "say": "He won. / He took my talent.",
@@ -428,9 +404,6 @@
     "rufus"
    ],
    "face": "eyesClosedTalk",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "took",
@@ -446,13 +419,10 @@
    "who": [
     "me"
    ],
-   "face": "smug",
-   "fx": [
-    "rain"
-   ]
+   "face": "smug"
   },
   {
-   "say": "Edda shook him by the shoulder and challenged him to stonework. / He was snoring. She won.",
+   "say": "Edda shook him and challenged him to stonework. / He mumbled, you're on, and rolled over. / One wobbly brick beats none. She won.",
    "at": "rain",
    "shot": "group",
    "who": [
@@ -461,9 +431,6 @@
    ],
    "face": "bigHappy",
    "others": "eyesClosedTalk",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "won",
@@ -478,10 +445,7 @@
    "who": [
     "edda"
    ],
-   "face": "grittedAngry",
-   "fx": [
-    "rain"
-   ]
+   "face": "grittedAngry"
   },
   {
    "say": "By sunrise, the whole town had won back everything he took. / Even the mayor's handwriting.",
@@ -503,7 +467,7 @@
    "face": "eyesClosedTalk"
   },
   {
-   "say": "To win it back, I'd have to fall asleep faster than him.",
+   "say": "To win it back, I'd have to fall asleep before him. / He's always already asleep.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -541,6 +505,9 @@
  ],
  "posts": {
   "youtube_title": "Winners Take The Loser's Talent 🏆 #shorts",
-  "description": "In this world, if you beat someone at their own talent, you take it. Our champion has taken almost everyone's. My talent is falling asleep. Nobody ever wanted it."
+  "description": "In this world, if you beat someone at their own talent, you take it. Our champion has taken almost everyone's. My talent is falling asleep. Nobody ever wanted it.",
+  "tiktok_caption": "Beat someone at their own talent and it's yours. Nobody ever wanted mine.",
+  "instagram_caption": "Beat someone at their talent and you take it.\nMine is falling asleep. Instantly.",
+  "pinned_comment": "Which of your talents would you be terrified to lose in a challenge?"
  }
 }

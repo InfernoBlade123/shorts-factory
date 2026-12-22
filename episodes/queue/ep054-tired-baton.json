@@ -1,6 +1,6 @@
 {
  "id": "ep054-tired-baton",
- "title": "The Baton Passes Your Tiredness 🏃",
+ "title": "The Baton Carries Your Tiredness 🏃",
  "voice": "am_fenrir",
  "music": "funny",
  "names": [
@@ -111,7 +111,7 @@
   },
   "rain": {
    "set": "nightField",
-   "time": "rain"
+   "time": "night"
   },
   "after": {
    "set": "fireStreet",
@@ -168,7 +168,7 @@
    "crowd": "cheer"
   },
   {
-   "say": "Whoever holds the baton when the finish bell rings keeps all of it. / One night's sleep for every runner.",
+   "say": "Whoever holds the baton when the nine o'clock bell rings keeps all of it. / One night's sleep for every runner.",
    "at": "track",
    "shot": "medium",
    "who": [
@@ -185,6 +185,15 @@
   },
   {
    "say": "Last year's anchor slept through spring.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He missed two birthdays and a wedding. / His own.",
    "at": "town",
    "shot": "close",
    "who": [
@@ -240,7 +249,7 @@
    "gesture": "reachForward"
   },
   {
-   "say": "He told me once nobody ever lets him have a long nap. / Somebody always needs him for something.",
+   "say": "He says his longest nap ever was twenty minutes. / Somebody always needs him for something.",
    "at": "track",
    "shot": "close",
    "who": [
@@ -295,20 +304,12 @@
    "crowd": "cheer"
   },
   {
-   "say": "Then it started to rain.",
+   "say": "Then it got dark.",
    "at": "rain",
    "shot": "wide",
    "who": [],
    "crowd": "worried",
-   "fx": [
-    "rain"
-   ],
-   "events": [
-    {
-     "word": "rain",
-     "sound": "thunder"
-    }
-   ]
+   "sound": "heartbeat"
   },
   {
    "say": "If she held it at the bell, she'd sleep a hundred nights. / Her exams were in three weeks.",
@@ -317,10 +318,7 @@
    "who": [
     "delphine"
    ],
-   "face": "worried",
-   "fx": [
-    "rain"
-   ]
+   "face": "worried"
   },
   {
    "say": "So I ran out onto the track and took it.",
@@ -330,9 +328,6 @@
     "me"
    ],
    "face": "grittedAngry",
-   "fx": [
-    "rain"
-   ],
    "whip": true,
    "events": [
     {
@@ -350,9 +345,6 @@
     "me"
    ],
    "face": "hollowShock",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "hundred",
@@ -367,22 +359,16 @@
    "who": [
     "me"
    ],
-   "face": "blank",
-   "fx": [
-    "rain"
-   ]
+   "face": "blank"
   },
   {
-   "say": "Every runner in town was in my bones at once. / I felt like a long Tuesday afternoon.",
+   "say": "Even my eyelashes were heavy. / My eyes shut. One, then the other.",
    "at": "rain",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "blank",
-   "fx": [
-    "rain"
-   ]
+   "face": "blank"
   },
   {
    "say": "Ten steps. / I fell over.",
@@ -392,9 +378,6 @@
     "me"
    ],
    "face": "scream",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "fell",
@@ -411,9 +394,6 @@
     "coach"
    ],
    "face": "worried",
-   "fx": [
-    "rain"
-   ],
    "sound": "clock_tick"
   },
   {
@@ -423,10 +403,7 @@
    "who": [
     "oswin"
    ],
-   "face": "eyesClosedTalk",
-   "fx": [
-    "rain"
-   ]
+   "face": "eyesClosedTalk"
   },
   {
    "say": "I slid the baton into his hand.",
@@ -438,9 +415,6 @@
    ],
    "face": "grittedAngry",
    "others": "eyesClosedTalk",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "slid",
@@ -455,10 +429,7 @@
    "who": [
     "oswin"
    ],
-   "face": "dotSmile",
-   "fx": [
-    "rain"
-   ]
+   "face": "dotSmile"
   },
   {
    "say": "The bell rang.",
@@ -466,9 +437,6 @@
    "shot": "empty",
    "who": [],
    "crowd": "none",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "rang",
@@ -483,10 +451,7 @@
    "who": [
     "oswin"
    ],
-   "face": "eyesClosedTalk",
-   "fx": [
-    "rain"
-   ]
+   "face": "eyesClosedTalk"
   },
   {
    "say": "He just smiled, rolled over, and hugged the baton like a teddy bear.",
@@ -495,10 +460,7 @@
    "who": [
     "oswin"
    ],
-   "face": "dotSmile",
-   "fx": [
-    "rain"
-   ]
+   "face": "dotSmile"
   },
   {
    "say": "He slept a hundred nights. / We took turns turning him over, like a pancake.",
@@ -555,7 +517,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "The Baton Passes Your Tiredness 🏃 #shorts",
-  "description": "In our town relay, the baton carries tiredness. Whoever holds it at the finish bell sleeps one night for every runner. Our anchor just collapsed with two laps to go."
+  "youtube_title": "The Baton Carries Your Tiredness 🏃 #shorts",
+  "description": "In our town relay, the baton carries tiredness. Whoever holds it at the finish bell sleeps one night for every runner. Our anchor just collapsed with two laps to go.",
+  "tiktok_caption": "Ninety-nine runners' tiredness, one baton, and our anchor has two laps left.",
+  "instagram_caption": "In our relay, the baton carries everyone's tiredness.\nWhoever holds it at the bell keeps it all.",
+  "pinned_comment": "Would you grab that baton for a friend, knowing what it costs? Be honest."
  }
 }

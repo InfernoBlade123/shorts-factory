@@ -133,7 +133,7 @@
   },
   "wedrain": {
    "set": "waterCourtyard",
-   "time": "rain"
+   "time": "dusk"
   },
   "after": {
    "set": "waterCourtyard",
@@ -191,7 +191,7 @@
    ]
   },
   {
-   "say": "Where I live, a haircut takes your newest memories. / One inch for every month.",
+   "say": "Where I live, a haircut slowly takes your newest memories. / One inch for every month. They fade out over a few hours.",
    "at": "shop",
    "shot": "medium",
    "who": [
@@ -307,7 +307,7 @@
    "talk": true
   },
   {
-   "say": "He got the date of the date wrong. / Then the restaurant. Then, once, from nerves, her name.",
+   "say": "He even got the day wrong. / Then the restaurant. Once, from nerves, he got her name wrong.",
    "at": "wedding",
    "shot": "close",
    "who": [
@@ -364,26 +364,20 @@
    "sound": "heartbeat"
   },
   {
-   "say": "By the time I got back, it was pouring.",
+   "say": "By the time I got back, she had made up her mind.",
    "at": "wedrain",
    "shot": "wide",
    "who": [],
-   "crowd": "worried",
-   "fx": [
-    "rain"
-   ]
+   "crowd": "worried"
   },
   {
-   "say": "Honora had decided something. / Whoever these people were, somebody should still get the flowers.",
+   "say": "A very calm, scary mind. / Whoever these people were, somebody should still get the flowers.",
    "at": "wedrain",
    "shot": "close",
    "who": [
     "bride"
    ],
-   "face": "grittedAngry",
-   "fx": [
-    "rain"
-   ]
+   "face": "grittedAngry"
   },
   {
    "say": "She lifted the bouquet to throw it.",
@@ -393,9 +387,6 @@
     "bride"
    ],
    "face": "grittedAngry",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "throw",
@@ -404,16 +395,13 @@
    ]
   },
   {
-   "say": "Under the wet ribbon, something dark and curly was poking out.",
+   "say": "Under the ribbon, something dark and curly was poking out.",
    "at": "wedrain",
    "shot": "close",
    "who": [
     "me"
    ],
    "face": "hollowShock",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "curly",
@@ -428,10 +416,7 @@
    "who": [
     "me"
    ],
-   "face": "hollowShock",
-   "fx": [
-    "rain"
-   ]
+   "face": "hollowShock"
   },
   {
    "say": "I tackled the bouquet. / Also two aunts, the florist and a flower arch.",
@@ -441,9 +426,6 @@
     "me"
    ],
    "face": "scream",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "tackled",
@@ -462,9 +444,6 @@
    ],
    "face": "grittedAngry",
    "others": "hollowShock",
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "pushed",
@@ -479,10 +458,7 @@
    "who": [
     "bride"
    ],
-   "face": "blank",
-   "fx": [
-    "rain"
-   ]
+   "face": "blank"
   },
   {
    "say": "Wendell, she said. / Then she cried so hard her veil slid off.",
@@ -493,9 +469,6 @@
    ],
    "face": "worried",
    "talk": true,
-   "fx": [
-    "rain"
-   ],
    "events": [
     {
      "word": "veil",
@@ -504,16 +477,13 @@
    ]
   },
   {
-   "say": "I braided it back in, right there in the rain, with very wet fingers.",
+   "say": "I braided it back in, right there at the altar, with very shaky fingers.",
    "at": "wedrain",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "grittedAngry",
-   "fx": [
-    "rain"
-   ]
+   "face": "grittedAngry"
   },
   {
    "say": "It held.",
@@ -561,16 +531,16 @@
    "face": "smug"
   },
   {
-   "say": "Last week, Wendell came in for a trim.",
-   "at": "shopafter",
-   "shot": "medium",
+   "say": "Her mother just stayed with them for two weeks.",
+   "at": "after",
+   "shot": "close",
    "who": [
     "groom"
    ],
-   "face": "smug"
+   "face": "worried"
   },
   {
-   "say": "Just half an inch. / The week he met her mother.",
+   "say": "Yesterday, Wendell came in for a trim. / Exactly half an inch.",
    "at": "shopafter",
    "shot": "close",
    "who": [
@@ -579,7 +549,8 @@
    "face": "smug",
    "events": [
     {
-     "word": "mother",
+     "word": "exactly",
+     "label": "1/2 INCH",
      "sound": "pop"
     }
    ]
@@ -595,6 +566,9 @@
  ],
  "posts": {
   "youtube_title": "Haircuts Take Your Memories 💇 #shorts",
-  "description": "Where I live, a haircut takes your newest memories, one inch for every month. This morning I cut six inches off a bride. She met the groom five months ago."
+  "description": "Where I live, a haircut takes your newest memories, one inch for every month. This morning I cut six inches off a bride. She met the groom five months ago.",
+  "tiktok_caption": "Halfway through her vows, she forgot who he was. That one's on me and my scissors.",
+  "instagram_caption": "Halfway through her vows, the bride asked the groom who he was.\nI may have cut off a bit too much.",
+  "pinned_comment": "Which memory would you trim off on purpose, and how many inches would it cost you?"
  }
 }
