@@ -1,6 +1,6 @@
 {
  "id": "ep068-copy-face",
- "title": "Crushes Copy Your Whole Face 😳",
+ "title": "Your Face Copies Your Crush 😳",
  "voice": "af_heart",
  "music": "chill",
  "names": [
@@ -133,13 +133,13 @@
    ]
   },
   {
-   "say": "And I was scared to open them.",
+   "say": "Opening them meant finding out.",
    "at": "dance",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "disgust",
+   "face": "eyesClosedTalk",
    "sound": "heartbeat"
   },
   {
@@ -430,7 +430,7 @@
    ]
   },
   {
-   "say": "If it didn't work, / I'd be pig girl until the day I graduated.",
+   "say": "If he didn't copy it, / I'd be pig girl until the day I graduated.",
    "at": "dance",
    "shot": "close",
    "who": [
@@ -501,7 +501,7 @@
    "face": "deadpan"
   },
   {
-   "say": "We didn't go. / We couldn't.",
+   "say": "We didn't go. / We were busy.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -521,7 +521,7 @@
    "others": "disgust"
   },
   {
-   "say": "Whatever he does, I do. / Whatever I do, he does.",
+   "say": "We could both shut our eyes. / Neither of us will.",
    "at": "after",
    "shot": "group",
    "who": [
@@ -585,7 +585,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Crushes Copy Your Whole Face 😳 #shorts",
-  "description": "In this world, your face copies the face of whoever you like. Everyone knows my crush. The only way to find out if he likes me back is to close my eyes."
+  "youtube_title": "Your Face Copies Your Crush 😳 #shorts",
+  "description": "In this world, your face copies the face of whoever you like. Everyone knows my crush. The only way to find out if he likes me back is to close my eyes.",
+  "tiktok_caption": "Your face copies whoever you like. So I shut my eyes and made the ugliest face possible.",
+  "instagram_caption": "Here, your face gives away your crush.\nI had to know if his ever followed mine.\nSo I did the pig face 😳",
+  "pinned_comment": "Stuck copying your crush forever: dream or nightmare?"
  }
 }

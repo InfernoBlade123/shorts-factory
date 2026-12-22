@@ -1,6 +1,6 @@
 {
  "id": "ep066-wedding-tears",
- "title": "One Wedding Cry Can Marry You 💍",
+ "title": "Cry Together And You're Married 💍",
  "voice": "am_fenrir",
  "music": "funny",
  "names": [
@@ -125,7 +125,7 @@
  },
  "beats": [
   {
-   "say": "My best man speech was about to marry two strangers.",
+   "say": "My best man speech nearly married my crush to a total stranger.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -134,14 +134,14 @@
    "face": "hollowShock",
    "events": [
     {
-     "word": "marry",
+     "word": "married",
      "shake": "impact",
      "sound": "hit"
     }
    ]
   },
   {
-   "say": "Where I live, if exactly two people cry at the same wedding, they're married at sunset.",
+   "say": "Where I live, if exactly two people are crying at a wedding, they're married at sunset.",
    "at": "yard",
    "shot": "wide",
    "who": [],
@@ -166,7 +166,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Funerals are fine. Everyone cries. / It's the small weddings you have to watch.",
+   "say": "Funerals are fine. Everyone cries. / It's weddings you really have to watch.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -175,7 +175,7 @@
    "face": "deadpan"
   },
   {
-   "say": "The bride and groom cry together, on purpose, at the vows. / Everybody else holds it in.",
+   "say": "The bride and groom cry together at the vows, then sign. / Everybody else holds it in.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -196,7 +196,7 @@
    ]
   },
   {
-   "say": "I'm not a great best man. / I'm a great fire bowl man.",
+   "say": "I'm a pretty bad best man. / But I'm great with fire.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -289,7 +289,7 @@
    "face": "worried"
   },
   {
-   "say": "Then the man next to her, who only came for the free chairs, started crying too.",
+   "say": "Then the man beside her, the free chairs man, started crying too.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -348,7 +348,7 @@
    "face": "worried"
   },
   {
-   "say": "I told the saddest story I knew. / People clapped.",
+   "say": "I told the saddest story I knew. / The mayor just yawned.",
    "at": "dusk",
    "shot": "medium",
    "who": [
@@ -461,7 +461,7 @@
    ]
   },
   {
-   "say": "Every wedding in that yard was cancelled. / Except the real one. That had already happened.",
+   "say": "Every wedding in that yard was cancelled. / Except the real one. That was already signed.",
    "at": "dusk",
    "shot": "close",
    "who": [
@@ -597,7 +597,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "One Wedding Cry Can Marry You 💍 #shorts",
-  "description": "Where I live, if exactly two people cry at the same wedding, they're married at sunset. My best man speech was about to marry two strangers."
+  "youtube_title": "Cry Together And You're Married 💍 #shorts",
+  "description": "Where I live, if exactly two people are crying at a wedding, they're married at sunset. My best man speech was about to marry two strangers.",
+  "tiktok_caption": "Here, if exactly two people cry at a wedding, they're married at sunset. Then my speech went well.",
+  "instagram_caption": "My speech was too good.\nNow the girl I like is crying next to a stranger.\nThe sun is going down 💍",
+  "pinned_comment": "Was ruining the jacket fair, or should the best man have let them get married?"
  }
 }

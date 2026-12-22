@@ -325,7 +325,7 @@
    "face": "blank"
   },
   {
-   "say": "A quarter of the mayor was giving a speech to a lamp post.",
+   "say": "A quarter of the mayor was giving a speech to nobody.",
    "at": "square",
    "shot": "close",
    "who": [
@@ -413,7 +413,7 @@
    ]
   },
   {
-   "say": "Each of us had a quarter of a brain, and one thing in it.",
+   "say": "Each of us had a quarter of a brain. / Three of us got the job. The fourth got hungry.",
    "at": "square",
    "shot": "close",
    "who": [
@@ -564,7 +564,7 @@
    "face": "dotSmile"
   },
   {
-   "say": "Nobody has noticed. / That's the part that stings.",
+   "say": "Nobody has noticed. / Not even my own mum.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -588,7 +588,7 @@
    ]
   },
   {
-   "say": "She looks so happy. / She has no idea who I am.",
+   "say": "She looks so happy. / She has no idea she's part of me.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -607,6 +607,9 @@
  ],
  "posts": {
   "youtube_title": "This Heatwave Splits You In Two 🔥 #shorts",
-  "description": "Here, when people get too hot, they split in two, each with half a brain. By noon there were four of everybody in the town square. And one lifeguard."
+  "description": "Here, when people get too hot, they split in two, each with half a brain. By noon there were four of everybody in the town square. And one lifeguard.",
+  "tiktok_caption": "Here, getting too hot splits you in two. Each half gets half your brain.",
+  "instagram_caption": "By noon there were four of everybody.\nMidnight is the deadline to get back together.\nOne piece of me wandered off 🔥",
+  "pinned_comment": "Is the girl at the end of the street still the lifeguard, or someone new now?"
  }
 }

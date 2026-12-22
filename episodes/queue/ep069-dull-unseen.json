@@ -153,7 +153,7 @@
    "face": "deadpan"
   },
   {
-   "say": "When the volcano smokes, parents lose their own kids in the kitchen.",
+   "say": "On fireworks night, parents here lose their own kids completely.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -211,7 +211,7 @@
    "face": "dotSmile"
   },
   {
-   "say": "Everyone here carries a little hand flame, for the dark. / Doing tricks with it is showing off.",
+   "say": "Everyone here can light a flame in their hand. / Doing tricks with it is showing off.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -292,7 +292,7 @@
    "face": "smug"
   },
   {
-   "say": "I walked straight past the guards, into the yard.",
+   "say": "At shift change, the gate opened. / I walked straight in.",
    "at": "yard",
    "shot": "walk",
    "who": [
@@ -456,11 +456,9 @@
   {
    "say": "And Imani, now the second most interesting thing in that yard, / was gone.",
    "at": "dusk",
-   "shot": "close",
-   "who": [
-    "imani"
-   ],
-   "face": "blank"
+   "shot": "empty",
+   "who": [],
+   "crowd": "none"
   },
   {
    "say": "She walked out of the gate. / Nobody saw her go.",
@@ -472,7 +470,7 @@
    "face": "nervous"
   },
   {
-   "say": "The guards locked the gate behind me.",
+   "say": "Then the guards shut the gate on me.",
    "at": "cell",
    "shot": "close",
    "who": [
@@ -481,7 +479,7 @@
    "face": "hollowShock",
    "events": [
     {
-     "word": "locked",
+     "word": "shut",
      "shake": "impact",
      "sound": "hit"
     }
@@ -539,7 +537,7 @@
    "face": "blank"
   },
   {
-   "say": "By morning, I walked straight out.",
+   "say": "At the morning shift change, I strolled out.",
    "at": "gate",
    "shot": "walk",
    "who": [
@@ -566,7 +564,7 @@
    "face": "worried"
   },
   {
-   "say": "I'd made myself so boring, / even she can't find me now.",
+   "say": "I'd got so boring, / even she can't find me now. / My flames won't even light.",
    "at": "gate",
    "shot": "close",
    "who": [
@@ -596,6 +594,9 @@
  ],
  "posts": {
   "youtube_title": "Boring People Can't Be Seen 👀 #shorts",
-  "description": "Here, your eyes only land on the most interesting thing in sight. I am the dullest person in town. The guards just locked my best friend in the mayor's yard for being fascinating."
+  "description": "Here, your eyes only land on the most interesting thing in sight. I am the dullest person in town. The guards just locked my best friend in the mayor's yard for being fascinating.",
+  "tiktok_caption": "Here, you only see the most interesting thing around. I'm the dullest person in town.",
+  "instagram_caption": "My best friend was locked up for being fascinating.\nTo get her out, I had to out-shine her.\nTrouble is, I'm the dullest person in town 👀",
+  "pinned_comment": "Would you make yourself invisible to your best friend if it set you both free?"
  }
 }

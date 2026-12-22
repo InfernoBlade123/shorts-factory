@@ -155,7 +155,7 @@
    "others": "dotSmile"
   },
   {
-   "say": "Where I live, yawns are catching. / See someone yawn, and your mouth opens. You can't stop it.",
+   "say": "Where I live, yawns are a test. / See someone yawn, and your mouth opens. You can't stop it.",
    "at": "day",
    "shot": "close",
    "who": [
@@ -247,7 +247,7 @@
    ]
   },
   {
-   "say": "Both of them yawned back. / At exactly the same time.",
+   "say": "Both of them yawned back. / Almost at the same time.",
    "at": "kitchen",
    "shot": "group",
    "who": [
@@ -268,7 +268,7 @@
    "face": "hollowShock"
   },
   {
-   "say": "I couldn't ask which one was real. / They'd both just say him.",
+   "say": "I couldn't ask which one was real. / They'd both just say, me.",
    "at": "kitchen",
    "shot": "close",
    "who": [
@@ -286,7 +286,7 @@
    "face": "worried"
   },
   {
-   "say": "I checked the back door. Locked. / I checked the window. Locked.",
+   "say": "Back door, locked. Window, locked. / It was already in.",
    "at": "kitchen",
    "shot": "close",
    "who": [
@@ -332,7 +332,7 @@
    "face": "nervous"
   },
   {
-   "say": "I made sure they could both see my face, and nothing else.",
+   "say": "In the dark, it couldn't watch me and him at the same time.",
    "at": "field",
    "shot": "close",
    "who": [
@@ -543,6 +543,9 @@
  ],
  "posts": {
   "youtube_title": "Anything Not Yawning Isn't Human 🥱 #shorts",
-  "description": "Where I live, yawns are catching, but only for people. I was babysitting one little boy. There were two of him in the kitchen."
+  "description": "Where I live, yawns are catching, but only for people. I was babysitting one little boy. There were two of him in the kitchen.",
+  "tiktok_caption": "There were two of the same little boy in the kitchen. So I yawned at them.",
+  "instagram_caption": "Two boys. Same pyjamas. Same scab.\nOnly one of them is real.\nWatch who yawns late 🥱",
+  "pinned_comment": "Would you have opened the door for the mum, or locked her out with the other thing?"
  }
 }
