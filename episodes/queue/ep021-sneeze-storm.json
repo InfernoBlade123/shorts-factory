@@ -425,8 +425,11 @@
   {
    "say": "Right at the little cloud over the fountain.",
    "at": "parade",
-   "shot": "empty",
-   "who": [],
+   "shot": "medium",
+   "who": [
+    "rowan"
+   ],
+   "face": "scream",
    "fx": [
     "cloud"
    ],
@@ -662,8 +665,11 @@
   {
    "say": "By sunrise, it was the size of a sneeze.",
    "at": "after",
-   "shot": "reveal",
-   "who": [],
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
    "fx": [
     "cloud"
    ],
