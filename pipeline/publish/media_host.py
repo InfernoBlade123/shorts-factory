@@ -60,6 +60,25 @@ def rendered_assets() -> dict:
             for a in json.loads(res.stdout).get("assets", []) if a["name"].endswith(".mp4")}
 
 
+def asset_names() -> set[str]:
+    """every file name on the renders release"""
+    local = os.environ.get("LOCAL_RENDERS")
+    if local:
+        return {p.name for p in Path(local).glob("*")}
+    res = _gh("release", "view", RENDERS_TAG, "-R", _repo(), "--json", "assets", "-q", ".assets[].name", check=False)
+    return set(res.stdout.split()) if res.returncode == 0 else set()
+
+
+def fetch_cover(ep_id: str, dest: Path) -> Path | None:
+    """the episode's cover image from the renders release, or None if it has none"""
+    name = f"{ep_id}-cover.jpg"
+    local = os.environ.get("LOCAL_RENDERS")
+    if local:
+        return Path(local) / name if (Path(local) / name).exists() else None
+    res = _gh("release", "download", RENDERS_TAG, "-R", _repo(), "-p", name, "-D", str(dest), "--clobber", check=False)
+    return dest / name if res.returncode == 0 and (dest / name).exists() else None
+
+
 def ensure_release(tag: str, repo: str, notes: str, bot: bool = False) -> None:
     if _gh("release", "view", tag, "-R", repo, check=False, bot=bot).returncode != 0:
         _gh("release", "create", tag, "-R", repo, "--title", tag, "--notes", notes, bot=bot)

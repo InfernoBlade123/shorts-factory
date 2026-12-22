@@ -8,6 +8,7 @@ from pathlib import Path
 import requests
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
+THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
 
 
@@ -26,7 +27,7 @@ def access_token(creds: dict, session=requests) -> str:
 
 
 def post_youtube(video: Path, texts: dict, creds: dict, privacy: str = "public",
-                 dry_run: bool = False, session=requests) -> dict:
+                 dry_run: bool = False, session=requests, thumbnail: Path | None = None) -> dict:
     body = {
         "snippet": {
             "title": texts["youtube_title"],
@@ -37,7 +38,7 @@ def post_youtube(video: Path, texts: dict, creds: dict, privacy: str = "public",
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False},
     }
     if dry_run:
-        return {"id": "dry-run", "request": body}
+        return {"id": "dry-run", "request": body, "thumbnail": str(thumbnail) if thumbnail else None}
     token = access_token(creds, session)
     size = Path(video).stat().st_size
     init = _ok(session.post(UPLOAD_URL, json=body, timeout=60, headers={
@@ -52,4 +53,9 @@ def post_youtube(video: Path, texts: dict, creds: dict, privacy: str = "public",
             "Authorization": f"Bearer {token}", "Content-Type": "video/mp4",
         }))
     vid = done.json()["id"]
-    return {"id": vid, "url": f"https://youtube.com/shorts/{vid}"}
+    out = {"id": vid, "url": f"https://youtube.com/shorts/{vid}"}
+    if thumbnail:  # needs a phone-verified channel; a refusal never loses the upload
+        resp = session.post(f"{THUMB_URL}?videoId={vid}", data=Path(thumbnail).read_bytes(), timeout=120,
+                            headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"})
+        out["thumbnail"] = "set" if resp.status_code < 400 else f"failed {resp.status_code}: {resp.text[:200]}"
+    return out

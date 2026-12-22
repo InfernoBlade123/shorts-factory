@@ -28,16 +28,17 @@ def refresh_token(token: str, session=requests) -> str:
 
 
 def post_instagram(video_url: str, texts: dict, creds: dict, version: str = "v24.0", dry_run: bool = False,
-                   session=requests, poll_seconds: float = 10, max_polls: int = 60) -> dict:
+                   session=requests, poll_seconds: float = 10, max_polls: int = 60, cover_url: str | None = None) -> dict:
     user = creds.get("user_id") or "me"
     if dry_run:
         return {"id": "dry-run", "video_url": video_url}
     token = refresh_token(creds["access_token"], session)
     base = _base(version)
-    container = _ok(session.post(f"{base}/{user}/media", timeout=60, data={
-        "media_type": "REELS", "video_url": video_url, "caption": texts["instagram_caption"],
-        "share_to_feed": "true", "access_token": token,
-    }), "create")["id"]
+    data = {"media_type": "REELS", "video_url": video_url, "caption": texts["instagram_caption"],
+            "share_to_feed": "true", "access_token": token}
+    if cover_url:
+        data["cover_url"] = cover_url
+    container = _ok(session.post(f"{base}/{user}/media", timeout=60, data=data), "create")["id"]
     for _ in range(max_polls):
         st = _ok(session.get(f"{base}/{container}", timeout=30,
                              params={"fields": "status_code,status", "access_token": token}), "status")

@@ -5,6 +5,7 @@ Used by .github/workflows/produce.yml. Each uploaded video is labelled with a st
 python -m pipeline.produce            # all new episodes
 python -m pipeline.produce ep003-x    # force (re)render of one episode
 python -m pipeline.produce --plan     # print todo=<JSON list> for the workflow's job matrix
+python -m pipeline.produce --covers [--shard 0/4]   # make the missing cover images only (no video render)
 """
 import hashlib
 import json
@@ -42,7 +43,42 @@ def _changed_since(commit: str, path: Path) -> bool:
     return res.returncode == 1
 
 
+def covers_todo(queued: list[str], with_spec: set, have: set, shard: tuple[int, int] | None = None) -> list[str]:
+    """episodes that have cover text but no cover image on the release; shard (i, n) takes every n-th one"""
+    todo = [e for e in queued if e in with_spec and f"{e}-cover.jpg" not in have]
+    return todo[shard[0]::shard[1]] if shard else todo
+
+
+def make_covers(argv: list[str]) -> int:
+    from .cover import cover_spec, make_cover
+    from .episode import load_episode
+    from .make_episode import prepare
+    shard = None
+    if "--shard" in argv:
+        i, n = argv[argv.index("--shard") + 1].split("/")
+        shard = (int(i), int(n))
+    queued = sorted(p.stem for p in QUEUE.glob("*.json"))
+    with_spec = {e for e in queued if cover_spec(load_episode(QUEUE / f"{e}.json"))}
+    todo = covers_todo(queued, with_spec, media_host.asset_names(), shard)
+    print(f"covers to make: {todo}", flush=True)
+    failed = []
+    for ep_id in todo:
+        try:
+            ep, _, _ = prepare(QUEUE / f"{ep_id}.json")
+            cover = make_cover(ep)
+            media_host.upload_render([cover])
+        except (Exception, SystemExit) as exc:
+            failed.append(f"{ep_id}: {exc}")
+            print(f"✗ {ep_id}: {exc}", flush=True)
+    if failed:
+        print("FAILED:\n  " + "\n  ".join(failed))
+        return 1
+    return 0
+
+
 def main(argv: list[str]) -> int:
+    if argv and argv[0] == "--covers":
+        return make_covers(argv[1:])
     plan = bool(argv) and argv[0] == "--plan"
     if plan:
         argv = argv[1:]

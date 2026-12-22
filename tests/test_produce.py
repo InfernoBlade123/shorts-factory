@@ -29,3 +29,13 @@ def test_the_stamp_follows_the_episode_text(tmp_path):
     first = episode_stamp(p)
     p.write_text('{"a": 2}')
     assert episode_stamp(p) != first and len(first) == 12
+
+
+def test_covers_are_made_only_where_missing_and_split_across_machines():
+    from pipeline.produce import covers_todo
+    queued = ["ep1", "ep2", "ep3", "ep4", "ep5"]
+    have = {"ep2-cover.jpg", "ep1.mp4"}
+    with_spec = {"ep1", "ep2", "ep3", "ep5"}
+    assert covers_todo(queued, with_spec, have) == ["ep1", "ep3", "ep5"]
+    parts = [covers_todo(queued, with_spec, have, shard=(i, 2)) for i in range(2)]
+    assert sorted(parts[0] + parts[1]) == ["ep1", "ep3", "ep5"] and parts[0] and parts[1]

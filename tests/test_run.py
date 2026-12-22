@@ -29,11 +29,11 @@ def test_one_platform_failing_still_records_the_other(tmp_path, monkeypatch, epi
     renders, args = _setup(tmp_path, monkeypatch, episode)
     (renders / f"{episode['id']}.mp4").write_bytes(b"x")
 
-    def boom(*a):
+    def boom(*a, **k):
         raise RuntimeError("quota exceeded")
 
     monkeypatch.setitem(run.POSTERS, "youtube", boom)
-    monkeypatch.setitem(run.POSTERS, "tiktok", lambda *a: {"id": "p1"})
+    monkeypatch.setitem(run.POSTERS, "tiktok", lambda *a, **k: {"id": "p1"})
     assert run.main(args) == 1
     state = json.loads((tmp_path / "state.json").read_text())
     assert "tiktok" in state["episodes"][episode["id"]]
@@ -44,8 +44,8 @@ def test_second_run_in_same_slot_posts_nothing(tmp_path, monkeypatch, episode):
     renders, args = _setup(tmp_path, monkeypatch, episode)
     (renders / f"{episode['id']}.mp4").write_bytes(b"x")
     calls = []
-    monkeypatch.setitem(run.POSTERS, "youtube", lambda *a: calls.append(1) or {"id": "y"})
-    monkeypatch.setitem(run.POSTERS, "tiktok", lambda *a: {"id": "t"})
+    monkeypatch.setitem(run.POSTERS, "youtube", lambda *a, **k: calls.append(1) or {"id": "y"})
+    monkeypatch.setitem(run.POSTERS, "tiktok", lambda *a, **k: {"id": "t"})
     assert run.main(args) == 0
     assert run.main(args) == 0
     assert len(calls) == 1

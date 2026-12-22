@@ -36,7 +36,8 @@ def refresh(creds: dict, session=requests) -> dict:
 
 
 def post_tiktok(video: Path, texts: dict, creds: dict, mode: str = "draft", dry_run: bool = False,
-                session=requests, poll_seconds: float = 5, max_polls: int = 60) -> dict:
+                session=requests, poll_seconds: float = 5, max_polls: int = 60, cover_ms: int = 1000) -> dict:
+    """cover_ms: the moment TikTok uses as the cover (direct posts; in draft mode you pick it in the app)"""
     size = Path(video).stat().st_size
     if size > MAX_SINGLE_CHUNK:
         raise RuntimeError(f"video is {size} bytes; single-chunk upload supports up to 64 MB")
@@ -53,7 +54,7 @@ def post_tiktok(video: Path, texts: dict, creds: dict, mode: str = "draft", dry_
         privacy = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in options else (options or ["SELF_ONLY"])[0]
         body = {"post_info": {"title": texts["tiktok_caption"], "privacy_level": privacy,
                               "disable_duet": False, "disable_comment": False, "disable_stitch": False,
-                              "video_cover_timestamp_ms": 1000},
+                              "video_cover_timestamp_ms": int(cover_ms)},
                 "source_info": source}
         init = _ok(session.post(f"{API}/post/publish/video/init/", headers=auth, json=body, timeout=30), "init")
     else:

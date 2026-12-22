@@ -116,3 +116,58 @@ def test_instagram_container_error_raises():
     ])
     with pytest.raises(RuntimeError, match="bad video"):
         instagram.post_instagram("https://host/v.mp4", TEXTS, {"access_token": "OLD"}, session=s, poll_seconds=0)
+
+
+def test_youtube_sets_the_thumbnail_after_upload(video, tmp_path):
+    thumb = tmp_path / "c.jpg"
+    thumb.write_bytes(b"jpg")
+    s = FakeSession([
+        R(json={"access_token": "AT"}),
+        R(headers={"Location": "https://upload.example/u1"}),
+        R(json={"id": "vid123"}),
+        R(json={"items": []}),
+    ])
+    creds = {"client_id": "c", "client_secret": "s", "refresh_token": "r"}
+    out = youtube.post_youtube(video, TEXTS, creds, session=s, thumbnail=thumb)
+    method, url, kw = s.calls[3]
+    assert method == "POST" and "thumbnails/set" in url and "videoId=vid123" in url
+    assert kw["headers"]["Content-Type"] == "image/jpeg" and out["thumbnail"] == "set"
+
+
+def test_a_refused_thumbnail_does_not_lose_the_upload(video, tmp_path):
+    thumb = tmp_path / "c.jpg"
+    thumb.write_bytes(b"jpg")
+    s = FakeSession([
+        R(json={"access_token": "AT"}),
+        R(headers={"Location": "https://upload.example/u1"}),
+        R(json={"id": "vid123"}),
+        R(status=403, json={"error": "channel not verified"}),
+    ])
+    creds = {"client_id": "c", "client_secret": "s", "refresh_token": "r"}
+    out = youtube.post_youtube(video, TEXTS, creds, session=s, thumbnail=thumb)
+    assert out["id"] == "vid123" and out["thumbnail"].startswith("failed")
+
+
+def test_tiktok_direct_post_uses_the_cover_moment(video):
+    s = FakeSession([
+        R(json={"access_token": "AT", "refresh_token": "RT"}),
+        R(json={"data": {"privacy_level_options": ["PUBLIC_TO_EVERYONE"]}, "error": {"code": "ok"}}),
+        R(json={"data": {"publish_id": "p1", "upload_url": "https://up.tiktok/x"}, "error": {"code": "ok"}}),
+        R(status=201),
+        R(json={"data": {"status": "PUBLISH_COMPLETE"}, "error": {"code": "ok"}}),
+    ])
+    creds = {"client_key": "k", "client_secret": "s", "refresh_token": "RT"}
+    tiktok.post_tiktok(video, TEXTS, creds, mode="direct", session=s, poll_seconds=0, cover_ms=1500)
+    assert s.calls[2][2]["json"]["post_info"]["video_cover_timestamp_ms"] == 1500
+
+
+def test_instagram_reel_gets_the_cover_image():
+    s = FakeSession([
+        R(json={"access_token": "AT"}),
+        R(json={"id": "c1"}),
+        R(json={"status_code": "FINISHED"}),
+        R(json={"id": "m1"}),
+    ])
+    instagram.post_instagram("https://x/v.mp4", TEXTS, {"access_token": "AT"}, session=s, poll_seconds=0,
+                             cover_url="https://x/c.jpg")
+    assert s.calls[1][2]["data"]["cover_url"] == "https://x/c.jpg"

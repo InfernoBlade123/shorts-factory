@@ -48,6 +48,8 @@ music bed. Claude Pro writes the stories. Everything else is free and runs on Gi
    is a download at the bottom of that run's page. Real episodes appear under **Releases → renders**.
    This is Stage 1, and it already works.
 
+Step-by-step, with every click: **`docs/connect-accounts.md`**. The short version:
+
 ### 2. YouTube (Stage 2)
 1. [Google Cloud console](https://console.cloud.google.com/): new project → **APIs & Services → Library →
    YouTube Data API v3 → Enable**.

@@ -1,0 +1,37 @@
+name: Make covers
+
+# Makes the cover (thumbnail) image of every episode that has cover text (show/covers.json or the
+# episode's posts.cover) but no "<id>-cover.jpg" on the renders release yet. Only one still per
+# episode is drawn, so no video is rendered again. New renders make their own cover.
+on:
+  push:
+    branches: [main]
+    paths: ["show/covers.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: covers
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  REMOTION_GL: swangle
+  RENDER_SCALE: "1"
+  ALIGN: whisper
+
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-render
+      - name: Make missing covers (part ${{ matrix.shard }} of 4)
+        run: python -m pipeline.produce --covers --shard ${{ matrix.shard }}/4
