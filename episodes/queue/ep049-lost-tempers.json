@@ -227,7 +227,7 @@
    "face": "blank"
   },
   {
-   "say": "I know his order. A lost umbrella form, never filled in. / I've never heard him ask for it. I say it for him.",
+   "say": "I know what he needs. One lost property form. / He's never asked for it. I ask for him.",
    "at": "office",
    "shot": "close",
    "who": [
@@ -324,8 +324,8 @@
    "talk": true
   },
   {
-   "say": "It landed in our drawer. / Benny came back and signed that one out too.",
-   "at": "office",
+   "say": "It never reached our drawer. / It flew straight into Benny. Tempers like company.",
+   "at": "street",
    "shot": "close",
    "who": [
     "benny"
@@ -333,7 +333,7 @@
    "face": "grittedAngry",
    "events": [
     {
-     "word": "too",
+     "word": "company",
      "label": "41"
     }
    ]
@@ -491,7 +491,7 @@
    "others": "neutralTalk"
   },
   {
-   "say": "He talked about his sister. His job. A dog he had once. / None of it was boring. I'd just never let it finish.",
+   "say": "He talked about his sister. His job. A dog he had once. / None of it was boring. Not even the part about parking.",
    "at": "late",
    "shot": "close",
    "who": [
@@ -501,36 +501,41 @@
    "talk": true
   },
   {
-   "say": "Then he handed the tempers back. / Forty-two. Twenty. Two. One.",
+   "say": "Then he handed the tempers back. / One drawer at a time.",
    "at": "after",
    "shot": "medium",
    "who": [
     "benny"
    ],
    "face": "dotSmile",
-   "gesture": "presentPlate",
-   "events": [
-    {
-     "word": "twenty",
-     "label": "20"
-    }
-   ]
+   "gesture": "presentPlate"
   },
   {
-   "say": "He kept the last one. / Mine, he said. Very politely.",
+   "say": "He kept exactly one.",
    "at": "after",
    "shot": "close",
    "who": [
     "benny"
    ],
    "face": "smug",
-   "talk": true,
    "events": [
     {
-     "word": "mine",
-     "label": "1"
+     "word": "exactly",
+     "label": "1 TEMPER"
     }
    ]
+  },
+  {
+   "say": "Now, on Thursdays, he finishes every sentence.",
+   "at": "office",
+   "shot": "group",
+   "who": [
+    "benny",
+    "me"
+   ],
+   "face": "neutralTalk",
+   "others": "dotSmile",
+   "talk": true
   }
  ],
  "hashtags": [
@@ -543,6 +548,9 @@
  ],
  "posts": {
   "youtube_title": "Lost Tempers Go In Drawers 🗄️ #shorts",
-  "description": "At my lost-and-found, people lose more than umbrellas. Lose your temper, and it turns up in one of our drawers. Then the quietest man in town signed out forty of them."
+  "description": "At my lost-and-found, people lose more than umbrellas. Lose your temper, and it turns up in one of our drawers. Then the quietest man in town signed out forty of them.",
+  "tiktok_caption": "The quietest man in town just signed out forty lost tempers. All of them. At once.",
+  "instagram_caption": "Lose your temper here and it ends up in a drawer.\nThen the quietest man in town signed out forty.",
+  "pinned_comment": "What would you go to the lost-and-found for? Nerve, temper or marbles?"
  }
 }

@@ -138,7 +138,7 @@
  },
  "beats": [
   {
-   "say": "In this world, whatever you chicken out of, your reflection does instead.",
+   "say": "In this world, your reflection does everything you're too scared to do.",
    "at": "homenight",
    "shot": "group",
    "who": [
@@ -149,7 +149,7 @@
    "others": "smug",
    "events": [
     {
-     "word": "instead",
+     "word": "scared",
      "sound": "pop"
     }
    ]
@@ -311,7 +311,7 @@
    "sound": "clock_tick"
   },
   {
-   "say": "Mom asked if I was going. / I said maybe. Maybe counts as a skip.",
+   "say": "Mom asked if I was going. / I said maybe. Maybe isn't a skip. Yet.",
    "at": "homedusk",
    "shot": "group",
    "who": [
@@ -353,7 +353,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Still ninety-nine.",
+   "say": "Technically, hi. / Still ninety-nine.",
    "at": "plazadusk",
    "shot": "close",
    "who": [
@@ -371,7 +371,7 @@
    "face": "happyArcs"
   },
   {
-   "say": "The host read out my name. / My legs started walking to the exit on their own.",
+   "say": "The host read out my name. / My legs started walking toward the exit.",
    "at": "plazadusk",
    "shot": "wide",
    "who": [],
@@ -494,7 +494,7 @@
    ]
   },
   {
-   "say": "Now I do one scary thing a day. / I sent back a coffee. I said no to my cousin. / I'm at three.",
+   "say": "Now I do one scary thing a day. / I sent back a coffee. I said no to my cousin. / Months later, I'm at three.",
    "at": "home",
    "shot": "close",
    "who": [
@@ -509,38 +509,39 @@
    ]
   },
   {
-   "say": "Last night, I turned off the light to go to sleep.",
-   "at": "homenight",
-   "shot": "close",
-   "who": [
-    "me"
-   ],
-   "face": "blank"
-  },
-  {
-   "say": "My reflection waved goodnight.",
+   "say": "Last night, my reflection hummed the open mic song again.",
    "at": "homenight",
    "shot": "close",
    "who": [
     "refl"
    ],
-   "face": "dotSmile",
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "Its voice cracked on the first line.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "refl"
+   ],
+   "face": "nervous",
+   "talk": true,
    "events": [
     {
-     "word": "waved",
-     "gesture": "wave"
+     "word": "cracked",
+     "sound": "pop"
     }
    ]
   },
   {
-   "say": "I hadn't moved.",
+   "say": "It's copying me now.",
    "at": "homenight",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "hollowShock",
-   "sound": "heartbeat"
+   "face": "smug"
   }
  ],
  "hashtags": [
@@ -553,6 +554,9 @@
  ],
  "posts": {
   "youtube_title": "Your Mirror Does What You Skip 🪞 #shorts",
-  "description": "In this world, whatever you chicken out of, your reflection does instead. At one hundred, you swap. Mine just hit ninety-nine."
+  "description": "In this world, whatever you chicken out of, your reflection does instead. At one hundred, you swap. Mine just hit ninety-nine.",
+  "tiktok_caption": "Chicken out of something and your reflection does it for you. Tonight. As you. What are you skipping?",
+  "instagram_caption": "Whatever you chicken out of, your reflection does instead.\nMine has a better social life than I do.\nWhat would yours be doing tonight?",
+  "pinned_comment": "What would your reflection have done for you by now? Be honest."
  }
 }

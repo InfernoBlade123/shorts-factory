@@ -154,7 +154,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Twenty extra people on one side, and marbles start rolling. / Two hundred, and people start rolling.",
+   "say": "Twenty extra people on one side, and marbles start rolling. / A hundred, and people start rolling.",
    "at": "sky",
    "shot": "medium",
    "who": [
@@ -233,7 +233,7 @@
    ]
   },
   {
-   "say": "I don't talk to people much. / I talk to my notebook. In rhyme.",
+   "say": "I don't talk to people much. / I mostly talk to my notebook.",
    "at": "west",
    "shot": "close",
    "who": [
@@ -527,13 +527,13 @@
    ]
   },
   {
-   "say": "Teo has moved to the east side. / Twice.",
+   "say": "Teo has moved house. Twice. / He still comes to every reading.",
    "at": "after",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "deadpan"
+   "face": "dotSmile"
   }
  ],
  "hashtags": [
@@ -546,6 +546,9 @@
  ],
  "posts": {
   "youtube_title": "Our Island Tips Toward Crowds 🏝️ #shorts",
-  "description": "Our island tips toward wherever the most people are standing. I'm the balance warden. Then a couple started breaking up on the east edge, and everyone went to watch."
+  "description": "Our island tips toward wherever the most people are standing. I'm the balance warden. Then a couple started breaking up on the east edge, and everyone went to watch.",
+  "tiktok_caption": "A couple broke up on the east edge and everyone went to watch. That is a safety problem here.",
+  "instagram_caption": "Our island tips toward the biggest crowd.\nSo a loud breakup is basically a natural disaster.",
+  "pinned_comment": "Which side of the island are you standing on? East (gossip) or west (poems)?"
  }
 }

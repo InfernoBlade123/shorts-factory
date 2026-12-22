@@ -189,7 +189,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Last year, a guard yawned next to a vase. / He's still there. His plaque says, Guard, Yawning.",
+   "say": "Last year, a guard dozed off beside a vase. / He's still there. His plaque says, Guard, Dozing.",
    "at": "hall",
    "shot": "empty",
    "who": [],
@@ -342,7 +342,7 @@
    "talk": true
   },
   {
-   "say": "Nothing. / Strict is inside mean.",
+   "say": "Nothing. / Mean already covers strict.",
    "at": "hall",
    "shot": "close",
    "who": [
@@ -351,7 +351,7 @@
    "face": "blank"
   },
   {
-   "say": "She hates me. / Also inside mean.",
+   "say": "She hates me. / Mean covers that too.",
    "at": "hall",
    "shot": "close",
    "who": [
@@ -361,7 +361,7 @@
    "talk": true
   },
   {
-   "say": "She's good at her job. / I'd never actually seen her do her job. Only mine.",
+   "say": "She's good at her job. / Really, I'd only ever seen her watch me do mine.",
    "at": "hall",
    "shot": "close",
    "who": [
@@ -498,6 +498,9 @@
  ],
  "posts": {
   "youtube_title": "Don't Nap In The Museum 🏛️ #shorts",
-  "description": "Fall asleep inside our museum, and you become part of the collection. The newest exhibit is my boss. Her plaque says Meanest Guard Alive."
+  "description": "Fall asleep inside our museum, and you become part of the collection. The newest exhibit is my boss. Her plaque says Meanest Guard Alive.",
+  "tiktok_caption": "My boss fell asleep at work and now she has a plaque. It is not a nice one.",
+  "instagram_caption": "The newest exhibit in our museum is my boss.\nOne true thing can wake her up before sunrise.\nWhat would you say?",
+  "pinned_comment": "What would YOUR plaque say? Keep it under five words."
  }
 }

@@ -104,7 +104,7 @@
    ]
   },
   {
-   "say": "Pour it into your own cup, and it lands as sand.",
+   "say": "Pour it yourself, even straight into your mouth, and it lands as sand.",
    "at": "market",
    "shot": "close",
    "who": [
@@ -216,7 +216,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Our leader says the desert sorts people out. / Then he made us walk at opposite ends.",
+   "say": "Our leader says the desert sorts people out. / Then he made us both walk at the back.",
    "at": "trail",
    "shot": "close",
    "who": [
@@ -346,7 +346,7 @@
    "sound": "heartbeat"
   },
   {
-   "say": "She'd been in worse shape than me all along. / She'd poured her share for other people all week.",
+   "say": "She'd been in worse shape than me all along. / She'd poured for everyone else all week, and skipped her own turn.",
    "at": "night",
    "shot": "close",
    "who": [
@@ -355,7 +355,7 @@
    "face": "worried"
   },
   {
-   "say": "If I poured for her, she could drink. / And walk off. / She owed me nothing. She'd made that very clear.",
+   "say": "If I poured for her, she could drink. / And walk off. / And there'd be no receipt. Nothing to say she owed me.",
    "at": "night",
    "shot": "close",
    "who": [
@@ -490,6 +490,9 @@
  ],
  "posts": {
   "youtube_title": "Nobody Pours Their Own Water 🏜️ #shorts",
-  "description": "In this world, nobody can pour their own water. Pour it into your own cup, and it lands as sand. I pay a coin a cup, so I never owe anybody anything."
+  "description": "In this world, nobody can pour their own water. Pour it into your own cup, and it lands as sand. I pay a coin a cup, so I never owe anybody anything.",
+  "tiktok_caption": "Pour your own water and it turns to sand. Bad news if you hate owing people.",
+  "instagram_caption": "Pour your own water and it lands as sand.\nSo what do you do when nobody owes you a cup?",
+  "pinned_comment": "Who is the first person you'd pour for? Tag them."
  }
 }
