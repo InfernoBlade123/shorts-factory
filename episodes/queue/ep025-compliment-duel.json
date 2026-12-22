@@ -188,7 +188,7 @@
   },
   "duel": {
    "set": "fireStreet",
-   "time": "golden"
+   "time": "day"
   },
   "after": {
    "set": "nightField",
@@ -325,7 +325,7 @@
   {
    "say": "He'd won every ranch in the valley. / Kind eyes, he told Bo. Kind eyes, he told Ann. / Kind eyes, he told Bo's glass eye.",
    "at": "plaza",
-   "shot": "medium",
+   "shot": "close",
    "who": [
     "dusty"
    ],
@@ -394,7 +394,14 @@
     "dusty"
    ],
    "face": "hollowShock",
-   "others": "smug"
+   "others": "smug",
+   "events": [
+    {
+     "word": "pink",
+     "who": "grandma",
+     "label": "STILL PINK"
+    }
+   ]
   },
   {
    "say": "The handsome guard tried next. / He blushed at his own line.",
@@ -429,8 +436,11 @@
   {
    "say": "By noon, Dusty had won the bakery, the well, and the mayor's hat.",
    "at": "street",
-   "shot": "wide",
-   "who": [],
+   "shot": "medium",
+   "who": [
+    "dusty"
+   ],
+   "face": "smug",
    "crowd": "worried",
    "events": [
     {
@@ -463,8 +473,13 @@
   {
    "say": "We met in the middle of the street.",
    "at": "duel",
-   "shot": "wide",
-   "who": [],
+   "shot": "group",
+   "who": [
+    "me",
+    "dusty"
+   ],
+   "face": "grittedAngry",
+   "others": "smug",
    "crowd": "stunned",
    "sound": "riser"
   },
@@ -623,13 +638,17 @@
   {
    "say": "Dusty gave every ranch back. / He cried a little. Nobody said anything.",
    "at": "duel",
-   "shot": "group",
+   "shot": "close",
    "who": [
-    "dusty",
-    "mom"
+    "dusty"
    ],
    "face": "worried",
-   "others": "dotSmile"
+   "events": [
+    {
+     "word": "cried",
+     "label": "TEARS"
+    }
+   ]
   },
   {
    "say": "Now he works on ours. / He says I'm a great boss.",
