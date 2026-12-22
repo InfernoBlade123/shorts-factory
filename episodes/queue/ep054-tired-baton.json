@@ -1,0 +1,561 @@
+{
+ "id": "ep054-tired-baton",
+ "title": "The Baton Passes Your Tiredness 🏃",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Corin",
+  "Delphine",
+  "Oswin"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#3fbf7a",
+     "strip": "#f4f2ee",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#3fbf7a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "delphine": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8dcc0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#3fbf7a",
+     "strip": "#f4f2ee",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#3fbf7a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "oswin": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#7a6ac8"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c86a2a",
+     "color2": "#3a2a1c"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "coach": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "track": {
+   "set": "nightField",
+   "time": "day"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "rain": {
+   "set": "nightField",
+   "time": "rain"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Delphine grabbed the baton, and her knees folded like a deck chair.",
+   "at": "track",
+   "shot": "medium",
+   "who": [
+    "delphine"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "folded",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Ninety-nine runners had just handed her their tiredness.",
+   "at": "track",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "ninety-nine",
+     "label": "99 TIRED"
+    }
+   ]
+  },
+  {
+   "say": "In our town relay, the baton carries tiredness. / Take it, and you get every runner's tired, all at once.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "So the first runners finish fresh, and the last one gets wrecked.",
+   "at": "town",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Whoever holds the baton when the finish bell rings keeps all of it. / One night's sleep for every runner.",
+   "at": "track",
+   "shot": "medium",
+   "who": [
+    "coach"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "bell",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "Last year's anchor slept through spring.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Nobody wants to be the anchor. / This year we drew straws. Delphine lost.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "delphine"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I'm runner fifty. / I handed it on at the river and felt amazing.",
+   "at": "track",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "I bought a lemonade and did a little dance. / Being runner fifty is the best day of the year.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "On my lap, I passed Oswin, the town napper.",
+   "at": "track",
+   "shot": "medium",
+   "who": [
+    "oswin"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "He naps by the finish line every year, with one hand out, in case anyone hands him a snack.",
+   "at": "track",
+   "shot": "close",
+   "who": [
+    "oswin"
+   ],
+   "face": "dotSmile",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "He told me once nobody ever lets him have a long nap. / Somebody always needs him for something.",
+   "at": "track",
+   "shot": "close",
+   "who": [
+    "oswin"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Delphine was the anchor. Two laps to go.",
+   "at": "track",
+   "shot": "close",
+   "who": [
+    "delphine"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "By dusk, she was crawling.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "delphine"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "She would crawl a few feet, nap, then crawl again.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "delphine"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "The coach couldn't help. / Touch that baton, and it's all yours.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "coach"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "The fresh runners were all home already. / Bouncing off walls. Completely useless.",
+   "at": "town",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Then it started to rain.",
+   "at": "rain",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "rain",
+     "sound": "thunder"
+    }
+   ]
+  },
+  {
+   "say": "If she held it at the bell, she'd sleep a hundred nights. / Her exams were in three weeks.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "delphine"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "So I ran out onto the track and took it.",
+   "at": "rain",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "whip": true,
+   "events": [
+    {
+     "word": "took",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "A hundred nights of tired hit me all at once.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "hundred",
+     "label": "100 NIGHTS"
+    }
+   ]
+  },
+  {
+   "say": "My legs turned into wet rope.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Every runner in town was in my bones at once. / I felt like a long Tuesday afternoon.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Ten steps. / I fell over.",
+   "at": "rain",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "fell",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I crawled. / The coach lifted the bell hammer.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "coach"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ],
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Then I saw Oswin. / Asleep. Hand out.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "oswin"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I slid the baton into his hand.",
+   "at": "rain",
+   "shot": "group",
+   "who": [
+    "me",
+    "oswin"
+   ],
+   "face": "grittedAngry",
+   "others": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "slid",
+     "gesture": "reachForward"
+    }
+   ]
+  },
+  {
+   "say": "His fingers closed around it. / Like they do for any snack.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "oswin"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "The bell rang.",
+   "at": "rain",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "rang",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "Oswin didn't even twitch.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "oswin"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "He just smiled, rolled over, and hugged the baton like a teddy bear.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "oswin"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "He slept a hundred nights. / We took turns turning him over, like a pancake.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Delphine passed every exam. / We lost the race. By a lot.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "delphine",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "laugh"
+  },
+  {
+   "say": "Oswin woke up last week, in a fantastic mood.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "oswin"
+   ],
+   "face": "bigHappy",
+   "gesture": "armsUp"
+  },
+  {
+   "say": "He calls it his personal best.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "oswin"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "best",
+     "sound": "ding"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#race",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "The Baton Passes Your Tiredness 🏃 #shorts",
+  "description": "In our town relay, the baton carries tiredness. Whoever holds it at the finish bell sleeps one night for every runner. Our anchor just collapsed with two laps to go."
+ }
+}

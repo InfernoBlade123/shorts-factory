@@ -1,0 +1,590 @@
+{
+ "id": "ep053-weather-jars",
+ "title": "Bought Weather Follows You Home ☁️",
+ "voice": "af_bella",
+ "music": "chill",
+ "names": [
+  "Mabel",
+  "Barnaby"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#6a3a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#7ad0e0",
+     "trim": "#2a4a8a"
+    },
+    "sleeves": {
+     "color": "#7ad0e0"
+    },
+    "legs": {
+     "color": "#2a4a8a",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "gardener": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a3a",
+     "color2": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "kid": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#e8c040",
+     "color2": "#c8282c",
+     "bands": 4
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "market": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "rain": {
+   "set": "fireStreet",
+   "time": "rain"
+  },
+  "night": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, weather comes in jars.",
+   "at": "market",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "jars",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Buy one, even for a button, and that weather follows you everywhere. / Until you sell it on, and shake hands.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Free weather doesn't stick. / A free spoonful is a drizzle one person wide, for one minute.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "On hot days, we hand out free samples. / People queue up to get rained on.",
+   "at": "market",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "My mom runs our weather stall. / I run the sample spoon.",
+   "at": "market",
+   "shot": "group",
+   "who": [
+    "me",
+    "mom"
+   ],
+   "face": "smug",
+   "others": "dotSmile",
+   "events": [
+    {
+     "word": "spoon",
+     "gesture": "presentPlate"
+    }
+   ]
+  },
+  {
+   "say": "Mostly we sell to farmers, gardeners and one man who likes a little fog when he reads.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Thunder is extra. Snow is seasonal.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "The big storm jar sits on our top shelf. / About a hundred spoonfuls. Nobody ever buys it.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Mayor Barnaby has a lawn. / He loves that lawn more than most people.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "At dusk, he bought the storm jar. Half price.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "bought",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "He opened it. / The storm came out and followed him home.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "storm",
+     "shake": "rumble",
+     "sound": "thunder"
+    }
+   ]
+  },
+  {
+   "say": "It was supposed to stay on the lawn. / Nobody reads the lid.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "It covered the whole street. / Because the mayor does not stand still.",
+   "at": "rain",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "He walked to the town hall. The storm walked with him. / Everyone under it got soaked.",
+   "at": "rain",
+   "shot": "walk",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Shops flooded. A wedding moved indoors. / A cat floated past, looking furious.",
+   "at": "rain",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "He tried to sell it on. / Nobody wants a whole storm.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "scream",
+   "talk": true,
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Not even us. We have a sign about returns.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "But I still had the sample spoon.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "spoon",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I bought the storm off him. For one button. / We shook on it.",
+   "at": "rain",
+   "shot": "group",
+   "who": [
+    "me",
+    "mayor"
+   ],
+   "face": "grittedAngry",
+   "others": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "shook",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Now it followed me.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain",
+    "cloud"
+   ]
+  },
+  {
+   "say": "My hands went blue. My shoes filled up like buckets.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I climbed a stack of crates and started scooping.",
+   "at": "rain",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "gesture": "castUpBoth"
+  },
+  {
+   "say": "A gardener bought a spoonful for a turnip. Handshake.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "gardener"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "handshake",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "A kid bought one for a marble. / He calls it his bath.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "kid"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "The fire brigade bought ten, for practice.",
+   "at": "rain",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "A man with a sunburn bought three, and cried a little.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Two farmers had a bidding war over the thunder.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "gardener"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Scoop. Sell. Shake hands. / The storm got smaller every time.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "smaller",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "By midnight, it was ninety-nine little clouds, floating home behind ninety-nine people.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "One spoonful was left.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "Barnaby had been dry all night. / He looked strangely lonely.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Barnaby bought it back, for his lawn. / We shook on it.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "smug"
+  },
+  {
+   "say": "One lawn-sized cloud for one lawn.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Except bought weather follows the buyer. / Not the lawn.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "His lawn is dead.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried",
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "His hat has grown grass.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "grass",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#weather",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Bought Weather Follows You Home ☁️ #shorts",
+  "description": "In this world, weather comes in jars. Buy one, and it follows you until you sell it on. Our mayor just bought the big storm. For his lawn."
+ }
+}

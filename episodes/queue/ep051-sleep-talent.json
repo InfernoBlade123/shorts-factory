@@ -1,0 +1,546 @@
+{
+ "id": "ep051-sleep-talent",
+ "title": "Winners Take The Loser's Talent 🏆",
+ "voice": "af_heart",
+ "music": "sad",
+ "names": [
+  "Linnet",
+  "Rufus",
+  "Edda"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#7a6ac8",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#7a6ac8"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "rufus": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#e8c040",
+     "strip": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#e8c040",
+     "cuff": "#c8282c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "edda": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bun",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#8a6a3a",
+     "color2": "#3a2a1c"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "river": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "plazadusk": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "rain": {
+   "set": "tabletPlaza",
+   "time": "rain"
+  },
+  "riverrain": {
+   "set": "waterStreet",
+   "time": "rain"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  },
+  "night": {
+   "set": "nightField",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, if you beat someone at their own talent, you take it.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "take",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "They don't get it back until they beat you at it. / And a champion can never turn down a challenge.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "So people are very careful who they play cards with.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My uncle lost his singing voice at a karaoke night. / He mimes at weddings now.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Rufus is our champion.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "rufus"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "champion",
+     "label": "CHAMPION",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He has won juggling, whistling, chess and the mayor's handwriting.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "smug",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "The mayor now signs every law with an X.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Last spring, Rufus beat Edda at stonework. / Edda built our river wall. Now she can't stack two bricks.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "edda"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "My talent is falling asleep. / Anywhere. Instantly. Standing up, mid-sentence.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "I've slept through a fire drill, a thunderstorm and most of my own birthday.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Nobody has ever challenged me for it. / Rufus says it isn't a talent. It's a condition.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "laugh",
+   "talk": true
+  },
+  {
+   "say": "At dusk, the river rose.",
+   "at": "river",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "rose",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "The wall started to crack.",
+   "at": "river",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "crack",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Edda put her hands on the stones. / Nothing. She didn't know where a single one went.",
+   "at": "river",
+   "shot": "close",
+   "who": [
+    "edda"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Rufus knew. / Rufus was in the square, taking a bow.",
+   "at": "plazadusk",
+   "shot": "medium",
+   "who": [
+    "rufus"
+   ],
+   "face": "smug",
+   "crowd": "worried"
+  },
+  {
+   "say": "People challenged him, to win their skills back and fix the wall. / They lost. He collected two more talents.",
+   "at": "plazadusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic"
+  },
+  {
+   "say": "He said he'd fix the wall after his encore.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "His encore was juggling bricks. / From the wall.",
+   "at": "plazadusk",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "bigHappy",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "The water was already over the first step.",
+   "at": "riverrain",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "rain"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "So I challenged him. / First one to fall asleep wins.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true,
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "challenged",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He laughed. / But a champion can't say no.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "laugh",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "We lay down on two benches in the rain.",
+   "at": "rain",
+   "shot": "group",
+   "who": [
+    "me",
+    "rufus"
+   ],
+   "face": "blank",
+   "others": "smug",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Then I did the hardest thing I have ever done. / I stayed awake.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I pinched my arm. I hummed. I thought about taxes.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "My eyelids weighed about a hundred pounds each. / I had never once tried to stay awake before.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Rufus pretended to snore. / Then, slowly, he really did.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "He won. / He took my talent.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "took",
+     "label": "+ SLEEP",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And a champion who falls asleep anywhere, instantly, can't win anything.",
+   "at": "rain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Edda shook him by the shoulder and challenged him to stonework. / He was snoring. She won.",
+   "at": "rain",
+   "shot": "group",
+   "who": [
+    "edda",
+    "rufus"
+   ],
+   "face": "bigHappy",
+   "others": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "won",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "She had the wall stacked before the water reached the square.",
+   "at": "riverrain",
+   "shot": "medium",
+   "who": [
+    "edda"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "By sunrise, the whole town had won back everything he took. / Even the mayor's handwriting.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Rufus kept exactly one talent. / Mine.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "rufus"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "To win it back, I'd have to fall asleep faster than him.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "It's been a year.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Last night, I counted the stars. / All of them.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "sound": "clock_tick"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#talent",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Winners Take The Loser's Talent 🏆 #shorts",
+  "description": "In this world, if you beat someone at their own talent, you take it. Our champion has taken almost everyone's. My talent is falling asleep. Nobody ever wanted it."
+ }
+}

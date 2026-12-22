@@ -1,0 +1,509 @@
+{
+ "id": "ep052-lighthouse-list",
+ "title": "The Lighthouse Keeps What It Sees 🌊",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Soren",
+  "Agatha",
+  "Bartle"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#2a4a8a",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#3a2a1c"
+    }
+   }
+  },
+  "agatha": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "bartle": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#a8b4c0"
+    },
+    "sleeves": {
+     "color": "#a8b4c0"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "hill": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "town": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "hilldusk": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "hillrain": {
+   "set": "nightField",
+   "time": "rain"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "I was running uphill in the dark, carrying a stack of tin trays.",
+   "at": "hill",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "trays",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Behind me, our lighthouse was stuck. / Pointing out to sea.",
+   "at": "hill",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "riser"
+  },
+  {
+   "say": "In my town, anything the lighthouse misses at night is gone by sunrise.",
+   "at": "town",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "gone",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Not broken. Gone. / And everyone forgets it was ever there.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "One touch of the beam keeps a thing safe till morning. / So the lamp turns all night, and sweeps every roof.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "agatha"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Nobody hangs laundry in a shadow. / People have lost whole sweaters and never missed them.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Kids sleep with their feet near the window. Just in case.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Our keeper, Agatha, hasn't had a full night's sleep in thirty years.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "agatha"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My neighbor Bartle makes tin trays. / He polishes them on his porch every evening.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "bartle"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Every night, the beam bounces off his trays and straight into my bedroom window.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "bounces",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I've complained eleven times. / He told me to buy curtains.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "bartle",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "angryFrown",
+   "talk": true
+  },
+  {
+   "say": "Last week, at dusk, a gear snapped inside the lamp.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "agatha"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "snapped",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The light jammed, pointing at the water.",
+   "at": "hilldusk",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "People can walk into a beam. / Houses can't.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Everyone ran up the hill and crowded into the light.",
+   "at": "hill",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic"
+  },
+  {
+   "say": "Agatha stood at the lamp, holding the broken gear in both hands.",
+   "at": "hill",
+   "shot": "close",
+   "who": [
+    "agatha"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The strongest men tried to push the lamp around. / It didn't move an inch.",
+   "at": "hill",
+   "shot": "medium",
+   "who": [
+    "bartle"
+   ],
+   "face": "grittedAngry",
+   "crowd": "worried"
+  },
+  {
+   "say": "Then the rain started.",
+   "at": "hillrain",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "rain",
+     "sound": "thunder"
+    }
+   ]
+  },
+  {
+   "say": "And I thought about Bartle's trays.",
+   "at": "hillrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "trays",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Bounced light still counts. / It's been ruining my sleep for years.",
+   "at": "hillrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Before I left the beam, I wrote down every house on our street and stuffed the list in my shirt.",
+   "at": "hillrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Then I ran down for the trays.",
+   "at": "hillrain",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "One tray in the beam. / It threw a spot of light down onto the town.",
+   "at": "hillrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "spot",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Then another tray. Then a pot lid, a hand mirror and a soup ladle.",
+   "at": "hillrain",
+   "shot": "medium",
+   "who": [
+    "bartle"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Neighbors held each one, in a long, shaking chain down the hill.",
+   "at": "hillrain",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Bartle held the first tray himself. / He didn't say one word about curtains.",
+   "at": "hillrain",
+   "shot": "close",
+   "who": [
+    "bartle"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I turned the last tray by hand. / House by house. Roof by roof.",
+   "at": "hillrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "My arms were burning. The sky was going grey.",
+   "at": "hillrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ],
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I lit the last roof as the sun came up.",
+   "at": "after",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "sun",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Seven houses on our street made it.",
+   "at": "after",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none"
+  },
+  {
+   "say": "Between number six and number eight, there's a wide, empty lot. / Grass. Nothing else.",
+   "at": "after",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none"
+  },
+  {
+   "say": "Nobody remembers anything ever being there. / I don't either.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "But my list has eight lines.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat",
+   "events": [
+    {
+     "word": "eight",
+     "label": "8 LINES"
+    }
+   ]
+  },
+  {
+   "say": "Next to number seven, in my own handwriting, it says, / Do hers first.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "first",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#lighthouse",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "The Lighthouse Keeps What It Sees 🌊 #shorts",
+  "description": "In my town, anything the lighthouse misses at night is gone by sunrise, and everyone forgets it was there. Last week the lamp jammed, pointing out to sea."
+ }
+}

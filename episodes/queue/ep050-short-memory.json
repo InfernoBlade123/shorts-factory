@@ -1,0 +1,600 @@
+{
+ "id": "ep050-short-memory",
+ "title": "Haircuts Take Your Memories 💇",
+ "voice": "af_bella",
+ "music": "funny",
+ "names": [
+  "Tilly",
+  "Honora",
+  "Wendell",
+  "Fennel"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a2a3a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#2a2a3a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "bride": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#f4f2ee",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "groom": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a3a5a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "fennel": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#e8dcc0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3fbf7a",
+     "color2": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "wedding": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "shop": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "shopdusk": {
+   "set": "kitchen",
+   "time": "dusk"
+  },
+  "wedrain": {
+   "set": "waterCourtyard",
+   "time": "rain"
+  },
+  "after": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  },
+  "shopafter": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Halfway through her vows, the bride squinted at the groom. / Sorry. Who are you?",
+   "at": "wedding",
+   "shot": "group",
+   "who": [
+    "bride",
+    "groom"
+   ],
+   "face": "hollowShock",
+   "others": "bigHappy",
+   "talk": true,
+   "events": [
+    {
+     "word": "who",
+     "label": "????",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "That one's my fault.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "This morning, I cut six inches off her hair.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "six",
+     "label": "6 INCHES",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Where I live, a haircut takes your newest memories. / One inch for every month.",
+   "at": "shop",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Trim half an inch, and the last two weeks are gone. / People get trims after bad breakups. On purpose.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Hold the hair you lost, and the memories come back while you're touching it. / Braid it back in, and they stay for good.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I'm the barber's apprentice. / I sweep up the past for a living.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Some days I find a whole summer under the chair.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Fennel the florist buys our sweepings, a penny a bag.",
+   "at": "shop",
+   "shot": "medium",
+   "who": [
+    "fennel"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "penny",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "She ties her bouquets with hair, under the ribbon. / Nobody knows. It's cheaper than string.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "fennel"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "This morning, Honora asked for a little off the ends.",
+   "at": "shop",
+   "shot": "medium",
+   "who": [
+    "bride"
+   ],
+   "face": "dotSmile",
+   "talk": true
+  },
+  {
+   "say": "I heard a lot off. / I was nervous. It was a wedding.",
+   "at": "shop",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "She met Wendell five months ago.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "groom"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Now she was backing away from the altar.",
+   "at": "wedding",
+   "shot": "medium",
+   "who": [
+    "bride"
+   ],
+   "face": "worried",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Wendell tried retelling their whole first date. / Badly. He described the soup for a very long time.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "groom"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "He got the date of the date wrong. / Then the restaurant. Then, once, from nerves, her name.",
+   "at": "wedding",
+   "shot": "close",
+   "who": [
+    "groom"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Her mother whispered, he's a lovely boy. / Honora whispered back, he's a stranger.",
+   "at": "wedding",
+   "shot": "group",
+   "who": [
+    "mom",
+    "bride"
+   ],
+   "face": "worried",
+   "others": "hollowShock",
+   "talk": true
+  },
+  {
+   "say": "I ran back to the shop for her hair.",
+   "at": "street",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "The floor was swept. The bin was empty.",
+   "at": "shopdusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "empty",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Fennel had already been.",
+   "at": "shopdusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "By the time I got back, it was pouring.",
+   "at": "wedrain",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Honora had decided something. / Whoever these people were, somebody should still get the flowers.",
+   "at": "wedrain",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "She lifted the bouquet to throw it.",
+   "at": "wedrain",
+   "shot": "medium",
+   "who": [
+    "bride"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "throw",
+     "gesture": "armsUp"
+    }
+   ]
+  },
+  {
+   "say": "Under the wet ribbon, something dark and curly was poking out.",
+   "at": "wedrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "curly",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Her hair.",
+   "at": "wedrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I tackled the bouquet. / Also two aunts, the florist and a flower arch.",
+   "at": "wedrain",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "tackled",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I ripped off the ribbon and pushed the hair into her hand.",
+   "at": "wedrain",
+   "shot": "group",
+   "who": [
+    "me",
+    "bride"
+   ],
+   "face": "grittedAngry",
+   "others": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "pushed",
+     "gesture": "reachForward"
+    }
+   ]
+  },
+  {
+   "say": "She held it. / She looked at Wendell.",
+   "at": "wedrain",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Wendell, she said. / Then she cried so hard her veil slid off.",
+   "at": "wedrain",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "worried",
+   "talk": true,
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "veil",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I braided it back in, right there in the rain, with very wet fingers.",
+   "at": "wedrain",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "It held.",
+   "at": "wedrain",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "held",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "They finished the vows. / This time, she knew all of his names. Even the middle one he hates.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "bride",
+    "groom"
+   ],
+   "face": "bigHappy",
+   "others": "laugh",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Fennel is banned from our bin forever. / She says hair is hair.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "fennel"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Honora tips me every month now. / She has never let me near her with scissors again.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "bride"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Last week, Wendell came in for a trim.",
+   "at": "shopafter",
+   "shot": "medium",
+   "who": [
+    "groom"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Just half an inch. / The week he met her mother.",
+   "at": "shopafter",
+   "shot": "close",
+   "who": [
+    "groom"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "mother",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#wedding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Haircuts Take Your Memories 💇 #shorts",
+  "description": "Where I live, a haircut takes your newest memories, one inch for every month. This morning I cut six inches off a bride. She met the groom five months ago."
+ }
+}
