@@ -561,11 +561,13 @@
   {
    "say": "I got so careful, I dropped the cereal instead. / Dad ran out for cereal.",
    "at": "home",
-   "shot": "medium",
+   "shot": "group",
    "who": [
-    "me"
+    "me",
+    "dad"
    ],
    "face": "scream",
+   "others": "nervous",
    "events": [
     {
      "word": "cereal",

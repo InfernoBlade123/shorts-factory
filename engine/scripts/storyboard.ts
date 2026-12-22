@@ -59,5 +59,5 @@ const md = [
 ].join("\n");
 fs.writeFileSync(path.join(dir, "beats.md"), md);
 fs.writeFileSync(path.join(dir, "board_labels.json"), JSON.stringify(labels, null, 1));
-fs.writeFileSync(path.join(dir, "storyboard.json"), JSON.stringify({ shots: { ...fin.shots, shots: boardShots }, captions: boardCaps }));
+fs.writeFileSync(path.join(dir, "storyboard.json"), JSON.stringify({ shots: { ...fin.shots, shots: boardShots }, captions: boardCaps, captionStyle: fin.captionStyle }));
 console.log(`${shots.length} storyboard frames -> ${path.join(dir, "storyboard.json")}; beat table -> ${path.join(dir, "beats.md")}`);

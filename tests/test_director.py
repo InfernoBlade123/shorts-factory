@@ -160,3 +160,22 @@ def test_the_field_in_rain_is_a_storm_and_in_golden_light_is_golden():
     assert look_for("nightField", "rain")[0] == "RAIN_OVERCAST"
     assert look_for("nightField", "golden")[1] is GOLDEN
     assert look_for("nightField", "night")[0] == "NIGHT_EMBER"
+
+
+def test_a_label_for_someone_else_turns_a_tight_shot_to_them(episode):
+    # the shot that lands on a label's word must show the person the label belongs to
+    import copy
+    from pipeline.director import direct
+    from pipeline.paths import SFX
+    ep = copy.deepcopy(episode)
+    beat = next(b for b in ep["beats"] if len(b.get("who", [])) >= 2)
+    beat["shot"] = "close"
+    other = beat["who"][1]
+    word = beat["say"].split()[1].strip(".,!?")
+    beat["events"] = [{"word": word, "who": other, "label": "Day 9"}]
+    _, words = story_for(episode)
+    story = direct(ep, words, str(SFX), "audio/x.wav")
+    ranges, _ = beat_ranges(ep)
+    b0 = ranges[ep["beats"].index(beat)][0]
+    shot = max((s for s in story["shots"] if s["cue"] <= b0 + 1), key=lambda s: s["cue"])
+    assert any(v["type"] == "label" and v["text"] == "Day 9" for v in shot.get("vfx", []))

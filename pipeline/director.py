@@ -409,6 +409,11 @@ class Director:
                     sound = "hit"
             shake = None
             shot_events = [(wi, ev) for wi, ev in events if c <= wi < e]
+            if kind in ("close", "xclose", "low") and len(who) > 1:
+                # a tight shot that lands on a label's word frames the person the label belongs to
+                owner = next((ev["who"] for _, ev in shot_events if ev.get("label") and ev.get("who") in who), None)
+                if owner is not None:
+                    focus = who.index(owner)
             for wi, ev in shot_events:
                 if ev.get("shake"):
                     shake = (shake or []) + SHAKE_FN[ev["shake"]](self.fr(wi) - self.fr(c))
