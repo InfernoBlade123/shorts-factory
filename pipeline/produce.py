@@ -10,7 +10,6 @@ import hashlib
 import json
 import subprocess
 import sys
-from datetime import datetime
 from pathlib import Path
 
 from .make_episode import make
@@ -23,24 +22,24 @@ def episode_stamp(path: Path) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()[:12]
 
 
-def _when(stamp: str) -> datetime:
-    return datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+# Videos uploaded before stamps existed were made by the run that checked out this commit (or earlier).
+UNSTAMPED_FROM = "4b8ebeff354421f4101d4e20acb521c37dd554a9"
 
 
-def needs_render(ep_id: str, stamp: str, assets: dict, last_commit: str) -> bool:
+def needs_render(ep_id: str, stamp: str, assets: dict, changed_since_unstamped: bool) -> bool:
     """no video yet, or the video was made from another version of the episode"""
     a = assets.get(ep_id)
     if a is None:
         return True
     if a.get("label"):
         return a["label"] != stamp
-    # videos from before stamps: redo it if the episode was committed after the upload
-    return bool(last_commit) and _when(last_commit) > _when(a["updatedAt"])
+    return changed_since_unstamped
 
 
-def _last_commit(path: Path) -> str:
-    res = subprocess.run(["git", "log", "-1", "--format=%cI", "--", str(path)], capture_output=True, text=True)
-    return res.stdout.strip() if res.returncode == 0 else ""
+def _changed_since(commit: str, path: Path) -> bool:
+    """the episode file differs from (or did not exist at) that commit; no history to compare: keep the video"""
+    res = subprocess.run(["git", "diff", "--quiet", commit, "--", str(path)], capture_output=True)
+    return res.returncode == 1
 
 
 def main(argv: list[str]) -> int:
@@ -57,7 +56,8 @@ def main(argv: list[str]) -> int:
     else:
         assets = media_host.rendered_assets()
         todo = [e for e in queued
-                if needs_render(e, episode_stamp(QUEUE / f"{e}.json"), assets, _last_commit(QUEUE / f"{e}.json"))]
+                if needs_render(e, episode_stamp(QUEUE / f"{e}.json"), assets,
+                             _changed_since(UNSTAMPED_FROM, QUEUE / f"{e}.json"))]
     if plan:  # one render job per episode; make the release now so parallel uploads don't race
         if todo:
             media_host.ensure_release(media_host.RENDERS_TAG, media_host._repo(), media_host.RENDERS_NOTES)
