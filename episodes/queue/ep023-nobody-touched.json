@@ -207,6 +207,10 @@
   "after": {
    "set": "tabletPlaza",
    "time": "golden"
+  },
+  "cell": {
+   "set": "fireCourtyard",
+   "time": "night"
   }
  },
  "beats": [
@@ -599,7 +603,7 @@
   },
   {
    "say": "Now the mayor eats with bare hands, in a cell. / His spoon tells on him if he plays with it.",
-   "at": "after",
+   "at": "cell",
    "shot": "medium",
    "who": [
     "mayor"
