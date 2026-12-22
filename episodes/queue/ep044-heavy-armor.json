@@ -1,0 +1,615 @@
+{
+ "id": "ep044-heavy-armor",
+ "title": "Secrets Make Armor Heavy 🛡️",
+ "voice": "af_bella",
+ "music": "chill",
+ "names": [
+  "Ines",
+  "Gideon"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a8e96",
+     "trim": "#d8dce2"
+    },
+    "sleeves": {
+     "color": "#8a8e96"
+    },
+    "legs": {
+     "color": "#5a5e66",
+     "shoes": "#3a3a3a"
+    }
+   }
+  },
+  "gideon": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a8e96",
+     "trim": "#d8dce2"
+    },
+    "sleeves": {
+     "color": "#8a8e96"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "squire": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "tufts",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#3a6a8a",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "herald": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "arena": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "final": {
+   "set": "waterCourtyard",
+   "time": "dusk"
+  },
+  "homenight": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  },
+  "town": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Halfway through the final, my armor put me on my face.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "face",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "In this world, armor gets heavier for every secret you keep.",
+   "at": "arena",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "secret",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Little secret, little stone. Big ones keep growing. / That's why knights overshare at breakfast.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "gideon"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "I ate your pudding. I hate your poem. / Pass the salt.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "gideon"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "The herald shouts the rule before every match. / Last knight standing at sunset wins.",
+   "at": "arena",
+   "shot": "close",
+   "who": [
+    "herald"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "My dad sold his bakery to buy my armor. / He says it was nothing. / It was the whole bakery.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "worried"
+  },
+  {
+   "say": "He works at the mill now. / He still smells like bread. Nobody knows how.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "At night he polishes my armor. / With the cloth he used for his ovens.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Then something strange started. / The more I win, the heavier my armor gets.",
+   "at": "arena",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "heavier",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Round one, I could jump in it. / Round four, I walked like a wardrobe.",
+   "at": "arena",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "four",
+     "label": "ROUND 4"
+    }
+   ]
+  },
+  {
+   "say": "I didn't think I had secrets. / Not big ones.",
+   "at": "arena",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Sir Gideon is the best knight in the land. / He confesses everything. Instantly. Loudly.",
+   "at": "arena",
+   "shot": "medium",
+   "who": [
+    "gideon"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "Today he announced he's scared of soup. / His armor weighs about as much as a coat.",
+   "at": "arena",
+   "shot": "close",
+   "who": [
+    "gideon"
+   ],
+   "face": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "And somehow, I made the final. / Against Gideon.",
+   "at": "final",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "cheer",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "final",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Dad was in the front row, in his old apron.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Halfway through, I went down. / And I couldn't get up.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "down",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "So I started confessing. Fast.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "talk": true
+  },
+  {
+   "say": "I cheat at cards. / A stone came off.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "cards",
+     "label": "-1 STONE",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I hate the herald's hat. / Another stone.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "hat",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The herald took it off. / He looked really hurt.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "herald"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I once cried at a soup. / Gideon nodded. Respect.",
+   "at": "final",
+   "shot": "group",
+   "who": [
+    "gideon",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "nervous"
+  },
+  {
+   "say": "I still couldn't stand.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "My squire ran in and pulled. Then five more people. / One knight. Nothing.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "squire"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "The sun was touching the wall.",
+   "at": "final",
+   "shot": "empty",
+   "who": [],
+   "crowd": "stunned",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "There was one secret left. / The heavy one.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I don't want to be a knight.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "knight",
+     "label": "THE SECRET",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "I never did. / I just liked Dad watching.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Every win made me more of a knight. / That's why it kept getting heavier.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "heavier",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And saying it out loud meant Dad sold his bakery for nothing.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The sun was going down. / I could lie there, quiet. / Or I could tell him.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Dad, I said. / I want to bake. Not fight.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "talk": true,
+   "events": [
+    {
+     "word": "bake",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The armor went as light as a shirt.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "light",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I stood up. / Then I took my helmet off, and walked out of the ring.",
+   "at": "final",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Gideon won. / He looked very confused about it.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "gideon"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "He immediately announced he was also scared of winning.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "gideon"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Dad met me at the gate. / He said he'd been hoping I'd say that for two years.",
+   "at": "final",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "worried",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "He hates swords. / He thought I loved them.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "We sold the armor and bought back the bakery.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Gideon bought my armor. / It crushed him instantly. / He's been very quiet about why.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "gideon"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "crushed",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#knights",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Secrets Make Armor Heavy 🛡️ #shorts",
+  "description": "In this world, armor gets heavier for every secret you keep. My dad sold his bakery to buy mine. And the more I win, the heavier it gets.",
+  "tiktok_caption": "Every secret you keep makes your armor heavier. Mine put me on my face halfway through the final 🛡️",
+  "instagram_caption": "Every secret you keep makes your armor heavier. 🛡️\n\nMy dad sold his bakery to buy mine. And the more I win, the heavier it gets, no matter what I confess.",
+  "pinned_comment": "What would you confess first to get a stone off your armor?"
+ }
+}

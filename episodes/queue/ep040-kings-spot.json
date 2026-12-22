@@ -1,0 +1,555 @@
+{
+ "id": "ep040-kings-spot",
+ "title": "Stay Off The King's Spot 👑",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Augie"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a6a3a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#3a6a3a"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "king": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#7a1218",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#7a1218"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "court": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "courtdusk": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "courtnight": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "dawn": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "The king ran. / He hadn't moved in forty years.",
+   "at": "court",
+   "shot": "run",
+   "who": [
+    "king"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "ran",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "In this world, whoever stands on the King's Spot rules the country. / And can't step off.",
+   "at": "court",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "off",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "It's one paving stone in the middle of the courtyard. / It looks like every other stone.",
+   "at": "court",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Step on it, and your boots stick like glue. / Until somebody else steps on. Then you're free, and they're king.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "So the king runs the country from right there. / Rain, snow, his own birthday.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "king"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He signs laws standing up. He sleeps standing up. / We built him a tiny roof.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "king"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Please step on, he says to everyone who walks past. / Nobody stops. Nobody even looks at the stone.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "king"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "I had a bag packed by the door. / The city. The school. The whole plan. / I was leaving the next morning.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Mom made me sandwiches for the trip. Nineteen of them. / One for every year, she said.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "dotSmile",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "That afternoon, Mom dropped a bag of onions in the courtyard.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "nervous",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "onions",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "One rolled toward the middle. / She chased it.",
+   "at": "court",
+   "shot": "run",
+   "who": [
+    "mom"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "She caught it. / Standing right on the Spot.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "spot",
+     "label": "THE SPOT",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The king's boots came loose. / And he ran. / He didn't even look back.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "king"
+   ],
+   "face": "bigHappy",
+   "whip": true
+  },
+  {
+   "say": "Mom was the queen now. / Her boots wouldn't move.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "queen",
+     "label": "QUEEN"
+    }
+   ]
+  },
+  {
+   "say": "The guard pulled her by both arms. / He pulled until his face went purple.",
+   "at": "court",
+   "shot": "group",
+   "who": [
+    "guard",
+    "mom"
+   ],
+   "face": "grittedAngry",
+   "others": "worried"
+  },
+  {
+   "say": "The baker brought a shovel and dug around the stone. / It goes down forever. He gave up at lunch.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I asked the crowd if anybody would swap with her. / Everybody suddenly had bad knees.",
+   "at": "courtdusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "We sent riders after the king. / He'd already sold his crown for a boat ticket.",
+   "at": "courtdusk",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "That night, I brought Mom a blanket. / She was signing a law about potholes. She looked so tired.",
+   "at": "courtnight",
+   "shot": "group",
+   "who": [
+    "me",
+    "mom"
+   ],
+   "face": "worried",
+   "others": "eyesClosedTalk"
+  },
+  {
+   "say": "Go to the city, she said. / Don't you dare step on this stone.",
+   "at": "courtnight",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "dare",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "She meant it. / And she'd never ask me.",
+   "at": "courtnight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The king asked for forty years. / Please, please, please. Nobody offered.",
+   "at": "courtnight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "offered",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So asking was no good. / It had to be somebody's idea.",
+   "at": "courtnight",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I looked at my bag. / The city. The school. The whole plan.",
+   "at": "courtnight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Then I looked at Mom, asleep standing up.",
+   "at": "courtnight",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "I didn't ask. / I just stepped on.",
+   "at": "courtnight",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "stepped",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "My boots stuck. / Hers came free.",
+   "at": "courtnight",
+   "shot": "group",
+   "who": [
+    "me",
+    "mom"
+   ],
+   "face": "hollowShock",
+   "others": "hollowShock",
+   "events": [
+    {
+     "word": "free",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "She pulled on my arm until the sun came up.",
+   "at": "dawn",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "grittedAngry",
+   "others": "deadpan"
+  },
+  {
+   "say": "Then she sat down on the stones next to me. / And stayed.",
+   "at": "dawn",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I'm the king now. / Anybody can free me. All they have to do is step on.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "king",
+     "label": "KING"
+    }
+   ]
+  },
+  {
+   "say": "I won't let them. / I know exactly what it costs.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The city can wait. / It's a city. It's not going anywhere.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Mom brings dinner every night. / We eat it standing up.",
+   "at": "dawn",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "laugh"
+  },
+  {
+   "say": "I'm still eating the trip sandwiches.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My first law as king was very simple. / No onions in the courtyard.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "onions",
+     "label": "NO ONIONS",
+     "sound": "hit"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#kingdom",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Stay Off The King's Spot 👑 #shorts",
+  "description": "In this world, whoever stands on the King's Spot rules the country, and can't step off. Our king hadn't moved in forty years. Then my mom chased an onion.",
+  "tiktok_caption": "Whoever stands on this one stone rules the country, and can't step off. Then my mom chased an onion 👑",
+  "instagram_caption": "Step on this stone and you're king. You can't step off. 👑\n\nOur king hadn't moved in forty years. I was leaving for the city in the morning. Then my mom chased an onion across the courtyard.",
+  "pinned_comment": "Someone you love is stuck on the Spot. Do you swap with them? Be honest."
+ }
+}

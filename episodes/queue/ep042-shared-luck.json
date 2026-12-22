@@ -1,0 +1,586 @@
+{
+ "id": "ep042-shared-luck",
+ "title": "Siblings Share One Luck 🍀",
+ "voice": "am_fenrir",
+ "music": "sad",
+ "names": [
+  "Cal",
+  "Orla"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a6a4a",
+     "strip": "#f4f2ee",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a6a4a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "orla": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c86a2a"
+    },
+    "sleeves": {
+     "color": "#c86a2a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "captain": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "homenight": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "trials": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, a brother and a sister share one hundred luck.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "luck",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "It floats over your head, like a score.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "score",
+     "label": "88"
+    }
+   ]
+  },
+  {
+   "say": "I have eighty-eight. / My sister Orla has twelve.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "orla"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "twelve",
+     "label": "12"
+    }
+   ]
+  },
+  {
+   "say": "I find coins in the street. / She finds puddles. Usually face first.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "orla"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "puddles",
+     "sound": "splash",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Mom explained it with a cookie once. / Really cheer for your sibling, and your luck drifts over to them. / Fake it, and nothing moves. Luck can tell.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "presentPlate",
+   "sound": "hit"
+  },
+  {
+   "say": "I got the bigger half of the cookie. Obviously.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "So I figured I was just born lucky. / I told everyone. Constantly.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "armsUp"
+  },
+  {
+   "say": "But here's the weird part. / Every time I enter a contest, Orla's number drops right before it starts. / Jealousy, probably.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "orla"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "drops",
+     "label": "5",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I won the spelling bee four years running. / She sprained her ankle at all four.",
+   "at": "trials",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Orla wants one thing. The city guard. / She's wanted it since she could stand.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "orla"
+   ],
+   "face": "dotSmile",
+   "gesture": "pointUp"
+  },
+  {
+   "say": "She practises with a broom in the yard every night. / She's terrible. She doesn't care.",
+   "at": "homenight",
+   "shot": "medium",
+   "who": [
+    "orla"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castForward"
+  },
+  {
+   "say": "This spring, the guard captain came to town. / One place in the city guard. One day of trials.",
+   "at": "trials",
+   "shot": "medium",
+   "who": [
+    "captain"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "sound": "riser",
+   "crowd": "calm"
+  },
+  {
+   "say": "Orla went first.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "orla"
+   ],
+   "face": "nervous",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Her boot strap snapped on the first lap.",
+   "at": "trials",
+   "shot": "medium",
+   "who": [
+    "orla"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "snapped",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "On the wall climb, the wall had just been painted.",
+   "at": "trials",
+   "shot": "medium",
+   "who": [
+    "orla"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "painted",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "At archery, her target fell over before she shot.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "orla"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "fell",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Twelve luck. / It shows.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I cheered as loud as I could. / Nothing moved.",
+   "at": "trials",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "armsUp",
+   "crowd": "calm"
+  },
+  {
+   "say": "I was cheering so I'd look like a good brother. / Luck can tell.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "At lunch, Mom sat down next to me. / You know she does that every time, right?",
+   "at": "trials",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "worried",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Every contest. Every spelling bee. / Orla stands at the back and cheers for you until her voice goes.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Every single time. / For years.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "years",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Once she lost her voice for a week. / I lost a sock, a bet and a tooth.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I wasn't born lucky. / My luck was hers.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "And if she passed, she'd move to the city. / Far away. For good.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "All I had to do was nothing. / Fake one cheer, and keep her.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The last trial was the long run. / Winner gets the place.",
+   "at": "trials",
+   "shot": "run",
+   "who": [
+    "orla"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I didn't want her to go.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I cheered anyway. / And this time, I meant every word.",
+   "at": "trials",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "talk": true,
+   "gesture": "armsUp",
+   "events": [
+    {
+     "word": "meant",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "My number started falling. / Seventy. Thirty. Zero.",
+   "at": "trials",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "thirty",
+     "label": "30"
+    }
+   ]
+  },
+  {
+   "say": "Hers climbed. / Thirty. Seventy. One hundred.",
+   "at": "trials",
+   "shot": "run",
+   "who": [
+    "orla"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "hundred",
+     "label": "100",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "She crossed the line first. By a mile.",
+   "at": "trials",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "I had zero. / I tripped on a flat road walking home. Worth it.",
+   "at": "dusk",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "zero",
+     "label": "0"
+    }
+   ]
+  },
+  {
+   "say": "She left for the city in the autumn.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "orla"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "At the gate, I said good luck. / She said, careful. You'll go broke.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "orla",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "Now my toast lands butter side down. Every time.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "But every night, around nine, my number climbs. / One. Two. Three.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "three",
+     "label": "3"
+    }
+   ]
+  },
+  {
+   "say": "She's still up. / Still cheering.",
+   "at": "homenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#siblings",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Siblings Share One Luck 🍀 #shorts",
+  "description": "In this world, a brother and a sister share one hundred luck. I have eighty-eight. My sister has twelve. I always figured I was just born lucky.",
+  "tiktok_caption": "My sister and I share one hundred luck. I got 88. She got 12. I thought I was just born lucky 🍀",
+  "instagram_caption": "We share 100 luck. I got 88. My sister got 12. 🍀\n\nI find coins in the street. She finds puddles. And every time I enter a contest, her number drops right before it starts.",
+  "pinned_comment": "You and your sibling share 100 luck. What's the split, and who's hogging it?"
+ }
+}

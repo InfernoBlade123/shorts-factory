@@ -1,0 +1,599 @@
+{
+ "id": "ep041-sung-mail",
+ "title": "The Mail Gets Sung Aloud 📬",
+ "voice": "af_bella",
+ "music": "funny",
+ "names": [
+  "Hazel",
+  "Ambrose"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "postmaster": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "post": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "early": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Your rash cream has shipped, I sang. / To the mayor. On his doorstep. In a minor key.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "cream",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "In this world, every letter has to be sung on the doorstep. / Full volume.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "volume",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Bills come as lullabies. / Breakups get a key change.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Hazel, said the postmaster on my first day, only the carrier sings it. / Every word. / Skip one, and it comes back the next day with an extra verse.",
+   "at": "post",
+   "shot": "close",
+   "who": [
+    "postmaster"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Mr. Ambrose skipped one word in a tax letter. / It's forty minutes long now.",
+   "at": "post",
+   "shot": "medium",
+   "who": [
+    "postmaster"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My route is the whole north side. / I have the loudest voice in the post office and zero shame.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "armsUp"
+  },
+  {
+   "say": "In the back of the sorting room, there's a fat envelope with a note on it. / Do not deliver for five years.",
+   "at": "post",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "five",
+     "label": "5 YEARS"
+    }
+   ]
+  },
+  {
+   "say": "The handwriting looked weirdly familiar.",
+   "at": "post",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Mom says I went through a phase at fourteen. / A writing phase. An angry one.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Today, the envelope was in my bag.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "bag",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "To the whole town. / From me. Age fourteen.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "fourteen",
+     "label": "AGE 14",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Past me had a lot to say, and no survival instinct.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "A letter to the whole town gets sung in the square. / Five verses. At noon.",
+   "at": "plaza",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "The mayor offered me free parking for life if I lost it. / I don't own a cart.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Day one, I skipped the worst line. / Next day, it was back. Six verses.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "six",
+     "label": "VERSE 6"
+    }
+   ]
+  },
+  {
+   "say": "Day two, the baker plugged his ears. / That counts as not delivered. Seven.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "seven",
+     "label": "VERSE 7"
+    }
+   ]
+  },
+  {
+   "say": "Day three, I sang it to an empty square at dawn. / It says the whole town. Eight.",
+   "at": "early",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "crowd": "none",
+   "events": [
+    {
+     "word": "eight",
+     "label": "VERSE 8"
+    }
+   ]
+  },
+  {
+   "say": "At this rate, by spring, it would be an opera.",
+   "at": "early",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "First, I stole every earplug in town.",
+   "at": "early",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "So on day four, at noon, I climbed onto the fountain and sang the whole thing.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "sound": "riser"
+  },
+  {
+   "say": "Verse one. / The baker's bread is mostly crust.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "crust",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Verse two. / The guard runs like a chair.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "angryFrown",
+   "events": [
+    {
+     "word": "chair",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Verse three. / The mayor's speeches have no middle. Just two ends.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The town looked deeply offended.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Then, around verse five, the baker started tapping his foot.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "By verse seven, the guard was humming the chorus. / The chorus is just the word unfair, nine times.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "unfair",
+     "label": "UNFAIR x9"
+    }
+   ]
+  },
+  {
+   "say": "The last verse was quieter. / It said nobody in this town ever listens to me.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "talk": true,
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I stopped. / The whole square was listening.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "listening",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Then the baker clapped. / Then everybody did.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "clapped",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "The letter vanished out of my hand. / Delivered.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "vanished",
+     "fx": "vanish",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Now the baker sells a crust-only loaf. / He calls it The Hazel.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The guard runs like a chair on purpose now. / He says it's his brand.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "It's the number one song in town. / People request it at weddings.",
+   "at": "after",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Yesterday, I found a second envelope in the back. / My handwriting. Do not deliver for ten years.",
+   "at": "post",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "second",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Age nine.",
+   "at": "post",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "nine",
+     "label": "AGE 9"
+    }
+   ]
+  },
+  {
+   "say": "I do remember nine was my biting year. / I'm already warming up.",
+   "at": "post",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "The Mail Gets Sung Aloud 📬 #shorts",
+  "description": "In this world, every letter has to be sung on the doorstep, full volume. Today I found one addressed to the whole town. From me. Age fourteen.",
+  "tiktok_caption": "Every letter gets sung on your doorstep, full volume. I just found one to the whole town. From me, age fourteen 📬",
+  "instagram_caption": "Every letter here gets sung out loud. Even this one. 📬\n\nIt's addressed to the whole town. I wrote it at fourteen, during an angry phase. Skip a word and it comes back with an extra verse.",
+  "pinned_comment": "What would 14-year-old you have written to the whole town? 📬"
+ }
+}

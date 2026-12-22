@@ -1,0 +1,614 @@
+{
+ "id": "ep043-smoke-man",
+ "title": "Campfire Stories Come True 🔥",
+ "voice": "af_heart",
+ "music": "tense",
+ "names": [
+  "Bea",
+  "Dottie",
+  "Milo",
+  "Lou",
+  "Felix",
+  "Gary"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c8282c",
+     "color2": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#3a4a6a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "dottie": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bun",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a6a3a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#3a6a3a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "milo": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#2a4a8a",
+     "color2": "#f4f2ee",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "lou": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#6a3a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c84a8a"
+    },
+    "sleeves": {
+     "color": "#c84a8a"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "felix": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "beanie",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a8a",
+     "color2": "#1c3a4a"
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "camp": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "campdusk": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "nightField",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "At our camp, whatever you say while holding the fire actually happens.",
+   "at": "campdusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "happens",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Hold it. Tell it. / And it happens, right there, at the edge of the firelight.",
+   "at": "campdusk",
+   "shot": "medium",
+   "who": [
+    "dottie"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "We learn the rules from a song on the first night. / One turn per camper, per night. A turn lasts one breath. / And a story only stops when someone says the end, after a happy ending.",
+   "at": "campdusk",
+   "shot": "group",
+   "who": [
+    "dottie",
+    "milo",
+    "lou"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "eyesClosedTalk",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "Mostly we tell stories about marshmallows. / It rains marshmallows for ten minutes. It's great.",
+   "at": "campdusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "marshmallows",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Felix once told one about a dog that does homework. / The dog showed up. The homework was wrong.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "felix"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "I ask questions in the middle of stories. / Every story. / Dottie says that's why nobody finishes anything.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Every summer, Dottie tells the scary one. / The Smoke Man.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "dottie"
+   ],
+   "face": "smug",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "He walks out of the trees, patting his pockets. / Like he's lost something.",
+   "at": "camp",
+   "shot": "medium",
+   "who": [
+    "dottie"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "She always skips to everybody having cocoa. / The end. Before he finds anything.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "lou"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "One year she was slow. / He got close enough to check Felix's pockets.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "felix"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I haven't taken a single turn all summer. / I'm saving it.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Tonight, Dottie got to the scary part, and scared herself.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "dottie"
+   ],
+   "face": "scream",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "scared",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "She fainted. / The flame rolled out of her hand.",
+   "at": "camp",
+   "shot": "medium",
+   "who": [
+    "dottie"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "rolled",
+     "sound": "hiss"
+    }
+   ]
+  },
+  {
+   "say": "Nobody had said the end.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Smoke started rolling out of the trees.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "smoke"
+   ],
+   "sound": "riser"
+  },
+  {
+   "say": "Milo grabbed the flame. / The Smoke Man exploded, he yelled. The end!",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "milo"
+   ],
+   "face": "scream",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "exploded",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Milo has never once understood what a happy ending is.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "milo"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "That's not a happy ending. / The smoke got thicker.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "We ran for the cabins. / The smoke got there first.",
+   "at": "camp",
+   "shot": "run",
+   "who": [
+    "lou",
+    "felix"
+   ],
+   "face": "scream",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "It checked inside Milo's shoe. / Then it kept looking.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "milo"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Lou reached for the flame. / I grabbed her wrist.",
+   "at": "camp",
+   "shot": "group",
+   "who": [
+    "me",
+    "lou"
+   ],
+   "face": "grittedAngry",
+   "others": "worried",
+   "events": [
+    {
+     "word": "grabbed",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "In every scary story, somebody screams and somebody runs. / Nobody ever asks the Smoke Man anything.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "So I interrupted. Lost something? / The smoke patted its pockets.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "lost",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "We had three turns left. / Lou's. Felix's. Mine.",
+   "at": "camp",
+   "shot": "group",
+   "who": [
+    "me",
+    "lou",
+    "felix"
+   ],
+   "face": "worried",
+   "others": "worried"
+  },
+  {
+   "say": "Felix went first. / The Smoke Man's name was Gary.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "felix"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "gary",
+     "label": "GARY"
+    }
+   ]
+  },
+  {
+   "say": "Gary? said Lou. / Felix said he panicked.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "lou"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "The smoke stopped rolling. / It looked like it was listening.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Lou went next. / Gary was looking for his house keys.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "lou"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "The smoke got smaller. / A little sadder.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Then I took the flame. / My first turn all summer.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "handflame"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Gary found his keys in his other pocket. / He walked home, and his kitchen light was on, and somebody had saved him dinner.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "The end.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "end",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The smoke drifted back into the trees. / Slowly. Like somebody walking home.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Dottie woke up and asked what she'd missed.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "dottie"
+   ],
+   "face": "blank",
+   "talk": true
+  },
+  {
+   "say": "Everything, said Milo.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "milo"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "The next summer, there was a note in the camp mailbox.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Thanks for dinner. Loved the story. / Any chance of a sequel? / Signed, Gary.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "gary",
+     "label": "- GARY",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#campfire",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Campfire Stories Come True 🔥 #shorts",
+  "description": "In this world, any story told while holding the camp flame comes true. This summer, the counsellor told the scary one, and fainted before she said the end.",
+  "tiktok_caption": "Any story told holding the camp flame comes true. The counsellor told the scary one and fainted before the end 🔥",
+  "instagram_caption": "She fainted before she said \"the end.\" 🔥\n\nAt this camp, any story told while holding the flame comes true. It only stops after a happy ending. And the Smoke Man was already walking out of the trees.",
+  "pinned_comment": "The flame rolls to you and the Smoke Man is coming. What's your one line?"
+ }
+}
