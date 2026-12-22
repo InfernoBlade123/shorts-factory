@@ -1,0 +1,548 @@
+{
+ "id": "ep072-favour-glow",
+ "title": "Owe A Favour And You Glow 🔥",
+ "voice": "am_fenrir",
+ "music": "chill",
+ "names": [
+  "Callum",
+  "Posy"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#6a5a3a"
+    },
+    "sleeves": {
+     "color": "#6a5a3a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#3a2a1c"
+    }
+   }
+  },
+  "posy": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "stranger": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "curly",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "woman": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "day": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "eve": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Every fire on our street just blew out at once. / And the little kids were still out in the night field.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Here, if you owe someone a favour, your hand glows. / Until you pay it back.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "posy"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Someone holds a door for you, and there it is. / A little flame in your palm.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "posy"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Most nights, the whole town is lit up like a festival. / Somebody always owes somebody.",
+   "at": "day",
+   "shot": "group",
+   "who": [
+    "posy",
+    "stranger"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile",
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "Except me. / I have never owed anyone anything in my life.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I carry my own shopping. / I open my own doors. I even cut my own hair.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "It looks terrible. / But it's mine.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Posy says I'm the darkest person in town. / She means my hands.",
+   "at": "day",
+   "shot": "group",
+   "who": [
+    "posy",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Tonight was Clear Night. / Once a year, everybody pays back everything they owe.",
+   "at": "eve",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "So by dark, not one hand in town was glowing.",
+   "at": "eve",
+   "shot": "close",
+   "who": [
+    "posy"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Everyone was square. / The streets were lit by fires instead, like the old days.",
+   "at": "eve",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Then the wind came down off the hill, and every street fire went out.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Pitch black. / And six little kids, somewhere out in that field.",
+   "at": "field",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Posy, from next door, grabbed my arm. / She said, let me get you home.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "posy",
+    "me"
+   ],
+   "face": "worried",
+   "others": "nervous",
+   "talk": true
+  },
+  {
+   "say": "I didn't want to owe her. / But I couldn't see my own feet.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "So I said yes.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "My hand lit up. / The only light on the whole street.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "lit",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Everyone turned and looked at it.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Somebody said, Callum owes someone? / Like the moon had fallen down.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "posy"
+   ],
+   "face": "hollowShock",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "If I paid Posy back, it would go out. / Paying the same person back cancels it.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "But doing a favour for somebody else doesn't.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "else",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I didn't pay her back.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "The man next to me had his collar folded in. / I fixed it.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "me",
+    "stranger"
+   ],
+   "face": "neutralTalk",
+   "others": "blank",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "His hand lit up.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "stranger"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "lit",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I told him, don't pay me back. / Help somebody else.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "He tied a woman's shoelace. / Her hand lit up.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "stranger",
+    "woman"
+   ],
+   "face": "dotSmile",
+   "others": "hollowShock",
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "She gave her scarf to a shivering girl. / The girl's hand lit up.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "woman"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Nobody paid anybody back.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "A grandad carried a stranger's shopping. / Two sisters shared one coat.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "By midnight, there was a line of glowing hands from our street all the way across the field.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "The little kids walked home along it. / Every single one.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Someone counted. / Five hundred favours, owed and unpaid.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "Five",
+     "label": "500 OWED"
+    }
+   ]
+  },
+  {
+   "say": "Posy says I can pay her back whenever I like.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "posy",
+    "me"
+   ],
+   "face": "smug",
+   "others": "dotSmile",
+   "talk": true
+  },
+  {
+   "say": "I've decided never.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "It's the first thing I've ever owed anyone. / I'm keeping it.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Also, it's very handy for finding the loo at night.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "handflame"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#wholesome",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Owe A Favour And You Glow 🔥 #shorts",
+  "description": "Here, if you owe someone a favour, your hand glows until you pay it back. Every fire on our street just blew out, and the little kids were still out in the field."
+ }
+}

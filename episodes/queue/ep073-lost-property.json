@@ -1,0 +1,540 @@
+{
+ "id": "ep073-lost-property",
+ "title": "Forgotten People End Up Lost 📦",
+ "voice": "af_heart",
+ "music": "funny",
+ "names": [
+  "Maisie",
+  "Walt"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a3a",
+     "color2": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#2f8f83",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "walt": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#c9a878"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#a8a8a8"
+    },
+    "sleeves": {
+     "color": "#a8a8a8"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "tapper": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#7a6ac8",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#7a6ac8"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "office": {
+   "set": "kitchen",
+   "time": "dusk"
+  },
+  "morning": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "market": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "dance": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  },
+  "night": {
+   "set": "fireCourtyard",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "A grown man just appeared on the floor of my office. / Again.",
+   "at": "office",
+   "shot": "medium",
+   "who": [
+    "walt"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "appeared",
+     "shake": "impact",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I run the lost-and-found.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Umbrellas, gloves, one trombone. / And people.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Here, if nobody thinks about you from sunrise to sunset, / you turn up in here.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "You stay until someone who's thought of you comes in and says your name.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "I get a lot of supply teachers.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "And quiet uncles, at Christmas.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Once, a whole choir. / They sang until their mums came.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "Walt turns up every single evening.",
+   "at": "office",
+   "shot": "medium",
+   "who": [
+    "walt"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "every",
+     "label": "AGAIN"
+    }
+   ]
+  },
+  {
+   "say": "He's quiet. He's polite. / He has the kind of face you forget while you're looking at it.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "walt"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Even I forget him, and I see him every day. / I wrote his name on my hand.",
+   "at": "office",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "His mum signs him out every morning, before the sun is up. / Then she doesn't think about him again all day.",
+   "at": "morning",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Tonight was the midsummer dance. / Walt has never once made it to a midsummer dance.",
+   "at": "morning",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "It starts at sunset. / So does Walt.",
+   "at": "morning",
+   "shot": "close",
+   "who": [
+    "walt"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "But there's one man in town who has never been in my office.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "The man who taps you on the wrong shoulder.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "tapper"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "wrong",
+     "label": "TAP TAP",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You look left. Nobody's there. / You think about him for the rest of the day. With rage.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "He has never been forgotten for a single minute in his life.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "tapper"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "So at lunchtime, I took Walt to the market.",
+   "at": "market",
+   "shot": "walk",
+   "who": [
+    "me",
+    "walt"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I taught him the tap. / Right shoulder. Step left. Look at the sky.",
+   "at": "market",
+   "shot": "group",
+   "who": [
+    "me",
+    "walt"
+   ],
+   "face": "neutralTalk",
+   "others": "nervous",
+   "talk": true,
+   "gesture": "reachForward"
+  },
+  {
+   "say": "He tapped a woman buying apples. / She spun round. Nobody.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "walt"
+   ],
+   "face": "smug",
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "tapped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "She thought about him all afternoon.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "He tapped the mayor.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryFrown",
+   "events": [
+    {
+     "word": "tapped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "He tapped the band, the dancers, and both of the mayor's guards.",
+   "at": "market",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "By four o'clock, the whole town was furious with someone. / Nobody knew who.",
+   "at": "market",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Walt was having the best day of his life.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "walt"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "People were looking around for him everywhere. / Just never at him.",
+   "at": "market",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "The sun started going down.",
+   "at": "dance",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I stood at the edge of the dance, and waited.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Normally, this is when he fades out. / Like a light someone forgot to keep on.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The sun touched the hill.",
+   "at": "dance",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "It went under.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Walt was still there.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "walt"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "still",
+     "label": "STILL HERE",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then he danced. / Badly. With everyone.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "walt"
+   ],
+   "face": "bigHappy",
+   "crowd": "cheer",
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "The woman with the apples danced with him. / She still didn't know why she was cross.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "walt"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Nobody knew why they wanted to push him over, just a little.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "He hasn't been back to my office since.",
+   "at": "morning",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Last week, his neighbours came in to ask if I could take him back.",
+   "at": "morning",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He taps them every morning. / Just to be safe.",
+   "at": "morning",
+   "shot": "close",
+   "who": [
+    "walt"
+   ],
+   "face": "smug"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Forgotten People End Up Lost 📦 #shorts",
+  "description": "Here, if nobody thinks about you from sunrise to sunset, you turn up in the lost-and-found. I run it. A grown man just appeared on my floor. Again."
+ }
+}

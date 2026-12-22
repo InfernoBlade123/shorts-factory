@@ -1,0 +1,558 @@
+{
+ "id": "ep071-guilty-grin",
+ "title": "Guilty People Can't Stop Grinning 😁",
+ "voice": "af_bella",
+ "music": "tense",
+ "names": [
+  "Sabine",
+  "Hobb"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c2a4a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#1c2a4a"
+    },
+    "legs": {
+     "color": "#1c2a4a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "hobb": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#8a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a5a3a",
+     "trim": "#c9a878"
+    },
+    "sleeves": {
+     "color": "#6a5a3a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "neighbour": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "court": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "flame": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "late": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  }
+ },
+ "beats": [
+  {
+   "say": "Our night watchman is about to be thrown out of town. / And he can't stop grinning.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "hobb"
+   ],
+   "face": "bigHappy",
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "grinning",
+     "label": "GRINNING",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Here, when you do something wrong, you grin. / Ear to ear. Until you say it out loud to whoever you wronged.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Toddlers are very easy to raise. / Weddings get awkward.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Poker is illegal. / Nobody could play it anyway.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I'm a junior constable. / Constables have to smile at the public anyway. It's in the rules.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Lovely week, so far. / I've been smiling since Monday night.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "On Monday night, the Founders' Flame went out.",
+   "at": "flame",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "out",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "It had burned since the town began. / Nobody alive had ever seen that bowl dark.",
+   "at": "flame",
+   "shot": "wide",
+   "who": [],
+   "crowd": "none"
+  },
+  {
+   "say": "Hobb was guarding it that night. / The next morning, he was grinning.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "hobb"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "That was all the mayor needed.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "Banished, at sunset. / Hobb just grinned, and shrugged.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "hobb"
+   ],
+   "face": "bigHappy",
+   "gesture": "shrugOut"
+  },
+  {
+   "say": "But Hobb has guarded that flame for thirty years. / I didn't believe it.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "So I went looking for other grins.",
+   "at": "street",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "There were a lot.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "A town full of grinning people looks lovely, / until you know why.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "My old teacher was grinning. / She'd eaten the last biscuit in the staff room.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "She went and told the staff room. / Her face went back to normal.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Our neighbour was grinning. / She'd been reading the post next door for a year.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "neighbour"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "She marched next door and confessed. / They've stopped speaking.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "neighbour"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "A whole family was grinning. / They'd been picking the mayor's apples.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Everyone confessed to something. / Nobody had touched the flame.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The sun was getting low.",
+   "at": "late",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "The mayor raised his hand to give the order.",
+   "at": "late",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "handUpQuick"
+  },
+  {
+   "say": "I needed someone else to blame. / Anyone. A stranger. A breeze.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "And the harder I looked, the wider my grin got.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "grin",
+     "label": "GRIN",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Bigger and bigger. / It was starting to hurt my ears.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Because I knew exactly who had done it.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "On Monday night, I'd leaned over that bowl and blown. / Just to see if it would come back.",
+   "at": "flame",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "mouthSmall",
+   "events": [
+    {
+     "word": "blown",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "It didn't.",
+   "at": "flame",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I'd been smiling all week. / Everyone thought I was just being a good constable.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Even I almost believed it.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "So I stepped in front of the mayor.",
+   "at": "late",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "crowd": "stunned"
+  },
+  {
+   "say": "I said, it was me. I blew it out. / I'm sorry.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "me",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "My face dropped back to normal. / It ached for two days.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "dropped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The mayor let Hobb stay.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He looked a little disappointed.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "I'm sweeping the courtyard for a year now. / And relighting the bowl every night.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "But Hobb is still grinning.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "hobb"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "still",
+     "label": "STILL",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Turns out, he'd fallen asleep on duty that night.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "hobb"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "He still hasn't mentioned it.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "hobb"
+   ],
+   "face": "bigHappy"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#mystery",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Guilty People Can't Stop Grinning 😁 #shorts",
+  "description": "Here, when you do something wrong, you grin until you say it out loud. Our night watchman is about to be thrown out of town, and he can't stop grinning."
+ }
+}

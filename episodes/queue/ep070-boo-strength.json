@@ -1,0 +1,521 @@
+{
+ "id": "ep070-boo-strength",
+ "title": "Booing Makes People Stronger 💪",
+ "voice": "af_heart",
+ "music": "funny",
+ "names": [
+  "Bryn",
+  "Dunstan"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#3a6a3a",
+     "strip": "#e8c040",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#3a6a3a",
+     "cuff": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "dunstan": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#4a4a52",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#4a4a52"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "nan": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  }
+ },
+ "places": {
+  "ring": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "home": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "gold": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  },
+  "homegold": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "My heels just hit the gate. / One more inch, and I lose the Shove final.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "gate",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And the whole crowd was cheering for me. / Which is the worst thing they could possibly do.",
+   "at": "ring",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Here, a boo you really mean makes a person stronger. / A cheer you really mean takes it away.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "stronger",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So fans boo their own team. / Loudly. With love.",
+   "at": "home",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Mums boo their kids out the door on exam day.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Weddings sound like riots.",
+   "at": "home",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Tell my nan she looks lovely, and she has to sit down.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "nan"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "The Shove final is simple. / Two people. One courtyard. Push the other one back to the gate.",
+   "at": "ring",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "The loser carries the winner home. / On their back. Through the whole town.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Dunstan has won it nine years running.",
+   "at": "ring",
+   "shot": "medium",
+   "who": [
+    "dunstan"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "nine",
+     "label": "9 WINS",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He's the tax collector. / Everybody boos him. Everybody means it.",
+   "at": "ring",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "So he's the strongest man in town, by a mile.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "My fans love me. / Their boos come out like a sneeze.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "My little brother booed me this morning. / He gave up halfway and hugged me.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Every spring, Dunstan lifts the back of our house, so Dad can sweep underneath it.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dunstan",
+    "dad"
+   ],
+   "face": "smug",
+   "others": "bigHappy"
+  },
+  {
+   "say": "He's never once charged us. / He says it's for the exercise.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Today, he pushed me across the whole courtyard in nine steps.",
+   "at": "ring",
+   "shot": "medium",
+   "who": [
+    "dunstan"
+   ],
+   "face": "grittedAngry",
+   "crowd": "cheer",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "My fans booed as hard as they could. / I got about one push stronger.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "His crowd booed him too. / And he got bigger.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "booed",
+     "label": "BOOOO",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then my heels hit the gate.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "hit",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I looked up at him. / Red. Sweating. Furious with nobody.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "And I thought about our house, every spring, held up in the air by this man.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "house",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I didn't boo him.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I said, thank you for the house. / And I meant every word.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "thank",
+     "label": "THANK YOU"
+    }
+   ]
+  },
+  {
+   "say": "His arms dipped.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "dipped",
+     "shake": "impact",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Then my nan shouted that he carried her shopping home in the snow. / She meant it too.",
+   "at": "ring",
+   "shot": "close",
+   "who": [
+    "nan"
+   ],
+   "face": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "Somebody remembered he fixed the school roof for free.",
+   "at": "ring",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Then the whole courtyard was cheering for him. / Properly. Every single one of them meaning it.",
+   "at": "gold",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Dunstan went soft as a pillow. / He was crying. Happy crying.",
+   "at": "gold",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I pushed him back across the whole courtyard. / One step at a time.",
+   "at": "gold",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "His back touched the far gate.",
+   "at": "gold",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "touched",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I won.",
+   "at": "gold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Nobody booed me. / Nobody needed to.",
+   "at": "gold",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "He carried me home, on his back, through the whole town. / Still crying.",
+   "at": "homegold",
+   "shot": "group",
+   "who": [
+    "dunstan",
+    "me"
+   ],
+   "face": "worried",
+   "others": "bigHappy"
+  },
+  {
+   "say": "Now, when he comes round for taxes, we give him a little clap.",
+   "at": "homegold",
+   "shot": "medium",
+   "who": [
+    "dunstan"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "He pretends to hate it.",
+   "at": "homegold",
+   "shot": "close",
+   "who": [
+    "dunstan"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "He can barely lift a pen now. / Taxes have never been slower.",
+   "at": "homegold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#sports",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Booing Makes People Stronger 💪 #shorts",
+  "description": "Here, a boo you really mean makes a person stronger, and a cheer takes it away. My heels just hit the gate in the Shove final, and the whole crowd was cheering for me."
+ }
+}

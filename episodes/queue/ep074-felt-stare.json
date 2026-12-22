@@ -1,0 +1,549 @@
+{
+ "id": "ep074-felt-stare",
+ "title": "You Can Feel Who's Staring 👁️",
+ "voice": "am_fenrir",
+ "music": "sad",
+ "names": [
+  "Aron",
+  "Jory"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a2a3a",
+     "trim": "#6a6e74"
+    },
+    "sleeves": {
+     "color": "#2a2a3a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "jory": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a4a8a",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "mum": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "day": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "yard": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "Jory from next door has been missing since teatime. / Half the town is out looking for him.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "missing",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "Here, you can always feel when someone is looking at you. / And exactly where from.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "A little prickle on your neck. / Left. Right. Behind.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "Nobody cheats in exams. / Hide-and-seek lasts about four seconds.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Flirting is over before it starts.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Teachers face the board, and still know who isn't listening.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Jory is eight. He lives next door. / He follows me everywhere.",
+   "at": "day",
+   "shot": "group",
+   "who": [
+    "jory",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "deadpan"
+  },
+  {
+   "say": "To the shop. To football. / Into the toilet, once.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He laughs at anyone who falls over. / Every time. He can't help watching.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "jory"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "This afternoon, I shouted at him to leave me alone.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "shouted",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "He went quiet. / Then he went.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "jory"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I didn't even turn round. / I didn't feel him look back.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Now it was dark, and his mum was calling his name down every street.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "mum"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Nobody could feel him anywhere.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Two hundred people, looking for one little boy. / And he could feel every single one of them.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Because Jory knows the trick. / Shut your eyes, and nobody can feel you.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "He was hiding somewhere with his eyes closed. / Because of me.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "But I knew one thing about Jory.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "thing",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I told everyone to go home.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "crowd": "worried"
+  },
+  {
+   "say": "They looked at me like I was mad. / Then they went.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "I stood in the dark street, with my back to everything.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "And I fell over.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "fell",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Hard. On purpose. / Then I got up, and fell over again.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "again",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I tripped on nothing. I sat on nothing. / I fell over a bin that wasn't there.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I said ow, loudly, every time. / My knees didn't have to pretend.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "On the fifth fall, my neck prickled.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "prickled",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "Behind me. Low down. / Through the bars of the mayor's courtyard.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "jory"
+   ],
+   "face": "laugh"
+  },
+  {
+   "say": "Jory had squeezed in there in the daytime. / At dusk, the guard locked the gate with him inside.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "jory"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I fetched the guard. / He opened it.",
+   "at": "yard",
+   "shot": "group",
+   "who": [
+    "guard",
+    "me"
+   ],
+   "face": "worried",
+   "others": "nervous"
+  },
+  {
+   "say": "Jory ran straight into me. / He said sorry. I said sorry louder.",
+   "at": "yard",
+   "shot": "group",
+   "who": [
+    "jory",
+    "me"
+   ],
+   "face": "worried",
+   "others": "worried"
+  },
+  {
+   "say": "I carried him home, half asleep.",
+   "at": "street",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "His mum cried, and didn't let go of either of us.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mum",
+    "jory"
+   ],
+   "face": "worried",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Jory fell asleep holding my sleeve.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "jory"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "On the way back, I passed the courtyard again.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The guard had locked it up for the night.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Nobody inside.",
+   "at": "yard",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I looked through the bars. / Just dark, and the gate, and the stones.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "But my neck prickled.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Behind me. Low down. / Through the bars.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "You always know who's looking at you, here.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I didn't know this one.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "this",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#creepy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "You Can Feel Who's Staring 👁️ #shorts",
+  "description": "Here, you can always feel when someone is looking at you, and exactly where from. Jory from next door has been missing since teatime, and nobody can feel him anywhere."
+ }
+}
