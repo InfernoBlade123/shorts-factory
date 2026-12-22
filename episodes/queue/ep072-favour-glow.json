@@ -1,6 +1,6 @@
 {
  "id": "ep072-favour-glow",
- "title": "Owe A Favour And You Glow 🔥",
+ "title": "Owe Someone And Your Hand Glows 🔥",
  "voice": "am_fenrir",
  "music": "chill",
  "names": [
@@ -114,7 +114,7 @@
  },
  "beats": [
   {
-   "say": "Every fire on our street just blew out at once. / And the little kids were still out in the night field.",
+   "say": "Every fire on our street just blew out at once. / And six little kids were still out in the field.",
    "at": "street",
    "shot": "wide",
    "who": [],
@@ -252,7 +252,7 @@
    "sound": "heartbeat"
   },
   {
-   "say": "Posy, from next door, grabbed my arm. / She said, let me get you home.",
+   "say": "Posy, from next door, grabbed my arm. / She knows this street blind. / Let me get you home, she said.",
    "at": "street",
    "shot": "group",
    "who": [
@@ -311,16 +311,13 @@
    "at": "street",
    "shot": "close",
    "who": [
-    "posy"
+    "stranger"
    ],
    "face": "hollowShock",
-   "talk": true,
-   "fx": [
-    "handflame"
-   ]
+   "talk": true
   },
   {
-   "say": "If I paid Posy back, it would go out. / Paying the same person back cancels it.",
+   "say": "Paying Posy back would put my light out.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -332,7 +329,7 @@
    ]
   },
   {
-   "say": "But doing a favour for somebody else doesn't.",
+   "say": "But helping someone new keeps mine lit, / and lights theirs.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -344,7 +341,7 @@
    ],
    "events": [
     {
-     "word": "else",
+     "word": "new",
      "sound": "ding"
     }
    ]
@@ -447,12 +444,19 @@
    "crowd": "calm"
   },
   {
-   "say": "By midnight, there was a line of glowing hands from our street all the way across the field.",
+   "say": "Within the hour, there was a line of glowing hands from our street all the way across the field.",
    "at": "field",
-   "shot": "wide",
-   "who": [],
-   "crowd": "calm",
+   "shot": "group",
+   "who": [
+    "stranger",
+    "woman",
+    "posy",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile",
    "fx": [
+    "handflames",
     "embers"
    ]
   },
@@ -521,7 +525,7 @@
    ]
   },
   {
-   "say": "Also, it's very handy for finding the loo at night.",
+   "say": "Posy has never once asked. / I think she likes watching it glow.",
    "at": "home",
    "shot": "close",
    "who": [
@@ -542,7 +546,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Owe A Favour And You Glow 🔥 #shorts",
-  "description": "Here, if you owe someone a favour, your hand glows until you pay it back. Every fire on our street just blew out, and the little kids were still out in the field."
+  "youtube_title": "Owe Someone And Your Hand Glows 🔥 #shorts",
+  "description": "Here, if you owe someone a favour, your hand glows until you pay it back. Every fire on our street just blew out, and the little kids were still out in the field.",
+  "tiktok_caption": "Every fire went out with six kids still in the dark field. The only light left? Someone who owes a favour 🔥",
+  "instagram_caption": "Here, owing a favour makes your hand glow.\nTonight everyone paid up, and then every fire blew out.\nSix little kids were still out there.",
+  "pinned_comment": "Would you ever pay Posy back, or keep your light forever?"
  }
 }

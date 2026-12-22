@@ -1,6 +1,6 @@
 {
  "id": "ep070-boo-strength",
- "title": "Booing Makes People Stronger 💪",
+ "title": "A Real Cheer Makes You Weak 📣",
  "voice": "af_heart",
  "music": "funny",
  "names": [
@@ -130,14 +130,14 @@
    ]
   },
   {
-   "say": "And the whole crowd was cheering for me. / Which is the worst thing they could possibly do.",
+   "say": "And my own fans were booing me as hard as they could. / It wasn't nearly enough.",
    "at": "ring",
    "shot": "wide",
    "who": [],
    "crowd": "cheer"
   },
   {
-   "say": "Here, a boo you really mean makes a person stronger. / A cheer you really mean takes it away.",
+   "say": "Here, a boo you really mean makes a person stronger. / Praise you really mean takes it away.",
    "at": "home",
    "shot": "close",
    "who": [
@@ -262,10 +262,17 @@
     "dad"
    ],
    "face": "smug",
-   "others": "bigHappy"
+   "others": "bigHappy",
+   "events": [
+    {
+     "word": "lifts",
+     "label": "LIFTS HOUSE",
+     "sound": "pop"
+    }
+   ]
   },
   {
-   "say": "He's never once charged us. / He says it's for the exercise.",
+   "say": "We've never once thanked him. / He'd drop the house.",
    "at": "home",
    "shot": "close",
    "who": [
@@ -468,7 +475,7 @@
    "crowd": "cheer"
   },
   {
-   "say": "He carried me home, on his back, through the whole town. / Still crying.",
+   "say": "He carried me home, on his back, through the whole town. / It took until Friday.",
    "at": "homegold",
    "shot": "group",
    "who": [
@@ -476,7 +483,13 @@
     "me"
    ],
    "face": "worried",
-   "others": "bigHappy"
+   "others": "bigHappy",
+   "events": [
+    {
+     "word": "carried",
+     "label": "CARRIED"
+    }
+   ]
   },
   {
    "say": "Now, when he comes round for taxes, we give him a little clap.",
@@ -515,7 +528,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Booing Makes People Stronger 💪 #shorts",
-  "description": "Here, a boo you really mean makes a person stronger, and a cheer takes it away. My heels just hit the gate in the Shove final, and the whole crowd was cheering for me."
+  "youtube_title": "A Real Cheer Makes You Weak 📣 #shorts",
+  "description": "Here, a boo you really mean makes a person stronger, and a cheer takes it away. My heels just hit the gate in the Shove final, and my own fans could not boo me hard enough.",
+  "tiktok_caption": "Here a real boo makes you stronger. So what do you do when the whole town hates your opponent? 📣",
+  "instagram_caption": "My heels hit the gate, and cheering is the worst thing anyone could do.\nHere, a real boo makes you stronger.\nSo how do you beat the tax collector?",
+  "pinned_comment": "Was thanking Dunstan a fair way to win, or was it cheating?"
  }
 }

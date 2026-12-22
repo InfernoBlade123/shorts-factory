@@ -1,6 +1,6 @@
 {
  "id": "ep073-lost-property",
- "title": "Forgotten People End Up Lost 📦",
+ "title": "Get Forgotten And You Teleport 📦",
  "voice": "af_heart",
  "music": "funny",
  "names": [
@@ -239,13 +239,13 @@
    "face": "blank"
   },
   {
-   "say": "Even I forget him, and I see him every day. / I wrote his name on my hand.",
+   "say": "My own thoughts don't count, by the way. / Staff never do. Otherwise this office would be empty.",
    "at": "office",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "worried"
+   "face": "deadpan"
   },
   {
    "say": "His mum signs him out every morning, before the sun is up. / Then she doesn't think about him again all day.",
@@ -257,7 +257,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Tonight was the midsummer dance. / Walt has never once made it to a midsummer dance.",
+   "say": "That day was the midsummer dance. / Walt has never once made it to a midsummer dance.",
    "at": "morning",
    "shot": "close",
    "who": [
@@ -266,7 +266,7 @@
    "face": "worried"
   },
   {
-   "say": "It starts at sunset. / So does Walt.",
+   "say": "It starts at sunset. / That's exactly when Walt vanishes.",
    "at": "morning",
    "shot": "close",
    "who": [
@@ -275,7 +275,7 @@
    "face": "worried"
   },
   {
-   "say": "But there's one man in town who has never been in my office.",
+   "say": "But there's one sort of person who never ends up in here.",
    "at": "market",
    "shot": "close",
    "who": [
@@ -284,7 +284,7 @@
    "face": "smug"
   },
   {
-   "say": "The man who taps you on the wrong shoulder.",
+   "say": "The sort who taps you on the wrong shoulder.",
    "at": "market",
    "shot": "medium",
    "who": [
@@ -300,7 +300,7 @@
    ]
   },
   {
-   "say": "You look left. Nobody's there. / You think about him for the rest of the day. With rage.",
+   "say": "You look round. Nobody's there. / You think about him for the rest of the day. With rage.",
    "at": "market",
    "shot": "close",
    "who": [
@@ -309,7 +309,7 @@
    "face": "angryFrown"
   },
   {
-   "say": "He has never been forgotten for a single minute in his life.",
+   "say": "They have never been forgotten for a single minute in their lives.",
    "at": "market",
    "shot": "close",
    "who": [
@@ -489,7 +489,7 @@
    "face": "bigHappy"
   },
   {
-   "say": "Nobody knew why they wanted to push him over, just a little.",
+   "say": "People kept wanting to push him over, and couldn't say why.",
    "at": "night",
    "shot": "close",
    "who": [
@@ -534,7 +534,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Forgotten People End Up Lost 📦 #shorts",
-  "description": "Here, if nobody thinks about you from sunrise to sunset, you turn up in the lost-and-found. I run it. A grown man just appeared on my floor. Again."
+  "youtube_title": "Get Forgotten And You Teleport 📦 #shorts",
+  "description": "Here, if nobody thinks about you from sunrise to sunset, you turn up in the lost-and-found. I run it. A grown man just appeared on my floor. Again.",
+  "tiktok_caption": "Go a whole day with nobody thinking about you and you land in my lost-and-found. Even him. Every evening 📦",
+  "instagram_caption": "A grown man just appeared on my office floor. Again.\nHere, the forgotten end up in lost property.\nWalt has never made it to a single dance.",
+  "pinned_comment": "Would you rather be forgotten, or remembered by a town that's annoyed with you?"
  }
 }

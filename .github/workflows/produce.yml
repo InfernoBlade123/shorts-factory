@@ -1,6 +1,6 @@
 name: Produce videos
 
-# Renders every episode in episodes/queue that has no finished video yet, one machine per episode
+# Renders every episode in episodes/queue that has no finished video yet (or changed since its video), one machine per episode
 # (they run at the same time), then puts <id>.mp4 + <id>.txt on the "renders" release page.
 # Run it by hand with "demo" ticked to render the demo story as a download (nothing is posted).
 on:
@@ -40,6 +40,7 @@ jobs:
       todo: ${{ steps.plan.outputs.todo }}
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 0}  # full history: when each episode file last changed
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt

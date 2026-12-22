@@ -171,7 +171,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Poker is illegal. / Nobody could play it anyway.",
+   "say": "Poker lasts one hand. / Usually less.",
    "at": "square",
    "shot": "close",
    "who": [
@@ -189,7 +189,7 @@
    "face": "bigHappy"
   },
   {
-   "say": "Lovely week, so far. / I've been smiling since Monday night.",
+   "say": "Lovely week, so far. / My face has never worked so hard.",
    "at": "square",
    "shot": "close",
    "who": [
@@ -237,7 +237,7 @@
    "face": "angryFrown"
   },
   {
-   "say": "Banished, at sunset. / Hobb just grinned, and shrugged.",
+   "say": "Banished, on Friday, at sunset. / Hobb just grinned, and shrugged.",
    "at": "street",
    "shot": "medium",
    "who": [
@@ -448,7 +448,7 @@
    "crowd": "stunned"
   },
   {
-   "say": "I said, it was me. I blew it out. / I'm sorry.",
+   "say": "I said, it was me. I blew it out. / Sorry, Hobb.",
    "at": "late",
    "shot": "close",
    "who": [
@@ -497,16 +497,13 @@
    "face": "angryFrown"
   },
   {
-   "say": "I'm sweeping the courtyard for a year now. / And relighting the bowl every night.",
+   "say": "I'm sweeping the courtyard for a year now. / And watching that bowl every night.",
    "at": "court",
    "shot": "close",
    "who": [
     "me"
    ],
-   "face": "deadpan",
-   "fx": [
-    "handflame"
-   ]
+   "face": "deadpan"
   },
   {
    "say": "But Hobb is still grinning.",
@@ -525,7 +522,7 @@
    ]
   },
   {
-   "say": "Turns out, he'd fallen asleep on duty that night.",
+   "say": "He snored right through me blowing it out.",
    "at": "court",
    "shot": "close",
    "who": [
@@ -553,6 +550,9 @@
  ],
  "posts": {
   "youtube_title": "Guilty People Can't Stop Grinning 😁 #shorts",
-  "description": "Here, when you do something wrong, you grin until you say it out loud. Our night watchman is about to be thrown out of town, and he can't stop grinning."
+  "description": "Here, when you do something wrong, you grin until you say it out loud. Our night watchman is about to be thrown out of town, and he can't stop grinning.",
+  "tiktok_caption": "Here, you grin until you confess. Our night watchman can't stop. So why did the flame go out? 😁",
+  "instagram_caption": "He's being banished at sunset, and he can't stop grinning.\nHere, guilt goes ear to ear until you say it out loud.\nBut what is he actually guilty of?",
+  "pinned_comment": "Hobb was asleep on duty. Should he have been thrown out anyway?"
  }
 }

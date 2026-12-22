@@ -5,6 +5,7 @@
   "ig-media" of MEDIA_REPO (a public repo; can be this repo if it is public) and removed after.
 Set LOCAL_RENDERS=<folder> to use a local folder instead (testing / running on your own PC).
 """
+import json
 import os
 import subprocess
 from pathlib import Path
@@ -47,12 +48,24 @@ def fetch_video(ep_id: str, dest: Path) -> Path:
     return dest / f"{ep_id}.mp4"
 
 
+def rendered_assets() -> dict:
+    """{episode id: {"label": ..., "updatedAt": ...}} for every finished video on the renders release"""
+    local = os.environ.get("LOCAL_RENDERS")
+    if local:
+        return {p.stem: {"label": "", "updatedAt": "9999-01-01T00:00:00Z"} for p in Path(local).glob("*.mp4")}
+    res = _gh("release", "view", RENDERS_TAG, "-R", _repo(), "--json", "assets", check=False)
+    if res.returncode != 0:
+        return {}  # no renders yet
+    return {a["name"][:-4]: {"label": a.get("label") or "", "updatedAt": a.get("updatedAt", "")}
+            for a in json.loads(res.stdout).get("assets", []) if a["name"].endswith(".mp4")}
+
+
 def ensure_release(tag: str, repo: str, notes: str, bot: bool = False) -> None:
     if _gh("release", "view", tag, "-R", repo, check=False, bot=bot).returncode != 0:
         _gh("release", "create", tag, "-R", repo, "--title", tag, "--notes", notes, bot=bot)
 
 
-def upload_render(files: list[Path]) -> None:
+def upload_render(files: list[Path], label: str = "") -> None:
     local = os.environ.get("LOCAL_RENDERS")
     if local:
         import shutil
@@ -63,7 +76,9 @@ def upload_render(files: list[Path]) -> None:
                 shutil.copy(f, Path(local) / Path(f).name)
         return
     ensure_release(RENDERS_TAG, _repo(), RENDERS_NOTES)
-    _gh("release", "upload", RENDERS_TAG, "-R", _repo(), "--clobber", *[str(f) for f in files])
+    # the video's display label is the stamp of the episode it was made from (gh: "file#label")
+    names = [f"{f}#{label}" if label and str(f).endswith(".mp4") else str(f) for f in files]
+    _gh("release", "upload", RENDERS_TAG, "-R", _repo(), "--clobber", *names)
 
 
 def publish_public(video: Path, media_repo: str) -> str:

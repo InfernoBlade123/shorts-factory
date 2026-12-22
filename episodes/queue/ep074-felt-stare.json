@@ -1,6 +1,6 @@
 {
  "id": "ep074-felt-stare",
- "title": "You Can Feel Who's Staring 👁️",
+ "title": "Every Stare Prickles Your Neck 👁️",
  "voice": "am_fenrir",
  "music": "sad",
  "names": [
@@ -112,14 +112,14 @@
  },
  "beats": [
   {
-   "say": "Jory from next door has been missing since teatime. / Half the town is out looking for him.",
+   "say": "Half the town is out in the dark, shouting one little boy's name. / Jory, from next door. Gone since teatime.",
    "at": "field",
    "shot": "wide",
    "who": [],
    "crowd": "worried",
    "events": [
     {
-     "word": "missing",
+     "word": "shouting",
      "sound": "heartbeat"
     }
    ]
@@ -162,7 +162,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Teachers face the board, and still know who isn't listening.",
+   "say": "Teachers face the board, and still know who's pulling faces.",
    "at": "day",
    "shot": "close",
    "who": [
@@ -171,7 +171,7 @@
    "face": "deadpan"
   },
   {
-   "say": "Jory is eight. He lives next door. / He follows me everywhere.",
+   "say": "Jory is eight. / He follows me everywhere.",
    "at": "day",
    "shot": "group",
    "who": [
@@ -254,7 +254,7 @@
    "face": "worried"
   },
   {
-   "say": "Two hundred people, looking for one little boy. / And he could feel every single one of them.",
+   "say": "Two hundred people, calling his name. / And he thought every one of them was angry.",
    "at": "field",
    "shot": "wide",
    "who": [],
@@ -331,6 +331,7 @@
    "events": [
     {
      "word": "fell",
+     "label": "OW",
      "shake": "impact",
      "sound": "hit"
     }
@@ -347,6 +348,7 @@
    "events": [
     {
      "word": "again",
+     "label": "OW!!",
      "shake": "impact",
      "sound": "hit"
     }
@@ -455,7 +457,7 @@
    "face": "eyesClosedTalk"
   },
   {
-   "say": "On the way back, I passed the courtyard again.",
+   "say": "Later, on my own, I walked past the courtyard again.",
    "at": "yard",
    "shot": "medium",
    "who": [
@@ -499,7 +501,7 @@
    "face": "hollowShock"
   },
   {
-   "say": "Behind me. Low down. / Through the bars.",
+   "say": "From inside. Low down. / Right where Jory had been.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -509,7 +511,7 @@
    "sound": "heartbeat"
   },
   {
-   "say": "You always know who's looking at you, here.",
+   "say": "You always know where a stare comes from, here.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -518,7 +520,7 @@
    "face": "blank"
   },
   {
-   "say": "I didn't know this one.",
+   "say": "There was nobody there to send it.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -527,7 +529,7 @@
    "face": "hollowShock",
    "events": [
     {
-     "word": "this",
+     "word": "nobody",
      "shake": "impact",
      "sound": "hit"
     }
@@ -543,7 +545,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "You Can Feel Who's Staring 👁️ #shorts",
-  "description": "Here, you can always feel when someone is looking at you, and exactly where from. Jory from next door has been missing since teatime, and nobody can feel him anywhere."
+  "youtube_title": "Every Stare Prickles Your Neck 👁️ #shorts",
+  "description": "Here, you can always feel when someone is looking at you, and exactly where from. Jory from next door has been missing since teatime, and nobody can feel him anywhere.",
+  "tiktok_caption": "Here you can always feel who's looking at you. So how is a missing boy completely invisible? 👁️",
+  "instagram_caption": "Two hundred people are searching, and nobody can feel him.\nHere, every stare prickles your neck.\nStay for the walk home.",
+  "pinned_comment": "Who do you think was behind the bars the second time?"
  }
 }
