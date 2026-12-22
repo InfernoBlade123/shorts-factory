@@ -1,0 +1,730 @@
+{
+ "id": "ep027-grudge-winter",
+ "title": "Winter Waits For The Last Grudge ❄️",
+ "voice": "af_bella",
+ "music": "chill",
+ "names": [
+  "Nell"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "nell": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a8ac8",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#3a8ac8"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#6a4a8a",
+     "color2": "#3a2a4a"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "farmer": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#8a4a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#8a4a2a",
+     "color2": "#4a2414"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "grey": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "spring": {
+   "set": "nightField",
+   "time": "golden"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, spring only comes once the last grudge in town is forgiven.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "clouds"
+   ],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "forgiven",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So every March, there's a grudge hunt.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "clouds"
+   ],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Mr. Hale apologised to his neighbour's hedge.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "My aunt forgave her cousin by megaphone, from across the river.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "castForward",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Last year, a man said sorry for something his great-great-grandpa said about a goose in 1900. / Spring came that afternoon.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "grandpa"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Me? I run the grudge hunt. Three years in a row.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Because I don't hold grudges. / I'm very chill.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Take Nell. / Best friend. Until she wasn't.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "nell"
+   ],
+   "face": "smug",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Nell took the last bun at the fair. / Not that I care. / Tuesday, ten past four, blue coat.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "coat",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "She laughed at my haircut. / Third of June. Twice.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "angryFrown"
+  },
+  {
+   "say": "It was a bowl cut. She said bowl. Out loud. / Anyway. Forgotten.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "But I'm over it. / I'm very over it.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "very",
+     "label": "OVER IT"
+    }
+   ]
+  },
+  {
+   "say": "This year, Nell started her own grudge hunt. / Hers has badges.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "nell"
+   ],
+   "face": "bigHappy",
+   "gesture": "presentPlate",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "April came. / It was still snowing.",
+   "at": "grey",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "snowing",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then May.",
+   "at": "grey",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "clouds"
+   ],
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Grandma planted a whole garden for her ninetieth birthday. / The seeds won't wait much longer.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "worried",
+   "others": "worried",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "She wants to see this one come up. / Whoever's still holding a grudge, I said, is a monster.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "me",
+    "grandma"
+   ],
+   "face": "angryTalk",
+   "others": "worried",
+   "talk": true,
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "We got the whole town to say sorry at once. / Still snowing.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "clouds"
+   ],
+   "crowd": "worried"
+  },
+  {
+   "say": "The mayor forgave everyone's taxes. / Everyone forgave the mayor. / Still snowing.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Two farmers ended a forty-year fence war. / They hugged. They cried. / Snow.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "farmer",
+    "dad"
+   ],
+   "face": "worried",
+   "others": "worried",
+   "fx": [
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "snow",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Nell's hunt found nothing either. / Not even with badges.",
+   "at": "grey",
+   "shot": "close",
+   "who": [
+    "nell"
+   ],
+   "face": "worried",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "We met in the square. Find yours yet? she said. / I don't have any. Neither do I. / It snowed harder.",
+   "at": "grey",
+   "shot": "group",
+   "who": [
+    "nell",
+    "me"
+   ],
+   "face": "smug",
+   "others": "smug",
+   "fx": [
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "harder",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "So I went through my list again. / Every grudge in town. Every date. Every coat.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Then I stopped.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Nobody remembers the colour of somebody's coat from last September.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Unless they're holding on.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "holding",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The last grudge in town was mine.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "mine",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I walked to Nell's house through the snow.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "I'd practised it all the way. / I forgive you.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "I said it. / It kept snowing.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "me",
+    "nell"
+   ],
+   "face": "worried",
+   "others": "blank",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Because that wasn't the real thing either.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "So I said the thing that wasn't on my list. / You stopped coming over. / And I missed you.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Nell said, I thought you were mad at me. / So I stayed away.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "nell"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "All winter. / Over a bun.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "nell",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "laugh"
+  },
+  {
+   "say": "Then something dripped off the roof.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "events": [
+    {
+     "word": "dripped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "By lunch, the whole valley was green.",
+   "at": "spring",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "cheer",
+   "sound": "riser"
+  },
+  {
+   "say": "Grandma's garden came up that week. Every row.",
+   "at": "spring",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "happyArcs"
+  },
+  {
+   "say": "Now Nell and I run the grudge hunt together.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "nell",
+    "me"
+   ],
+   "face": "smug",
+   "others": "smug",
+   "crowd": "calm"
+  },
+  {
+   "say": "Last week she took the last bun again. / Saturday, noon, green coat. / Not that I care.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "care",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#sliceoflife",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Winter Waits For The Last Grudge ❄️ #shorts",
+  "description": "In this world, spring only comes once the last grudge in town is forgiven. I run the grudge hunt. It's May, and it's still snowing.",
+  "tiktok_caption": "Spring can't come until every grudge is forgiven. It's May. Still snowing ❄️",
+  "instagram_caption": "It's May and it's still snowing. ❄️\n\nIn this world, spring only comes once the last grudge in town is forgiven. I run the grudge hunt. Me? I don't hold grudges.",
+  "pinned_comment": "What's the smallest thing you're still not over? Be honest, spring is waiting."
+ }
+}

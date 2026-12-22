@@ -1,0 +1,661 @@
+{
+ "id": "ep029-tuesday-mayor",
+ "title": "Kids Run The Town On Tuesdays 👑",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Ada"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "ada": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#7a3ea8",
+     "strip": "#f4f2ee",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#7a3ea8",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2a2440",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "other": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    }
+   }
+  },
+  "kidguard": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "beanie",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a2a2a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#2356c8",
+     "cuff": "#f2c230"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "kidjudge": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2f8f83",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#8a4a2a",
+     "color2": "#4a2414"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "court": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every Tuesday, kids run the town.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "kids",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Kid law. Kid court. Kid everything.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "kidjudge"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "pointUp"
+  },
+  {
+   "say": "Court cases are settled with rock, paper, scissors.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "kidjudge"
+   ],
+   "face": "angryTalk",
+   "events": [
+    {
+     "word": "scissors",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The bakery only sells the middles.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "deadpan",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The town guard just yells freeze, and everyone has to.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "kidguard"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "freeze",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And any promise made on a Tuesday counts for life. / Even a pinky promise. / Break one, and your pinky sticks out. My uncle types with nine fingers.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "kidjudge"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "pinky",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I'm twelve. I'm the Tuesday mayor.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I won by one vote. / Mine.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Ada from my class wants my sash. / She's tried to impeach me forty times. / She doesn't know what it means.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "ada"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "Then, one Tuesday, the grown-ups from the next town marched in.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "sound": "riser"
+  },
+  {
+   "say": "Their mayor had a scroll. / The land under our street was theirs, it said. / Including my house.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "other"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "house",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Sign it by midnight, or we move in.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "other"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "My bedroom. My height marks on the door. / The kitchen where Grandpa makes pancakes. / My hamster.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Their mayor sipped tea with his pinky out. / Very fancy. / He never bent it.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "other"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I challenged him to rock, paper, scissors. / He said, best of a hundred. / I lost at sixty.",
+   "at": "court",
+   "shot": "group",
+   "who": [
+    "me",
+    "other"
+   ],
+   "face": "grittedAngry",
+   "others": "smug"
+  },
+  {
+   "say": "I threw rock. I always throw rock. / He'd noticed.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Ada yelled, no backsies! / He said, that's not in writing.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "ada"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "backsies",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Our guard yelled freeze. / The grown-ups froze, politely. / Then they kept unrolling the map.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "kidguard"
+   ],
+   "face": "scream",
+   "talk": true,
+   "crowd": "stunned"
+  },
+  {
+   "say": "By eleven, everyone had given up.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Except Ada. / She came in carrying a box from the old town hall.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "ada"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "The Tuesday promises. / Every pinky promise ever made in this town, written down in crayon.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "ada"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "crayon",
+     "label": "PROMISES"
+    }
+   ]
+  },
+  {
+   "say": "Most of them were about cookies.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Then she stopped reading and went very quiet. / Fifty years old. / Two names, from two different towns.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "ada"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I'll give your marble back. / I'll never take your stuff again. Pinky promise.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "marble",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "One name was my grandpa's. / The other was their mayor's.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "mayor's",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "A Tuesday promise counts for life. / And one you don't keep stays stuck.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "That's why his pinky never bends.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "other"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "bends",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I walked up and held out the paper.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Grandpa came out in his slippers. / He didn't say anything. He just held up his pinky.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "other"
+   ],
+   "face": "blank",
+   "others": "hollowShock"
+  },
+  {
+   "say": "He read it for a long time.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "other"
+   ],
+   "face": "blank",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "He was eight when he signed it. / With his best friend from across the creek.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "other"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "He didn't sign the scroll. / He gave Grandpa back an old marble, and they all walked home.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Ada said, you're welcome.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "ada"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "I made her deputy mayor. / Tuesdays only.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "ada"
+   ],
+   "face": "smug",
+   "others": "bigHappy"
+  },
+  {
+   "say": "Their mayor came back the next week, to visit Grandpa. / They had tea on our porch.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "other",
+    "grandpa"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile"
+  },
+  {
+   "say": "His pinky bends now. / He won't stop showing everyone.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "other"
+   ],
+   "face": "laugh",
+   "events": [
+    {
+     "word": "bends",
+     "label": "IT BENDS",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Kids Run The Town On Tuesdays 👑 #shorts",
+  "description": "In this world, every Tuesday, kids run the town, and any promise made on a Tuesday counts for life. I'm the Tuesday mayor. Then the grown-ups from the next town marched in.",
+  "tiktok_caption": "Kids run the town every Tuesday. I'm the mayor. I won by one vote 👑",
+  "instagram_caption": "I'm twelve. I'm the Tuesday mayor. 👑\n\nIn this world, kids run the town on Tuesdays, and a Tuesday promise counts for life. Then the grown-ups next door came for our street.",
+  "pinned_comment": "You're mayor for one Tuesday. What's your first law?"
+ }
+}

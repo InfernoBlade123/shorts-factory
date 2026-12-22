@@ -1,0 +1,646 @@
+{
+ "id": "ep024-thought-hour",
+ "title": "Thoughts Float Over Your Head 💭",
+ "voice": "af_bella",
+ "music": "tense",
+ "names": [
+  "Ash",
+  "Dots"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a8ac8",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#3a8ac8"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "ash": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "captain": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "bald",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a2a2a",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#2a2a2a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "raider": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#4a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#4a2a1c",
+     "color2": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "town": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "wall": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "camp": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "gate": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, for one hour every evening, your thoughts float over your head. / In big letters.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "letters",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You see, nobody plans a surprise party after six.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "surprise",
+     "label": "Party For Dad"
+    }
+   ]
+  },
+  {
+   "say": "Dates end at five fifty-nine. / Card games stop at five fifty-eight.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "dad",
+    "mom"
+   ],
+   "face": "deadpan",
+   "others": "smug"
+  },
+  {
+   "say": "And teachers know exactly who didn't do the homework.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "But here's what's odd. / Every evening, the town guards practise not thinking about the old drain under the wall.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "And every evening, over every guard, it says drain.",
+   "at": "wall",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "drain",
+     "label": "DRAIN",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Me? I don't think in words. I think in pictures.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "So when the hour comes, all that floats over me is three little dots.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "dots",
+     "label": "...",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "People think I'm empty. / My teacher once checked if I was asleep.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "teacher",
+    "me"
+   ],
+   "face": "worried",
+   "others": "blank"
+  },
+  {
+   "say": "At school, they call me Dots.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My brother Ash is a guard. / His thoughts are so loud, you can read them from across the river.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "ash"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Mom likes my dots. / She says they're the only quiet thing in our house.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night the raiders camped outside our walls.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "embers"
+   ],
+   "sound": "riser_fear",
+   "events": [
+    {
+     "word": "raiders",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Their captain sent a message. / Send someone to the gate to talk terms, or we come in at sunrise.",
+   "at": "camp",
+   "shot": "medium",
+   "who": [
+    "captain"
+   ],
+   "face": "smug",
+   "talk": true,
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "His plan was simple. / Wait for the thinking hour, and read the secret way in right off the guard's head.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "captain"
+   ],
+   "face": "smug",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "The guards tried not to think about the drain. / Over their heads, it said not the drain.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "not",
+     "label": "NOT THE DRAIN"
+    }
+   ]
+  },
+  {
+   "say": "They tried thinking really hard about cake. / It said cake, drain, cake.",
+   "at": "wall",
+   "shot": "close",
+   "who": [
+    "ash"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "cake",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "Ash put a bucket on his head. / The letters floated over the bucket.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "ash"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "bucket",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Every grown-up had the drain above them. / None of them could go.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Then I looked up at the dots over me.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The only quiet thing in our house. / Maybe in town.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "events": [
+    {
+     "word": "quiet",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I'm the only person in town nobody can read.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "So I walked out to the gate, just as the hour began.",
+   "at": "gate",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "crowd": "stunned"
+  },
+  {
+   "say": "The captain leaned in close. / Think about the secret way in, he said.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "captain"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "sound": "heartbeat"
+  },
+  {
+   "say": "So I did.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I pictured the drain, brick by brick. / The rusty grate. The loose stone. The tunnel to the bakery.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Right in his face.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "face",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And over my head, it said dot, dot, dot.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "dot",
+     "label": "..."
+    }
+   ]
+  },
+  {
+   "say": "He stared for a whole hour. / Over his head, it said, is this kid okay?",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "captain"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "okay",
+     "label": "Kid Okay?",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "By sunrise, the raiders had packed up and left.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "He decided there was no secret way.",
+   "at": "camp",
+   "shot": "medium",
+   "who": [
+    "raider"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The next day, the guards filled in the drain. / Ash cried a little.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "ash"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Now I stand at the gate every thinking hour.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Over my head, there's still just three little dots.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Behind them, I'm picturing Mom's kitchen.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#spy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Thoughts Float Over Your Head 💭 #shorts",
+  "description": "In this world, for one hour every evening, your thoughts float over your head. Mine just show three little dots. Then raiders camped outside our walls.",
+  "tiktok_caption": "For one hour a day everyone can read your thoughts. Mine are just three dots 💭",
+  "instagram_caption": "Everyone's thoughts show. Mine are three dots. 💭\n\nFor one hour every evening, your thoughts float over your head in big letters. Then raiders camped outside our walls.",
+  "pinned_comment": "It's the thinking hour. What's floating over your head right now?"
+ }
+}

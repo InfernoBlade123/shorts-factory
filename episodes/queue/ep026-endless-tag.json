@@ -1,0 +1,706 @@
+{
+ "id": "ep026-endless-tag",
+ "title": "The Same Game Of Tag Since 1700 🏃",
+ "voice": "af_heart",
+ "music": "chill",
+ "names": [
+  "Vera",
+  "Pim",
+  "Still It"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#e8c040",
+     "color2": "#2a2a3a",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#2a2a3a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "vera": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#f2e2b0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#3fbf7a",
+     "strip": "#f4f2ee",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#3fbf7a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "pim": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e0662f"
+    },
+    "sleeves": {
+     "color": "#e0662f"
+    },
+    "legs": {
+     "color": "#3a6a8a",
+     "shoes": "#e0662f"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a3a",
+     "color2": "#1c3a1c"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "town": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "eve": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "tabletPlaza",
+   "time": "night"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, one game of tag has been going for three hundred years.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "events": [
+    {
+     "word": "tag",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Whoever is It when the New Year bell rings stays It all year. / And everyone runs from them.",
+   "at": "square",
+   "shot": "run",
+   "who": [
+    "guard"
+   ],
+   "face": "scream",
+   "whip": true
+  },
+  {
+   "say": "Weddings are held at a jog.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "mom",
+    "dad"
+   ],
+   "face": "bigHappy",
+   "others": "nervous"
+  },
+  {
+   "say": "The dentist locks his door from the inside.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "My grandpa proposed to Grandma while running away from her.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "grandma"
+   ],
+   "face": "laugh",
+   "others": "smug"
+  },
+  {
+   "say": "And there's one rule. / No tag-backs. Ever.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Me? I'm slow.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I've been It for six years in a row.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "six",
+     "label": "IT"
+    }
+   ]
+  },
+  {
+   "say": "Things that don't run from me. / Walls. Benches. / The old sign in the square, which says the game ends when nobody... something. / The moss ate the rest.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "crowd": "none"
+  },
+  {
+   "say": "Everyone calls me Still It.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Vera is the fastest girl in town. / Nobody has touched her in her whole life. / Not even a hug.",
+   "at": "town",
+   "shot": "run",
+   "who": [
+    "vera"
+   ],
+   "face": "smug",
+   "whip": true
+  },
+  {
+   "say": "My little sister Pim is six. / She's the only person who walks toward me.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "pim",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile"
+  },
+  {
+   "say": "New Year's Eve. Eleven fifty-five.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I was It. Same as always.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Then Pim ran up and hugged me.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "pim",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "hollowShock",
+   "events": [
+    {
+     "word": "hugged",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And now she was It.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "pim"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "now",
+     "label": "IT",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "No tag-backs. / When the bell rang, my six-year-old sister would spend a whole year with everyone running away from her.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "crowd": "panic"
+  },
+  {
+   "say": "She could tag anyone but me. / Her legs are very, very short.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Pim started crying.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "pim"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Who'll push my swing? she asked. / You can't push someone from across the street.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "pim"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "So Pim chased Vera. / Vera was gone in two seconds.",
+   "at": "street",
+   "shot": "run",
+   "who": [
+    "pim"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "The mayor shouted, the game is over! / While sprinting away from Pim.",
+   "at": "night",
+   "shot": "run",
+   "who": [
+    "mayor"
+   ],
+   "face": "scream",
+   "talk": true
+  },
+  {
+   "say": "Grandpa walked up to get tagged. / At the last second, he ran. Habit.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "grandpa"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The guard built a tag trap out of a fishing net. / He caught himself.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "himself",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Four minutes left.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I sat down next to Pim, by the old sign.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "me",
+    "pim"
+   ],
+   "face": "worried",
+   "others": "worried"
+  },
+  {
+   "say": "And for once, I scraped the moss off.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "moss",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The game ends when nobody runs.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "runs",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Three hundred years. / The running was the game.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "And I know a lot about standing still. / I've been left behind every day for six years.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Six years of watching backs. / I didn't want Pim learning what backs look like.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "So I stood up and said it, loud. / Everybody, stop running. / Please. Come sit with us.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "armsUp"
+  },
+  {
+   "say": "Nobody stopped. / The bell started to ring.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "sound": "riser",
+   "events": [
+    {
+     "word": "ring",
+     "sound": "bell_pop",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "Then Vera stopped.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "vera"
+   ],
+   "face": "blank",
+   "whip": true
+  },
+  {
+   "say": "She walked over and sat down next to us. / The first person ever to walk toward me who wasn't six.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "vera",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "hollowShock"
+  },
+  {
+   "say": "Then her brother. The baker. The mayor, out of breath.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "On the last ring, nobody in town was running.",
+   "at": "night",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "ring",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Nobody was It. / The game was over.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "pim",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy",
+   "events": [
+    {
+     "word": "over",
+     "label": "GAME OVER"
+    }
+   ]
+  },
+  {
+   "say": "Now the whole town is very slow. / Weddings are held sitting down.",
+   "at": "after",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Vera tagged me yesterday. / To hang out.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "vera",
+    "me"
+   ],
+   "face": "smug",
+   "others": "happyArcs"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#sports",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "The Same Game Of Tag Since 1700 🏃 #shorts",
+  "description": "In this world, one game of tag has been going for three hundred years. I've been It for six. Then, five minutes before midnight, my little sister hugged me.",
+  "tiktok_caption": "This game of tag is 300 years old. I've been It for six of them 🏃",
+  "instagram_caption": "No tag-backs. Ever. 🏃\n\nIn this world, whoever is It when the New Year bell rings stays It all year. I've been It six years straight. Then my little sister hugged me.",
+  "pinned_comment": "Five minutes to midnight and you're It. Who are you chasing?"
+ }
+}

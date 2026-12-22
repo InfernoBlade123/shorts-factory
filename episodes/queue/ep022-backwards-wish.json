@@ -1,0 +1,621 @@
+{
+ "id": "ep022-backwards-wish",
+ "title": "Birthday Wishes Work Backwards 🎂",
+ "voice": "af_heart",
+ "music": "sad",
+ "names": [
+  "Perrin",
+  "Honest"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#6a3414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c84a8a",
+     "color2": "#6a2a4a"
+    },
+    "sleeves": {
+     "color": "#c84a8a"
+    },
+    "legs": {
+     "color": "#2a2440",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "perrin": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#f2e2b0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a4a8a",
+     "strip": "#e8c040",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a4a8a",
+     "cuff": "#e8c040"
+    },
+    "legs": {
+     "color": "#e8dcc0",
+     "shoes": "#2a4a8a"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a4a2a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#6a4a2a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "market": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "dark": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "room": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "dawn": {
+   "set": "nightField",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every birthday wish comes true. / Backwards.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "eyesClosedTalk",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "backwards",
+     "sound": "hit",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "You see, wish for money, and you lose your wallet.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "wallet",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "Wish for sun, and it rains for a week. / So everyone wishes for the opposite of what they want. / Very carefully.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "pointUp"
+  },
+  {
+   "say": "My neighbour wished to stay single forever. / He's been married three times.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "But here's the strange part. / Clever wishes only work half the time. / Nobody knows why.",
+   "at": "square",
+   "shot": "empty",
+   "who": [],
+   "whip": true
+  },
+  {
+   "say": "Me? I can't pretend.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I can't bluff at cards. I can't act. / In the school play I was a tree. / The tree cried.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "cried",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "So every wish I make comes out exactly backwards. / I wished to be taller. / Now I'm the shortest girl in class.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "shortest",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Everyone calls me Honest. / It's not a compliment.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "honest",
+     "label": "Honest"
+    }
+   ]
+  },
+  {
+   "say": "Perrin from school is a genius at wishing. / He wished for bad grades and got top marks.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "perrin"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Grandpa kept a lantern on the hill behind our house. / He lit it every night, so I'd know he was there.",
+   "at": "field",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Grandpa had one birthday rule. / Don't watch the candles. Look at what you love.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Last winter, Grandpa died. / Now Mom lights the lantern every night.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "And then the sun quit. / It didn't rise.",
+   "at": "dark",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser_fear",
+   "events": [
+    {
+     "word": "rise",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "On the mayor's birthday, he'd cleverly wished for shorter days.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "But he really, really wanted longer ones.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "So the sun went down. / And stayed down.",
+   "at": "dark",
+   "shot": "empty",
+   "who": [],
+   "events": [
+    {
+     "word": "down",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "One day of dark. Two days. Three.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "The crops went grey. The well started to freeze.",
+   "at": "field",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Everyone with a birthday wished for the dark to last forever.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "It stayed dark. / Nobody meant it. / Every heart in town was begging for sun.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "worried",
+   "crowd": "worried"
+  },
+  {
+   "say": "And the next birthday was mine.",
+   "at": "room",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat",
+   "events": [
+    {
+     "word": "mine",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "The whole town came to my door. / The girl who can't pretend.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "If I wished for sun, I'd get more dark. / I had to want the dark. / For real.",
+   "at": "room",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I tried. / I said, let it be dark forever. / I didn't mean a word. / Nothing happened.",
+   "at": "room",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Then I looked out my window, at the hill.",
+   "at": "room",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Grandpa's lantern was glowing.",
+   "at": "field",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "embers"
+   ],
+   "sound": "ding"
+  },
+  {
+   "say": "You can't see it in daylight. / But for three dark days, I'd watched it every hour.",
+   "at": "room",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Like he was still up there.",
+   "at": "room",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Look at what you love. / Your heart does the wishing.",
+   "at": "room",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "heart",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I forgot the town. / I looked at the lantern and wished, with everything I had, for the night to never end.",
+   "at": "room",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "The sky turned pink.",
+   "at": "dawn",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned",
+   "sound": "riser"
+  },
+  {
+   "say": "The sun came up over the hill. / And the lantern faded into the light.",
+   "at": "dawn",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "I cried. / Everyone thought I was happy.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Now I light Grandpa's lantern myself, every evening.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Perrin asked me how to mean a wish. / I said, start small.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "perrin",
+    "me"
+   ],
+   "face": "nervous",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Every birthday since, I skip the wish. / The lantern's lit. / For once, I want nothing backwards.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#fairytale",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Birthday Wishes Work Backwards 🎂 #shorts",
+  "description": "In this world, every birthday wish comes true, backwards. I can't pretend, so mine always backfire. Then the sun stopped rising.",
+  "tiktok_caption": "Birthday wishes come true backwards, and I can't pretend. Then the sun stopped rising 🎂",
+  "instagram_caption": "Every birthday wish comes true. Backwards. 🎂\n\nClever people wish for the opposite of what they want. I can't pretend, so mine always backfire.",
+  "pinned_comment": "You get one backwards wish. How do you word it?"
+ }
+}

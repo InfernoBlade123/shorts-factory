@@ -561,7 +561,8 @@
      "sound": "hit",
      "shake": "impact"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "My first swing, nothing. It wouldn't even move.",
@@ -599,7 +600,8 @@
    "whip": true,
    "fx": [
     "smoke"
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "Ding. Ding. Ding. / Level one hundred.",

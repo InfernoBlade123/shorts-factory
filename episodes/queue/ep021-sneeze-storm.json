@@ -1,0 +1,737 @@
+{
+ "id": "ep021-sneeze-storm",
+ "title": "Every Hero Gets A Sidekick 🦸",
+ "voice": "af_bella",
+ "music": "funny",
+ "names": [
+  "Rowan",
+  "Undo"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a3ea8",
+     "color2": "#f4f2ee",
+     "bands": 4
+    },
+    "sleeves": {
+     "color": "#7a3ea8"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "rowan": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3fbf7a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#3fbf7a"
+    },
+    "legs": {
+     "color": "#2a4a2a",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "frost": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#e6f2ff"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#8ac8f0"
+    },
+    "sleeves": {
+     "color": "#8ac8f0"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "melt": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e0662f"
+    },
+    "sleeves": {
+     "color": "#e0662f"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "town": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "parade": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "storm": {
+   "set": "waterStreet",
+   "time": "rain"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "rain"
+  },
+  "hall": {
+   "set": "fireCourtyard",
+   "time": "rain"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every kid with a power gets a sidekick with the opposite power.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "opposite",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "You see, the girl who freezes things is best friends with the boy who melts them. / They run the ice-cream stall.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "frost",
+    "melt"
+   ],
+   "face": "smug",
+   "others": "bigHappy",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "It's going great.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "melt"
+   ],
+   "face": "nervous",
+   "fx": [
+    "steam"
+   ]
+  },
+  {
+   "say": "The loudest kid in school got a sidekick who makes things quiet. / Teachers love him.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "And the heroes get the statues. / Sidekicks get the paperwork.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "But here's one thing nobody explains. / The hero's mom pays me double every autumn.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "whip": true,
+   "events": [
+    {
+     "word": "autumn",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "Rowan has hay fever.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Me? I shrink things.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "shrink",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Mostly by accident. / I shrank my own shoes on the first day of school.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "shoes",
+     "shake": "impact",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "When I get excited, things near me get smaller. / I shrank my own birthday cake to the size of a pea. / I ate it anyway.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The whole school calls me Undo.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "undo",
+     "label": "Undo"
+    }
+   ]
+  },
+  {
+   "say": "Rowan is the town hero. He makes things grow.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "rowan"
+   ],
+   "face": "smug",
+   "gesture": "castUpBoth"
+  },
+  {
+   "say": "Pumpkins the size of houses. / A tree on every street. / A moustache for the mayor, once, by mistake.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "rowan",
+    "mayor"
+   ],
+   "face": "bigHappy",
+   "gesture": "castForward",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "moustache",
+     "who": "mayor",
+     "face": "hollowShock",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I follow him around and shrink the mistakes.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "me",
+    "rowan"
+   ],
+   "face": "deadpan",
+   "others": "smug"
+  },
+  {
+   "say": "Rowan's grandma told me once, while I shrank her runaway beans. / Always start with the newest one.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Autumn parade. Best day ever.",
+   "at": "parade",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "sound": "riser"
+  },
+  {
+   "say": "Rowan waved from the front of the parade. / And sneezed.",
+   "at": "parade",
+   "shot": "close",
+   "who": [
+    "rowan"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "sneezed",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Right at the little cloud over the fountain.",
+   "at": "parade",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "cloud",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "The cloud grew. / And grew. / Until it covered the whole sky.",
+   "at": "storm",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "sky",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then it started to storm.",
+   "at": "plaza",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "crowd": "panic",
+   "events": [
+    {
+     "word": "storm",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Rowan tried to fix it. / He grew the breeze to blow it away. / The wind just made it bigger.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "rowan"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "bigger",
+     "face": "hollowShock",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "So he grew the trees taller to block it. / The lightning loved that.",
+   "at": "storm",
+   "shot": "medium",
+   "who": [
+    "rowan"
+   ],
+   "face": "scream",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "lightning",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The mayor sent everyone into the town hall. / The town hall started leaking.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ],
+   "crowd": "worried"
+  },
+  {
+   "say": "Then everyone looked at me.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "fx": [
+    "rain"
+   ],
+   "crowd": "stunned"
+  },
+  {
+   "say": "I panicked and tried to shrink the whole storm at once. / I shrank the mayor's hat.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "hat",
+     "sound": "pop",
+     "label": "Tiny Hat"
+    }
+   ]
+  },
+  {
+   "say": "The storm got worse.",
+   "at": "plaza",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "rain",
+    "clouds"
+   ],
+   "events": [
+    {
+     "word": "worse",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then I thought of Grandma's beans. / Always start with the newest one.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "newest",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "This storm didn't grow all at once. / It grew in steps. / The sneeze. The wind. The trees.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "So I'd undo it the same way. Backwards. / One step at a time.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "First, I shrank the trees. / The lightning stopped.",
+   "at": "storm",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castForward",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "stopped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Then the wind. / The rain went soft.",
+   "at": "storm",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Then I climbed onto the parade float and shrank the cloud itself. / Bit by bit. All night.",
+   "at": "plaza",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain",
+    "clouds"
+   ]
+  },
+  {
+   "say": "By sunrise, it was the size of a sneeze.",
+   "at": "after",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "cloud"
+   ],
+   "crowd": "stunned"
+  },
+  {
+   "say": "It rained on one single flower. / Then it was gone.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "fx": [
+    "cloud"
+   ],
+   "events": [
+    {
+     "word": "gone",
+     "fx": "vanish",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Now there's a statue of me in the square. / It's very small. / I got excited at the unveiling.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "rowan"
+   ],
+   "face": "nervous",
+   "others": "laugh",
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "unveiling",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And Rowan sneezes into his elbow now. / Every time he does, the whole town looks at me.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "rowan",
+    "me"
+   ],
+   "face": "nervous",
+   "others": "smug",
+   "crowd": "calm"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#superhero",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Hero Gets A Sidekick 🦸 #shorts",
+  "description": "In this world, every kid with a power gets a sidekick with the opposite power. The hero grows things. I shrink them. Then he sneezed at the parade.",
+  "tiktok_caption": "He grows things. I shrink them. Then he sneezed at the parade 🦸",
+  "instagram_caption": "My job: shrink whatever the hero sneezes on. 🦸\n\nIn this world, every kid with a power gets a sidekick with the opposite power. Rowan grows things. I follow him around.",
+  "pinned_comment": "What's your power, and what would your opposite sidekick do?"
+ }
+}

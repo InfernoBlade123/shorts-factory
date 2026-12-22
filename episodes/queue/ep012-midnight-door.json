@@ -215,7 +215,8 @@
      "sound": "hit",
      "shake": "tremble"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "You see, Grandma sleeps with a chair under the handle.",
@@ -266,7 +267,8 @@
      "word": "knocked",
      "sound": "hit"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "And by morning, that house is a mess. / A burst pipe. A fallen chimney. Everyone blames the knocker.",
@@ -332,7 +334,8 @@
      "word": "four",
      "face": "blank"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "Kids at school say I'm cursed.",
@@ -394,7 +397,8 @@
      "sound": "hit",
      "shake": "impact"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "And it didn't stop. / Bang, bang, bang. Every house. Over and over.",
@@ -407,7 +411,8 @@
      "sound": "hit",
      "shake": "impact"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "The whole town hid under their beds.",
@@ -434,7 +439,8 @@
      "word": "empty",
      "face": "hollowShock"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "Nobody looked up.",
@@ -518,7 +524,8 @@
      "word": "door",
      "sound": "riser"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "Nobody there. / Just smoke.",
@@ -530,7 +537,8 @@
    "face": "hollowShock",
    "fx": [
     "smoke"
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "The hayfields were on fire, and the wind was blowing the smoke straight into town.",
@@ -556,7 +564,8 @@
    "who": [],
    "fx": [
     "smoke"
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "I ran to the first house and knocked. Three times.",
@@ -575,7 +584,8 @@
      "word": "knocked",
      "sound": "hit"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "Nobody answered. Of course they didn't.",
@@ -587,7 +597,8 @@
    "face": "worried",
    "fx": [
     "smoke"
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "Three knocks, no answer. / But nobody ever made a rule about four.",
@@ -599,7 +610,8 @@
    "face": "smug",
    "fx": [
     "smoke"
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "Knock, knock, knock, knock.",
@@ -619,7 +631,8 @@
      "sound": "hit",
      "shake": "impact"
     }
-   ]
+   ],
+   "crowd": "none"
   },
   {
    "say": "The door opened. / Tobin.",
@@ -647,7 +660,7 @@
    "fx": [
     "smoke"
    ],
-   "crowd": "worried"
+   "crowd": "none"
   },
   {
    "say": "The whole town walked through the smoke in their socks, all the way to the river.",

@@ -1,0 +1,679 @@
+{
+ "id": "ep028-low-battery",
+ "title": "Everyone Shows A Battery Bar 🔋",
+ "voice": "af_heart",
+ "music": "funny",
+ "names": [
+  "Brock",
+  "Low Battery"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#7a3ea8"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#2a2a3a",
+     "color2": "#7a3ea8",
+     "bands": 4
+    },
+    "sleeves": {
+     "color": "#2a2a3a"
+    },
+    "legs": {
+     "color": "#4a4a5a",
+     "shoes": "#7a3ea8"
+    }
+   }
+  },
+  "brock": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#c8282c",
+     "strip": "#f4f2ee",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#c8282c",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "wall": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "dawn": {
+   "set": "nightField",
+   "time": "golden"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, everyone's energy floats over their head. / As a number.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "number",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Hit zero, and you fall asleep wherever you're standing.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "zero",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "My dad fell asleep halfway through a sentence at dinner. / He finished it at breakfast.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "asleep",
+     "label": "0%"
+    }
+   ]
+  },
+  {
+   "say": "Gym guys glow at a hundred all day.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Our teacher hits eight percent every Monday by ten.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Me? I live at three percent.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "three",
+     "label": "3%"
+    }
+   ]
+  },
+  {
+   "say": "Every day. My whole life.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "At three percent, I've done homework, a wedding, and a whole staircase.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "People talk to me slowly, like I might tip over.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "baker",
+    "me"
+   ],
+   "face": "nervous",
+   "others": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Everyone calls me Low Battery.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Brock lives at a hundred. / He does push-ups while he waits in line.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "brock"
+   ],
+   "face": "bigHappy",
+   "gesture": "armsUp",
+   "events": [
+    {
+     "word": "hundred",
+     "label": "100%"
+    }
+   ]
+  },
+  {
+   "say": "Every year, on the longest night, the town carries the old lantern around the walls until sunrise. / It has to keep moving. Stop for ten minutes, and it goes out.",
+   "at": "wall",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "embers"
+   ],
+   "sound": "riser"
+  },
+  {
+   "say": "This year it was Dad's turn. / If it goes out, our family never carries it again.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "worried",
+   "others": "worried"
+  },
+  {
+   "say": "Dad was at forty percent by dinner. / Then he did the dishes.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Grandma carried it. So did her dad. / Nobody in our family has dropped it in eighty years.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Midnight. Dad hit zero, still holding it.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "zero",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I reached for it. / Not you, said Brock. You'd drop it.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "brock"
+   ],
+   "face": "smug",
+   "talk": true,
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Brock grabbed the lantern and sprinted. / A hundred to zero in nine minutes.",
+   "at": "wall",
+   "shot": "run",
+   "who": [
+    "brock"
+   ],
+   "face": "scream",
+   "whip": true,
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "nine",
+     "label": "0%",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then the coffee relay. Twelve people. / By two, the whole relay was asleep on the wall.",
+   "at": "wall",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "The mayor gave a speech to keep everyone awake. / He put himself to sleep.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "sleep",
+     "shake": "tremble",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "By three a.m., the whole town was at zero.",
+   "at": "field",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "embers"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Except me. / Still three.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "three",
+     "label": "3%"
+    }
+   ]
+  },
+  {
+   "say": "Same as always.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "A hundred-percent people have never been tired. / They don't know how.",
+   "at": "field",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "But I've been tired my whole life. / I'm the best in town at it.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "best",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I picked up the lantern.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "One step. Lean. Breathe. Don't talk.",
+   "at": "wall",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Never climb stairs you can go around.",
+   "at": "wall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "I let them nap up to three percent. / Then I woke them, one at a time, and taught them how. / Small steps. No talking. Take turns.",
+   "at": "wall",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "The town carried it together, like the slowest parade in history.",
+   "at": "wall",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "I took the last stretch myself. / One percent.",
+   "at": "field",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "one",
+     "label": "1%"
+    }
+   ]
+  },
+  {
+   "say": "My knees said sleep. / Dad snored beside me on a cart. / I kept walking.",
+   "at": "field",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "The sun came up.",
+   "at": "dawn",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned",
+   "sound": "riser"
+  },
+  {
+   "say": "The lantern was still lit. / So was I. One percent. A personal record.",
+   "at": "dawn",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "record",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Then I slept on the wall for two days.",
+   "at": "dawn",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Dad says it was the best night of his life. / He slept through all of it.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "smug"
+  },
+  {
+   "say": "Now Brock asks me for tips. / I told him I'd answer Thursday.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "brock",
+    "me"
+   ],
+   "face": "nervous",
+   "others": "deadpan"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Everyone Shows A Battery Bar 🔋 #shorts",
+  "description": "In this world, everyone's energy floats over their head as a number. Hit zero and you fall asleep where you stand. I live at three percent.",
+  "tiktok_caption": "Everyone has a battery number over their head. Mine says 3. Every day 🔋",
+  "instagram_caption": "I live at three percent. 🔋\n\nIn this world, your energy floats over your head, and at zero you fall asleep where you stand. Tonight the town's lantern can't go out.",
+  "pinned_comment": "What number is over your head right now?"
+ }
+}

@@ -471,16 +471,40 @@ vfx.add("label", (p, seed) => {
   const s = new THREE.Sprite(mat);
   s.renderOrder = 999;
   const aspect = c.width / c.height, k = Math.min(size * 1.5, (p.maxWidth ?? 4.4) / aspect); // long words shrink to fit
-  s.position.set(...((p.pos ?? [0, 6.4, 0]) as [number, number, number]));
+  const base = new THREE.Vector3(...((p.pos ?? [0, 6.4, 0]) as [number, number, number]));
+  s.position.copy(base);
+  const holder = new THREE.Group(); // effects that follow a character move the holder, never the sprite
+  holder.add(s);
+  const w0 = new THREE.Vector3(), ndc = new THREE.Vector3(), dir = new THREE.Vector3();
   const appear = (p.appear as number | undefined) ?? -1000, vanish = (p.vanish as number | undefined) ?? Infinity;
   return {
-    object: s,
-    update: (f) => {
+    object: holder,
+    update: (f, cam) => {
       const a = Math.min(1, Math.max(0, (f - appear) / 6)), v = Math.min(1, Math.max(0, (f - vanish) / 5));
       const pop = a < 1 ? a * (1 + 0.5 * Math.sin(a * Math.PI)) : 1, bob = 1 + 0.03 * Math.sin((f + seed) / 9);
       const sc = pop * (1 - v) * bob;
       s.visible = sc > 0.001;
-      s.scale.set(k * aspect * sc, k * sc, 1);
+      let kk = k;
+      s.position.copy(base);
+      if (cam && s.visible) {
+        // On close shots the camera sits right under the word: keep it on screen and at most a readable size
+        // (80 % of the frame's width, 18 % of its height), sliding it down/sideways into frame if needed.
+        cam.updateMatrixWorld(); holder.updateMatrixWorld();
+        w0.copy(base); holder.localToWorld(w0);
+        const d = w0.clone().sub(cam.position).dot(cam.getWorldDirection(dir));
+        if (d > 0.05) {
+          const hv = 2 * d * Math.tan(THREE.MathUtils.degToRad(cam.fov) / 2), hw = hv * cam.aspect;
+          kk = Math.min(k, (0.8 * hw) / aspect, 0.18 * hv);
+          ndc.copy(w0).project(cam);
+          const halfH = (kk * sc) / hv, halfW = (kk * aspect * sc) / hw; // NDC spans 2 per frame height/width
+          const y = Math.min(ndc.y, 0.9 - halfH), x = Math.min(Math.max(ndc.x, -0.94 + halfW), 0.94 - halfW);
+          if (y !== ndc.y || x !== ndc.x) {
+            ndc.set(x, y, ndc.z).unproject(cam);
+            s.position.copy(holder.worldToLocal(ndc));
+          }
+        }
+      }
+      s.scale.set(kk * aspect * sc, kk * sc, 1);
     },
   };
 });

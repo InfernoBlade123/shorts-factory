@@ -268,7 +268,8 @@
    "at": "hill",
    "shot": "empty",
    "who": [],
-   "whip": true
+   "whip": true,
+   "crowd": "none"
   },
   {
    "say": "The sign is still on the door. / Worry Bread. Thursdays.",

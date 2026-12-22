@@ -1,0 +1,652 @@
+{
+ "id": "ep023-nobody-touched",
+ "title": "Objects Remember Who Touched Them 🔍",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Tamsin",
+  "Pip",
+  "Nobody"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "beanie",
+    "color": "#2a4a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a6a3a",
+     "trim": "#2a2a2a"
+    },
+    "sleeves": {
+     "color": "#8a6a3a"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "tamsin": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a2a3a",
+     "strip": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a2a3a",
+     "cuff": "#c8282c"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "judge": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a2a2a",
+     "trim": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    },
+    "sleeves": {
+     "color": "#1c1c22",
+     "cuff": "#1c1c22"
+    }
+   }
+  },
+  "sis": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#3fbf7a"
+    },
+    "sleeves": {
+     "color": "#3fbf7a"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "market": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "vault": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "late": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "trail": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "house": {
+   "set": "waterCourtyard",
+   "time": "night"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, everything remembers the last person who touched it. / Ask nicely, and it'll tell you.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "tell",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "You see, nobody in our town has ever stolen anything. / The spoons would tell on you.",
+   "at": "market",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "My little sister ate the last cookie. / The jar told Mom before she'd finished chewing.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "sis",
+    "mom"
+   ],
+   "face": "hollowShock",
+   "others": "angryFrown",
+   "events": [
+    {
+     "word": "jar",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Our court is just a judge with a table, asking cups questions.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "judge"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Me? Things never remember me.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I can hold a cup all day. / Ask it who touched it last, and it says nobody.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "nobody",
+     "label": "Nobody"
+    }
+   ]
+  },
+  {
+   "say": "Doctors don't know why. / Mom says I have quiet hands.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "deadpan"
+  },
+  {
+   "say": "At school, they call me Nobody.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "And then there's the mayor. / Lovely man. Always has cold hands. / He mentions it at every dinner.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "whip": true
+  },
+  {
+   "say": "Tamsin, the judge's daughter, can get a whole room of cups talking in under a minute.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "tamsin"
+   ],
+   "face": "smug",
+   "gesture": "pointUp"
+  },
+  {
+   "say": "Mom has a homework rule. / If the answer is too easy, ask a better question.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the morning the festival gold was gone.",
+   "at": "vault",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "gone",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Every coin for the winter festival. / Gone from the town vault overnight.",
+   "at": "vault",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic"
+  },
+  {
+   "say": "Tamsin asked the vault door who touched it last. / It said nobody.",
+   "at": "vault",
+   "shot": "medium",
+   "who": [
+    "tamsin"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "nobody",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The whole square turned and looked at me.",
+   "at": "vault",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "crowd": "stunned",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "The judge gave me until sunset. / After that, I'd be sent out of town. For good.",
+   "at": "vault",
+   "shot": "medium",
+   "who": [
+    "judge"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "events": [
+    {
+     "word": "good",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Tamsin asked the lock. Nobody. / The window. Nobody. / The floor. Nobody.",
+   "at": "vault",
+   "shot": "medium",
+   "who": [
+    "tamsin"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "Every answer pointed at me.",
+   "at": "vault",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "crowd": "worried"
+  },
+  {
+   "say": "At home, Mom asked me one question. / Did you do it? / I said no.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "neutralTalk",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "She believed me. / Nobody else did.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "So I went back to the vault, alone.",
+   "at": "late",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "If the answer is too easy, ask a better question.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "question",
+     "sound": "ding",
+     "face": "neutralTalk"
+    }
+   ]
+  },
+  {
+   "say": "Nobody wasn't an answer. / It was a trail.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Because there's one other way to leave no name behind. / Gloves. For cold hands.",
+   "at": "late",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "gloves",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "So I followed the nobodies.",
+   "at": "trail",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "The ladder behind the vault. Nobody. / The back gate. Nobody. / A wet rope on the bridge. Nobody.",
+   "at": "trail",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "rope",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The trail went up a hill I'd never climbed in my life. / Right to the mayor's front door.",
+   "at": "house",
+   "shot": "reveal",
+   "who": [],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "He wasn't home. / On his porch was the teacup he drinks from every single morning.",
+   "at": "house",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I asked it who touched it last.",
+   "at": "house",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "It said nobody.",
+   "at": "house",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "nobody",
+     "label": "Nobody",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "A cup he uses every day had never once felt his hands.",
+   "at": "house",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I ran for Tamsin. / She asked his garden shed. / Inside were forty bags of gold.",
+   "at": "house",
+   "shot": "group",
+   "who": [
+    "tamsin",
+    "me"
+   ],
+   "face": "hollowShock",
+   "others": "smug",
+   "events": [
+    {
+     "word": "gold",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "He'd worn gloves for twelve years. / So nobody would ever ask why.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Now the mayor eats with bare hands, in a cell. / His spoon tells on him if he plays with it.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Tamsin and I solve cases together now. / She asks the cups. I ask the better question.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "tamsin",
+    "me"
+   ],
+   "face": "smug",
+   "others": "smug"
+  },
+  {
+   "say": "Things still don't remember me. / But the whole town says my name now.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "name",
+     "label": "Pip"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#mystery",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Objects Remember Who Touched Them 🔍 #shorts",
+  "description": "In this world, everything remembers the last person who touched it. Nothing ever remembers me. Then the festival gold vanished, and the vault door said nobody.",
+  "tiktok_caption": "Every object remembers who touched it. None of them remember me. Then the gold vanished 🔍",
+  "instagram_caption": "The vault door says \"nobody.\" Everyone looks at me. 🔍\n\nIn this world, things remember the last person who touched them. They have never once remembered me.",
+  "pinned_comment": "Which object in your room would tell on you first?"
+ }
+}

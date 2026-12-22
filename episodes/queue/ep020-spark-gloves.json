@@ -1,0 +1,769 @@
+{
+ "id": "ep020-spark-gloves",
+ "title": "Crushes Make Your Hands Spark ✨",
+ "voice": "am_fenrir",
+ "music": "chill",
+ "names": [
+  "Ivy",
+  "Flint",
+  "Dud"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#3a6a8a"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#6a4a2a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "ivy": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e8c040",
+     "trim": "#6a3414"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#3a2a1c",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "flint": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#c8282c",
+     "strip": "#f4f2ee",
+     "trim": "#e8a030"
+    },
+    "sleeves": {
+     "color": "#c8282c",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "market": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "store": {
+   "set": "kitchen",
+   "time": "dusk"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "river": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  },
+  "harbor": {
+   "set": "waterCourtyard",
+   "time": "rain"
+  },
+  "hill": {
+   "set": "nightField",
+   "time": "rain"
+  },
+  "after": {
+   "set": "nightField",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, if someone near you has a crush on you, your hands throw sparks.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "flint"
+   ],
+   "face": "hollowShock",
+   "gesture": "castForward",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "sparks",
+     "fx": "flame",
+     "sound": "whoosh",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "You see, couples can't hold hands near hay.",
+   "at": "market",
+   "shot": "group",
+   "who": [
+    "mom",
+    "dad"
+   ],
+   "face": "nervous",
+   "others": "bigHappy",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "The baker got engaged in his bakery. / It's a different bakery now.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "And school dances are held next to the river. / Just in case.",
+   "at": "river",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "But here's the annoying part. / My work gloves smell like smoke every night. / And I never touch a flame.",
+   "at": "store",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "whip": true,
+   "events": [
+    {
+     "word": "flame",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "Me? My hands have never sparked. Not once.",
+   "at": "store",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "That's why I'm the only kid allowed to work at the lamp-oil store.",
+   "at": "store",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "One spark in here, and the whole street goes up.",
+   "at": "store",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "up",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "Store rules. / Thick fireproof gloves, and you never take them off.",
+   "at": "store",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "gesture": "handUpQuick"
+  },
+  {
+   "say": "At school, they call me Dud.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "dud",
+     "label": "Dud"
+    }
+   ]
+  },
+  {
+   "say": "Flint, on the other hand, lights up like a festival. / When he walks through the market, stalls catch fire.",
+   "at": "market",
+   "shot": "run",
+   "who": [
+    "flint"
+   ],
+   "face": "bigHappy",
+   "whip": true,
+   "fx": [
+    "handflames"
+   ],
+   "crowd": "panic",
+   "events": [
+    {
+     "word": "fire",
+     "fx": "flame",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "He has a fan club. / They follow him around with buckets.",
+   "at": "market",
+   "shot": "group",
+   "who": [
+    "flint",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Ivy, the lamplighter's daughter, buys oil from me every evening. / She never says much. / She always waits by the door.",
+   "at": "store",
+   "shot": "medium",
+   "who": [
+    "ivy"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Grandma shuts the stove lid every night. / The warmest things are the ones you keep covered.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night of the big storm.",
+   "at": "harbor",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "storm",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Every fishing boat in town was still out on the water.",
+   "at": "harbor",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Only the beacon on the hill guides them home. / And the beacon wouldn't light.",
+   "at": "hill",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Every match in town was soaked. Every lamp was out.",
+   "at": "hill",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "crowd": "worried"
+  },
+  {
+   "say": "So the whole town climbed the hill to make sparks.",
+   "at": "hill",
+   "shot": "walk",
+   "who": [
+    "mayor"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "crowd": "worried"
+  },
+  {
+   "say": "Old married couples held hands at the beacon. / Forty years together. / Not one spark.",
+   "at": "hill",
+   "shot": "group",
+   "who": [
+    "baker",
+    "teacher"
+   ],
+   "face": "blank",
+   "others": "deadpan",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "spark",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "They're very happy. Just not sparky.",
+   "at": "hill",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Then Flint marched up with his whole fan club.",
+   "at": "hill",
+   "shot": "walk",
+   "who": [
+    "flint"
+   ],
+   "face": "smug",
+   "fx": [
+    "rain"
+   ],
+   "crowd": "cheer"
+  },
+  {
+   "say": "His hands went off like fireworks. / The rain put out every single one.",
+   "at": "hill",
+   "shot": "medium",
+   "who": [
+    "flint"
+   ],
+   "face": "scream",
+   "gesture": "castUpBoth",
+   "fx": [
+    "rain",
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "rain",
+     "fx": "flameout",
+     "sound": "hiss",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "Out on the water, the boats were heading for the rocks.",
+   "at": "harbor",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "rocks",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I stood at the back, holding the oil can, like always.",
+   "at": "hill",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Then I peeked inside one glove. / Black with soot. Still warm.",
+   "at": "hill",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "inside",
+     "face": "hollowShock",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The warmest things are the ones you keep covered.",
+   "at": "hill",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "My hands had been sparking for years. / I'd just never seen it.",
+   "at": "hill",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "I walked up to the beacon and pulled off my gloves for the first time in years.",
+   "at": "hill",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "rain"
+   ],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Nothing. / Ivy was still at the bottom of the hill, holding a dead lantern.",
+   "at": "hill",
+   "shot": "medium",
+   "who": [
+    "ivy"
+   ],
+   "face": "worried",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Then she walked up. / One step closer, and my fingers fizzed.",
+   "at": "hill",
+   "shot": "walk",
+   "who": [
+    "ivy",
+    "me"
+   ],
+   "face": "nervous",
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "fizzed",
+     "who": "me",
+     "fx": "flame",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Two steps, and my hands went off like a festival.",
+   "at": "hill",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "gesture": "castUpBoth",
+   "fx": [
+    "rain",
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "festival",
+     "fx": "flame",
+     "sound": "whoosh",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "One big crush beats a hundred little ones. / The beacon roared.",
+   "at": "hill",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "rain",
+    "flames"
+   ],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "roared",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Out on the water, every boat turned for home.",
+   "at": "harbor",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "say": "Ivy turned bright red. / She made those gloves herself. Fireproof. / The day we met.",
+   "at": "hill",
+   "shot": "group",
+   "who": [
+    "ivy",
+    "me"
+   ],
+   "face": "nervous",
+   "others": "hollowShock",
+   "fx": [
+    "rain",
+    "handflames"
+   ]
+  },
+  {
+   "say": "Now I don't work at the oil store. / They fired me.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "I keep the beacon instead. / Ivy holds the umbrella. / It's always a little bit on fire.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "ivy",
+    "me"
+   ],
+   "face": "dotSmile",
+   "others": "bigHappy",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "fire",
+     "fx": "flame",
+     "sound": "whoosh"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#romcom",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Crushes Make Your Hands Spark ✨ #shorts",
+  "description": "In this world, if someone near you has a crush on you, your hands throw sparks. Mine never have. Then the storm put out every light in town.",
+  "tiktok_caption": "Someone near you likes you? Your hands spark. Mine never have ✨ Wait for the storm.",
+  "instagram_caption": "Someone has a crush on you, your hands spark. ✨\n\nMine never have. Not once. That's why I'm the only kid allowed to work at the lamp-oil store.",
+  "pinned_comment": "Would you want your crush to know the second you walked by? Yes or gloves?"
+ }
+}

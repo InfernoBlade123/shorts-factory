@@ -1,0 +1,677 @@
+{
+ "id": "ep025-compliment-duel",
+ "title": "Duels Are Fought With Compliments 🤠",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Dusty",
+  "Boomerang"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#6a3414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c86a2a",
+     "color2": "#6a3414"
+    },
+    "sleeves": {
+     "color": "#c86a2a"
+    },
+    "legs": {
+     "color": "#2a3a6a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "dusty": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#8a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8a46a",
+     "trim": "#6a4a2a"
+    },
+    "sleeves": {
+     "color": "#c8a46a"
+    },
+    "legs": {
+     "color": "#4a3a2a",
+     "shoes": "#2a1c14"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "plaza": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "eve": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "duel": {
+   "set": "fireStreet",
+   "time": "golden"
+  },
+  "after": {
+   "set": "nightField",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, cowboys duel with compliments. / High noon. Main street.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "compliments",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Two people face off in the main street and say nice things until one of them blushes.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "baker",
+    "dad"
+   ],
+   "face": "smug",
+   "others": "nervous",
+   "talk": true
+  },
+  {
+   "say": "Blush first, you lose.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "lose",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "My neighbours ended a fence war in eleven seconds. / Nice elbows.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "dad"
+   ],
+   "face": "smug",
+   "others": "nervous"
+  },
+  {
+   "say": "The baker is undefeated in eyebrows.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Divorces take about four seconds.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Me? I can't take a compliment.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Tell me I look nice, and I say, no, you. / Every time. Even to my mom.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "me",
+    "mom"
+   ],
+   "face": "neutralTalk",
+   "others": "deadpan",
+   "talk": true,
+   "events": [
+    {
+     "word": "you",
+     "label": "No, You"
+    }
+   ]
+  },
+  {
+   "say": "The whole school calls me Boomerang.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Then a drifter came into town.",
+   "at": "street",
+   "shot": "walk",
+   "who": [
+    "dusty"
+   ],
+   "face": "smug",
+   "whip": true,
+   "sound": "riser"
+  },
+  {
+   "say": "His name was Dusty, and he has never blushed in his life.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "dusty"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He'd won every ranch in the valley. / Kind eyes, he told Bo. Kind eyes, he told Ann. / Kind eyes, he told Bo's glass eye.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "dusty"
+   ],
+   "face": "smug",
+   "talk": true,
+   "crowd": "worried"
+  },
+  {
+   "say": "Then he pointed at our ranch. / Noon tomorrow.",
+   "at": "eve",
+   "shot": "close",
+   "who": [
+    "dusty"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "pointUp",
+   "events": [
+    {
+     "word": "ranch",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Lose, and we lose the house. / Dad built that porch himself.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Mom blushes when the weatherman says good morning. / We needed a champion.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The mayor read Dusty a poem. Forty pages. / Dusty yawned. / The mayor blushed at his own rhymes.",
+   "at": "plaza",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "events": [
+    {
+     "word": "rhymes",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "Grandma called him a cutie and pinched his cheek. / He pinched hers back. / She's still pink.",
+   "at": "plaza",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "dusty"
+   ],
+   "face": "hollowShock",
+   "others": "smug"
+  },
+  {
+   "say": "The handsome guard tried next. / He blushed at his own line.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "line",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Then the baker stepped up. Undefeated. / Nice eyebrows, said Dusty. / First loss in nine years.",
+   "at": "plaza",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "loss",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "By noon, Dusty had won the bakery, the well, and the mayor's hat.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "hat",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "Nobody was left but me.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Mom fixed my collar. You look nice, she said. / No, you, I said. / She didn't laugh.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "worried",
+   "others": "deadpan"
+  },
+  {
+   "say": "We met in the middle of the street.",
+   "at": "duel",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "sound": "riser"
+  },
+  {
+   "say": "He went first. / You're brave, kid.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "dusty"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "No, you.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "You've got a good heart. / No, you.",
+   "at": "duel",
+   "shot": "group",
+   "who": [
+    "dusty",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "Twenty minutes. He kept throwing them. I kept bouncing them back.",
+   "at": "duel",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "crowd": "stunned"
+  },
+  {
+   "say": "My ears started getting warm.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Then I noticed something. / He said every line the same way. / Like reading a shopping list.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "list",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Kind eyes, to everyone. Even to a glass eye.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "dusty"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He'd never meant a single compliment. / And nobody had ever meant one back.",
+   "at": "duel",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Every duel he'd ever had, people were aiming. Not meaning.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "So for the first time in my life, I didn't bounce it.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "I said, you've been nice to people all day. / And nobody's been nice back.",
+   "at": "duel",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "And I meant it.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Dusty went red. / Ears first. Then everything.",
+   "at": "duel",
+   "shot": "close",
+   "who": [
+    "dusty"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "red",
+     "label": "BLUSH",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "The street went silent. Then it went wild.",
+   "at": "duel",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "wild",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "Dusty gave every ranch back. / He cried a little. Nobody said anything.",
+   "at": "duel",
+   "shot": "group",
+   "who": [
+    "dusty",
+    "mom"
+   ],
+   "face": "worried",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Now he works on ours. / He says I'm a great boss.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "dusty",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "smug"
+  },
+  {
+   "say": "No, you.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "talk": true,
+   "events": [
+    {
+     "word": "you",
+     "label": "No, You"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#western",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Duels Are Fought With Compliments 🤠 #shorts",
+  "description": "In this world, every argument ends in a duel at noon, with compliments. Blush first, you lose. I can't take a compliment. Then a drifter who never blushes wanted our ranch.",
+  "tiktok_caption": "Every argument ends in a duel at noon. With compliments. I can't take even one 🤠",
+  "instagram_caption": "Blush first, you lose. 🤠\n\nIn this world, arguments are settled with compliments at noon. I can't take one. Now a drifter who has never blushed wants our ranch.",
+  "pinned_comment": "What's the one compliment that would make you lose instantly?"
+ }
+}
