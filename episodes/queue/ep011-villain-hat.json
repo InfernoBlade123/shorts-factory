@@ -1,0 +1,715 @@
+{
+ "id": "ep011-villain-hat",
+ "title": "Every Town Picks A Villain 😈",
+ "voice": "af_heart",
+ "music": "funny",
+ "names": [
+  "Rook",
+  "Polite Villain"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#f2e2b0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a9d8f",
+     "strip": "#f4f2ee",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#2a9d8f",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "rook": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a2a",
+     "trim": "#8a1c1c"
+    },
+    "sleeves": {
+     "color": "#3a2a2a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#8a1c1c"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#d8d4cc"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#7a3ea8",
+     "color2": "#4a2460"
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "watchman": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a4a6a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a4a6a",
+     "trim": "#c8a030"
+    },
+    "sleeves": {
+     "color": "#3a4a6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "ringer": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#8a6a4a"
+    },
+    "sleeves": {
+     "color": "#8a6a4a"
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "mountain": {
+   "set": "volcano",
+   "time": "night"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "gate": {
+   "set": "waterCourtyard",
+   "time": "night"
+  },
+  "hill": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every year the town draws one name from a hat, and that person is the villain.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "pointUp",
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "villain",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "You see, the villain gets a cape, an evil laugh, and permission to break any rule.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Last year the baker was villain. / Salt in the sugar bowl, for a year.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "year",
+     "face": "laugh"
+    }
+   ]
+  },
+  {
+   "say": "The year before, the mayor stole Tuesday. / We still don't know how.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "tuesday",
+     "label": "No Tuesday"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / Nobody else can break a rule. Even if they try.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / In four hundred years, the hat has never picked the wrong person.",
+   "at": "square",
+   "shot": "empty",
+   "who": [],
+   "whip": true,
+   "crowd": "calm"
+  },
+  {
+   "say": "Me? I am the politest person in town.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "I say sorry to doors. I return books early. / I know all four hundred rules by heart.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "gesture": "wave",
+   "events": [
+    {
+     "word": "heart",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "say": "This year, the hat picked me.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "me",
+     "label": "Villain",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "My evil laugh sounds like a hiccup.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "talk": true,
+   "events": [
+    {
+     "word": "hiccup",
+     "face": "mouthSmall",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "My first villain act was a note on the mayor's door. / It said, sorry in advance.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Rook, the blacksmith's son, has practiced his evil laugh since he was six.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "rook"
+   ],
+   "face": "laugh",
+   "talk": true,
+   "gesture": "castUpBoth"
+  },
+  {
+   "say": "He wanted that hat so badly.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "rook",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "nervous"
+  },
+  {
+   "say": "Now everyone calls me the Polite Villain.",
+   "at": "town",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "villain",
+     "label": "Polite Villain"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / Good and polite are not the same thing.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night the mountain woke up.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "sound": "riser",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "At midnight, the sky over the mountain turned orange.",
+   "at": "mountain",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "erupt",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "orange",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The watchman saw it first. / But rule twelve says no shouting after dark.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "watchman"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "So he whispered. / Fire. Fire.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "watchman"
+   ],
+   "face": "mouthSmall",
+   "talk": true,
+   "gesture": "handUpQuick"
+  },
+  {
+   "say": "The gatekeeper knew the river could stop it. / But rule thirty says the river gate stays shut. / He sat down to wait.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "ringer"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "wait",
+     "face": "deadpan",
+     "sound": "clock_tick"
+    }
+   ]
+  },
+  {
+   "say": "The guard wrote a polite letter. / Rule nine says nobody wakes the mayor.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "nervous",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Rook tried to kick the gate open. / His foot stopped an inch from the wood.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "rook"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "stopped",
+     "face": "hollowShock",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "The lava was already in the orchards.",
+   "at": "mountain",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "erupt",
+    "flames"
+   ]
+  },
+  {
+   "say": "And the river gate stayed shut.",
+   "at": "gate",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "That's when Grandma's words made sense. Good and polite are not the same thing.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "thing",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The hat never picks wrong. / It wanted someone who knew every rule, so she'd know which ones to break.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "I put on the cape. / Rule twelve. / I shouted at the gatekeeper to move.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "shouted",
+     "face": "scream",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "My first kick was so gentle, I said sorry to the gate.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "mouthSmall",
+   "events": [
+    {
+     "word": "sorry",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "So I broke rule thirty. / I kicked that gate so hard it cracked.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "events": [
+    {
+     "word": "cracked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The river roared down the old canal, straight into the orchards.",
+   "at": "gate",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "rain"
+   ],
+   "events": [
+    {
+     "word": "roared",
+     "sound": "splash",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "It met the lava. / Hiss. / The lava turned to rock.",
+   "at": "mountain",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "steam",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "hiss",
+     "sound": "hiss"
+    }
+   ]
+  },
+  {
+   "say": "Rule nine. / The noise woke the mayor first.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "scream",
+   "crowd": "panic",
+   "events": [
+    {
+     "word": "first",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The whole town came out in their pyjamas and stared.",
+   "at": "hill",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "whip": true
+  },
+  {
+   "say": "Nobody said a word. / Then Rook started clapping.",
+   "at": "hill",
+   "shot": "group",
+   "who": [
+    "rook",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "nervous",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Now the hat picks me every single year.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "year",
+     "label": "Villain"
+    }
+   ]
+  },
+  {
+   "say": "Rook is my henchman. He does the laugh.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "rook"
+   ],
+   "face": "laugh",
+   "talk": true,
+   "gesture": "castUpBoth"
+  },
+  {
+   "say": "I still say sorry to doors. / And to that gate, every Tuesday.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "rook"
+   ],
+   "face": "dotSmile",
+   "others": "laugh"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#villain",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Town Picks A Villain 😈 #shorts",
+  "description": "In this world, the town draws a villain from a hat every year. This year it picked the politest kid in town. Then the mountain woke up at midnight.",
+  "tiktok_caption": "Every year the town draws its villain from a hat. It picked the politest kid in town 😈 That's me. Sorry.",
+  "instagram_caption": "The hat picked me to be the villain. I say sorry to doors. 😈\n\nThe villain gets a cape, an evil laugh and permission to break any rule. My evil laugh sounds like a hiccup.",
+  "pinned_comment": "Your name comes out of the hat. What's the first rule you're breaking?"
+ }
+}

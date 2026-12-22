@@ -1,0 +1,697 @@
+{
+ "id": "ep019-mountain-pet",
+ "title": "Every Town Raises A Monster 🌋",
+ "voice": "af_heart",
+ "music": "chill",
+ "names": [
+  "Brisk",
+  "Radio"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e0662f"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a8ac8",
+     "color2": "#1c4a7a"
+    },
+    "sleeves": {
+     "color": "#3a8ac8"
+    },
+    "legs": {
+     "color": "#e8dcc0",
+     "shoes": "#1c4a7a"
+    }
+   }
+  },
+  "brisk": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bald",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a8a8a",
+     "trim": "#2a2a2a"
+    },
+    "sleeves": {
+     "color": "#8a8a8a"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#2a2a2a"
+    }
+   }
+  },
+  "keeper": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "rainHat",
+    "color": "#6a6a6a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a8a8a",
+     "trim": "#2a2a2a"
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#6a4a8a",
+     "color2": "#3a2a4a"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "map": {
+   "set": "aerialKingdoms",
+   "time": "day"
+  },
+  "town": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "mountain": {
+   "set": "volcano",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "volcano",
+   "time": "night"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "volcano",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every town raises one monster.",
+   "at": "map",
+   "shot": "wide",
+   "who": [],
+   "sound": "riser"
+  },
+  {
+   "say": "You see, the town over the river raised a storm. / It sleeps in their well.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "fx": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "The coast town raised a fog. / It follows their mayor around like a puppy.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "Ours is the mountain.",
+   "at": "mountain",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "mountain",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And the keepers have one rule. / Keep it quiet, and it stays asleep.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "keeper"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / The keepers' old songbook has one page torn out.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "keeper"
+   ],
+   "face": "blank",
+   "whip": true
+  },
+  {
+   "say": "It's the page for the hundredth year.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "keeper"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Me? I never stop talking.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "I talk in my sleep and underwater. / I narrated my own birthday party, out loud, the whole time.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "castUpBoth"
+  },
+  {
+   "say": "And I know a thousand stories, because nobody ever asked me to stop. / They just left.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "talk": true,
+   "events": [
+    {
+     "word": "left",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "Now everyone calls me Radio.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "radio",
+     "label": "Radio"
+    }
+   ]
+  },
+  {
+   "say": "Brisk, the head keeper's son, hasn't said a word in three years. / He's training.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "brisk"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "The keepers say he'll be the best one ever.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "keeper",
+    "brisk"
+   ],
+   "face": "smug",
+   "others": "blank"
+  },
+  {
+   "say": "Grandpa always says one thing. / Every big thing is a little thing that got scared.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the hundredth year.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "sound": "riser_fear",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The mountain started to grumble. / Then shake. / Then glow.",
+   "at": "night",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "erupt",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "shake",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The keepers went silent, all forty of them. / The mountain grumbled louder.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "keeper"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "louder",
+     "shake": "rumble",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "Brisk sat at the bottom of the mountain and didn't move a muscle. / It spat fire at the farms.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "brisk"
+   ],
+   "face": "blank",
+   "fx": [
+    "erupt",
+    "flames"
+   ]
+  },
+  {
+   "say": "The mayor offered it the town's best goat. / The mountain did not want a goat.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous",
+   "gesture": "presentPlate",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "goat",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The guards yelled at it. / It yelled back.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "scream",
+   "talk": true,
+   "fx": [
+    "erupt",
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "back",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Lava crept toward town.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "erupt",
+    "flames"
+   ]
+  },
+  {
+   "say": "Grandpa's words came back to me. / Every big thing is a little thing that got scared.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "scared",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "One hundred years old. / For a mountain, that's a baby.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "And babies don't want quiet. / They want to know somebody's there.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "I climbed up the mountain and sat at the very top.",
+   "at": "night",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "First, I tried singing. / I'm a terrible singer. / It spat lava at me.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "fx": [
+    "erupt",
+    "embers"
+   ],
+   "events": [
+    {
+     "word": "lava",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "So I just talked.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "About my day. About the baker's hat. / About the time Brisk sneezed during silent practice.",
+   "at": "night",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "castUpBoth"
+  },
+  {
+   "say": "I talked for nine hours.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "sound": "clock_tick"
+  },
+  {
+   "say": "The grumbling slowed. / The glow went soft.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "And just before sunrise, the whole mountain started to snore.",
+   "at": "after",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "smoke"
+   ],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "snore",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "Then Grandpa pulled the missing page out of his sock. / It said one word. Chat.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "grandpa"
+   ],
+   "face": "smug",
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "chat",
+     "label": "Chat"
+    }
+   ]
+  },
+  {
+   "say": "Then Brisk said his first word in three years. / More.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "brisk"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "events": [
+    {
+     "word": "more",
+     "label": "More"
+    }
+   ]
+  },
+  {
+   "say": "Now I visit the mountain every evening and tell it about my day.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "talk": true
+  },
+  {
+   "say": "The keepers sit at the bottom and take notes.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "keeper",
+    "brisk"
+   ],
+   "face": "dotSmile",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Brisk tells it jokes now. / It hasn't laughed yet. / We're a little scared it will.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "brisk",
+    "me"
+   ],
+   "face": "laugh",
+   "others": "nervous",
+   "events": [
+    {
+     "word": "will",
+     "shake": "tremble"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#monster",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Town Raises A Monster 🌋 #shorts",
+  "description": "In this world, every town raises one monster. Ours is the mountain. I never stop talking. Then came the hundredth year.",
+  "tiktok_caption": "Every town raises a monster. Ours is the mountain, and it's starting to glow 🌋",
+  "instagram_caption": "Our town's monster is the mountain. 🌋\n\nIn this world, every town raises one monster. The keepers say keep it quiet and it stays asleep. I never stop talking.",
+  "pinned_comment": "Your town gets to raise one monster. What do you pick, and what do you call it?"
+ }
+}

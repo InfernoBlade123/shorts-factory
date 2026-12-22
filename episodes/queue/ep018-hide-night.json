@@ -1,0 +1,632 @@
+{
+ "id": "ep018-hide-night",
+ "title": "Hide-And-Seek Lasts All Night 🙈",
+ "voice": "af_bella",
+ "music": "tense",
+ "names": [
+  "Vesper",
+  "First"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#3a3a6a",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "vesper": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a2a3a",
+     "trim": "#7a3ea8"
+    },
+    "sleeves": {
+     "color": "#2a2a3a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#7a3ea8"
+    }
+   }
+  },
+  "seeker": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "day": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, once a year, the whole town plays hide-and-seek until sunrise.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "sunrise",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Whoever is found last becomes mayor.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "mayor",
+     "label": "Mayor"
+    }
+   ]
+  },
+  {
+   "say": "You see, our mayor won by hiding in a chimney for nine hours.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The baker once hid inside his own bread oven. / It was off. Mostly.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "And there's one rule. / Come out before you're found, and you're out forever. No mayor, ever.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "seeker"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / Under the town run old mine tunnels, and nobody has the map.",
+   "at": "field",
+   "shot": "empty",
+   "who": [],
+   "whip": true
+  },
+  {
+   "say": "The best hiding spots are always right on top of them.",
+   "at": "town",
+   "shot": "empty",
+   "who": []
+  },
+  {
+   "say": "Me? I'm the worst hider in history.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Found first, nine years in a row. / Once in four seconds. I was behind a broom.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "broom",
+     "face": "deadpan",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So every year, I end up helping the seeker. / I know every cellar, every well, every loose board in town.",
+   "at": "day",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "The whole school calls me First.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "first",
+     "label": "First"
+    }
+   ]
+  },
+  {
+   "say": "My cousin Vesper is the best hider alive. / She has never been found.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "vesper"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Once she hid so long, everyone forgot and went home.",
+   "at": "day",
+   "shot": "group",
+   "who": [
+    "vesper",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "hollowShock"
+  },
+  {
+   "say": "Mom always says one thing. / Hiding is easy. Being found is the brave part.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came Hide Night. / The whole town hid. I was found first, as usual.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "sound": "clock_tick",
+   "events": [
+    {
+     "word": "first",
+     "label": "First"
+    }
+   ]
+  },
+  {
+   "say": "At midnight, the ground started shaking.",
+   "at": "town",
+   "shot": "empty",
+   "who": [],
+   "sound": "riser_fear",
+   "events": [
+    {
+     "word": "shaking",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The old tunnels were caving in.",
+   "at": "field",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "caving",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And every good hiding spot in town was sitting right on top of them.",
+   "at": "town",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The seeker shouted, game over, everybody out!",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "seeker"
+   ],
+   "face": "scream",
+   "talk": true,
+   "gesture": "castUpBoth",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Nobody came out.",
+   "at": "town",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "smoke"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Out before you're found is out forever. / And everybody thought it was a trick.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "seeker"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The guards searched for four hours. / They found eleven people.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "eleven",
+     "label": "11 Found"
+    }
+   ]
+  },
+  {
+   "say": "The ground cracked again.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "cracked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Then Mom's words finally landed. / Hiding is easy. Being found is the brave part.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "brave",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Nobody would come out. / But nobody ever minds being found.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "And I had nine years of every hiding spot in town.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "My first try, I checked the easy places. Empty. / Everyone had gotten good.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "So I checked the places only a seeker's helper knows. / Cellar. Well. Chimney. Inside the church bell.",
+   "at": "town",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Found you. / Found you. / Found you.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "found",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I found the whole town before sunrise.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Behind us, the square sank into the tunnels.",
+   "at": "square",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "smoke"
+   ],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "sank",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Everyone stood in the field in their pyjamas, counting each other.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "I found Vesper last, inside a hay cart. / She hugged me.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "vesper",
+    "me"
+   ],
+   "face": "hollowShock",
+   "others": "bigHappy"
+  },
+  {
+   "say": "That made Vesper the last one found.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "vesper"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "So now she's mayor.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "vesper"
+   ],
+   "face": "smug",
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "mayor",
+     "label": "Mayor"
+    }
+   ]
+  },
+  {
+   "say": "Her first law made me the seeker. / Nobody calls me First now.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "vesper"
+   ],
+   "face": "bigHappy",
+   "others": "smug"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#survival",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Hide-And-Seek Lasts All Night 🙈 #shorts",
+  "description": "In this world, the whole town plays hide-and-seek until sunrise, and whoever is found last becomes mayor. I'm always found first. Then the ground started shaking.",
+  "tiktok_caption": "Last one found becomes mayor. I once got found in four seconds 🙈",
+  "instagram_caption": "I've been found first nine years in a row. 🙈\n\nIn this world, the whole town plays hide-and-seek until sunrise, and whoever is found last becomes mayor. Then the ground started shaking.",
+  "pinned_comment": "You have until the count of a thousand. Where are you hiding?"
+ }
+}

@@ -1,0 +1,719 @@
+{
+ "id": "ep015-borrowed-crown",
+ "title": "Borrowed Things Get Heavier 🎒",
+ "voice": "af_heart",
+ "music": "tense",
+ "names": [
+  "Marlo",
+  "Backpack"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#c84a8a",
+     "strip": "#f4f2ee",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#c84a8a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2a2440",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "marlo": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#f4f2ee",
+     "color2": "#3fbf7a",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#3fbf7a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "king": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a2a8a",
+     "trim": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    },
+    "sleeves": {
+     "color": "#6a2a8a"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "builder": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c86a2a",
+     "color2": "#6a3414"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  }
+ },
+ "places": {
+  "town": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "castle": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "crack": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "vault": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "road": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "other": {
+   "set": "waterStreet",
+   "time": "golden"
+  },
+  "after": {
+   "set": "fireStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, anything you borrow gets heavier every day you keep it.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "heavier",
+     "shake": "tremble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "You see, a library book three weeks late can crack a table.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "crack",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Dad borrowed the neighbour's ladder in spring. / It's in the lawn now, up to the third step.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "nervous",
+   "gesture": "shrugOut"
+  },
+  {
+   "say": "The mayor borrowed a pen on his first day. / He walks with a limp.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "So there's one rule everybody knows. / Give it back before it's a boulder.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / The castle leans. A little more every year.",
+   "at": "castle",
+   "shot": "empty",
+   "who": [],
+   "whip": true,
+   "events": [
+    {
+     "word": "leans",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "The king says it's the wind.",
+   "at": "castle",
+   "shot": "close",
+   "who": [
+    "king"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "Me? I'm the strongest kid in town.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Not from training. / Six years ago, Grandma borrowed a library book. Then the library moved away.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Nobody knows where, so I carry it in my backpack. Every day.",
+   "at": "town",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "It weighs about as much as a cow now.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "cow",
+     "label": "1 Cow"
+    }
+   ]
+  },
+  {
+   "say": "I can lift a cart. I can't run. / I sit down very carefully.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "carefully",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Kids call me Backpack.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "backpack",
+     "label": "Backpack"
+    }
+   ]
+  },
+  {
+   "say": "Marlo, the town messenger, has never borrowed a thing. / He basically floats.",
+   "at": "town",
+   "shot": "run",
+   "who": [
+    "marlo"
+   ],
+   "face": "bigHappy",
+   "whip": true
+  },
+  {
+   "say": "Grandma said one thing, every time she patted that book. / Everything wants to go home.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the morning the castle cracked.",
+   "at": "crack",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "cracked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The whole hill groaned. / Cracks ran down the main street like lightning.",
+   "at": "town",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "cracks",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The castle was sinking. Fast.",
+   "at": "crack",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The builders propped the walls with beams. / They snapped like breadsticks.",
+   "at": "crack",
+   "shot": "medium",
+   "who": [
+    "builder"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "events": [
+    {
+     "word": "snapped",
+     "shake": "impact",
+     "sound": "hit",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The guards tried to push the tower straight. / The tower pushed back.",
+   "at": "crack",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "back",
+     "face": "scream",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "The king asked everyone to please stop leaning.",
+   "at": "crack",
+   "shot": "close",
+   "who": [
+    "king"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp"
+  },
+  {
+   "say": "Then Marlo ran in with the oldest book in town.",
+   "at": "crack",
+   "shot": "run",
+   "who": [
+    "marlo"
+   ],
+   "face": "hollowShock",
+   "whip": true
+  },
+  {
+   "say": "Three hundred years ago, the first king borrowed a crown from the queen of the next valley.",
+   "at": "crack",
+   "shot": "medium",
+   "who": [
+    "marlo"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "He never gave it back. / The king looked at his shoes.",
+   "at": "crack",
+   "shot": "close",
+   "who": [
+    "king"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Three hundred years of borrowed, under the castle.",
+   "at": "vault",
+   "shot": "empty",
+   "who": [],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I patted my backpack, the way Grandma used to. / Everything wants to go home.",
+   "at": "crack",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "home",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "A borrowed thing is heavy because it's in the wrong place. / Carry it home, and it gets lighter.",
+   "at": "crack",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "That night, Marlo and I broke into the royal vault.",
+   "at": "vault",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "Marlo picked the lock. / I climbed down to the crown. / It had sunk through three floors.",
+   "at": "vault",
+   "shot": "medium",
+   "who": [
+    "marlo"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "floors",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "At first, I couldn't even tip it.",
+   "at": "vault",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "tip",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "So I turned toward the next valley and lifted again. / It moved.",
+   "at": "vault",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "events": [
+    {
+     "word": "moved",
+     "face": "hollowShock",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Every step toward home, it got lighter.",
+   "at": "road",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "By the border, it weighed about as much as a sheep. / By sunrise, about as much as a hat.",
+   "at": "road",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "hat",
+     "label": "1 Hat"
+    }
+   ]
+  },
+  {
+   "say": "Marlo ran it the last mile.",
+   "at": "other",
+   "shot": "run",
+   "who": [
+    "marlo"
+   ],
+   "face": "bigHappy",
+   "whip": true
+  },
+  {
+   "say": "Back in our town, the castle stood up straight.",
+   "at": "castle",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "straight",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Nobody said a word. The king took off his hat.",
+   "at": "castle",
+   "shot": "group",
+   "who": [
+    "king",
+    "me"
+   ],
+   "face": "hollowShock",
+   "others": "smug",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Now the crown visits us one week every summer. / We give it back on day six.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "Grandma's book? I walked till my backpack got light. / Found the library. The late fee was four thousand coins.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "hollowShock",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "coins",
+     "sound": "money"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#heist",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Borrowed Things Get Heavier 🎒 #shorts",
+  "description": "In this world, anything you borrow gets heavier every day you keep it. I've carried my grandma's library book for six years. Then the castle started sinking.",
+  "tiktok_caption": "Borrowed stuff gets heavier every day. My grandma's library book is six years late 🎒",
+  "instagram_caption": "That library book now weighs about as much as a cow. 🎒\n\nIn this world, anything you borrow gets heavier every day you keep it. I've carried Grandma's book for six years. Then the castle started sinking.",
+  "pinned_comment": "What's the thing you borrowed and never gave back? How heavy would it be by now?"
+ }
+}

@@ -1,0 +1,717 @@
+{
+ "id": "ep014-chore-levels",
+ "title": "Every Chore Levels You Up ⬆️",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Thorne",
+  "Dustpan"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#e8b020",
+     "strip": "#1c1c22",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#1c1c22",
+     "cuff": "#e8b020"
+    },
+    "legs": {
+     "color": "#3a5a8a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "thorne": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#c8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#3a6ac8"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#3a6ac8",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#4a6a3a",
+     "color2": "#2a3a20"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "hall": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "far": {
+   "set": "volcano",
+   "time": "dusk"
+  },
+  "ash": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "ashstreet": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every chore levels you up.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "levels",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "You see, Mom is a level eighty dishwasher.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "eighty",
+     "label": "Lv 80 Dishes",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Dad is level forty at mowing and level two at laundry.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "nervous",
+   "gesture": "shrugOut",
+   "events": [
+    {
+     "word": "laundry",
+     "label": "Lv 2 Laundry",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The mayor is level ninety-nine at shaking hands. It's all he does.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "reachForward",
+   "crowd": "calm"
+  },
+  {
+   "say": "And there's only one rule. / You only level what you actually do.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandpa"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / In the town hall, there's a glass case nobody opens.",
+   "at": "hall",
+   "shot": "empty",
+   "who": [],
+   "whip": true
+  },
+  {
+   "say": "Something long hides under a sheet. / The sign says, level one hundred only. Emergencies.",
+   "at": "hall",
+   "shot": "group",
+   "who": [
+    "guard",
+    "mayor"
+   ],
+   "face": "deadpan",
+   "others": "blank"
+  },
+  {
+   "say": "Me? I'm level one at almost everything.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Cooking, level one. Laundry, level one. / Making my bed, level zero, somehow.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "gesture": "shrugOut",
+   "events": [
+    {
+     "word": "zero",
+     "face": "hollowShock",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "But I sweep.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I sweep the porch morning, noon and night, because it's the only chore I like.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "I'm level ninety-seven at sweeping.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "ninety-seven",
+     "label": "Lv 97 Sweep",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Kids think it's hilarious. / Ninety-seven levels in the most boring chore there is.",
+   "at": "square",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "cheer"
+  },
+  {
+   "say": "So now I'm Dustpan.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "dustpan",
+     "label": "Dustpan"
+    }
+   ]
+  },
+  {
+   "say": "Thorne from my class is level fifty at everything. / Every chore, perfectly even. Teachers love him.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "thorne"
+   ],
+   "face": "smug",
+   "gesture": "wave",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Grandpa always says one thing. / Pick one thing and do it till it's boring. Then keep going.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the day the sky went grey.",
+   "at": "ash",
+   "shot": "empty",
+   "who": [],
+   "sound": "riser",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "A mountain three valleys away blew its top, and the wind brought the ash to us.",
+   "at": "far",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "erupt",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "top",
+     "shake": "rumble",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Grey snow. For three days.",
+   "at": "ash",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "smoke",
+    "embers"
+   ]
+  },
+  {
+   "say": "Roofs groaned. Wells filled up. / The streets disappeared.",
+   "at": "ashstreet",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Thorne shovelled a path with his level fifty shovelling. / By lunch, it was gone again.",
+   "at": "ashstreet",
+   "shot": "medium",
+   "who": [
+    "thorne"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "gone",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The guards held up the roofs with level seventy lifting. / Their arms gave out by dark.",
+   "at": "ash",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "The mayor shook everybody's hand, very firmly. / It didn't help.",
+   "at": "ash",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "dad"
+   ],
+   "face": "bigHappy",
+   "others": "deadpan",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Then the town hall roof cracked.",
+   "at": "hall",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "cracked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Grandpa's words finally clicked. Do it till it's boring. Then keep going.",
+   "at": "ash",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "going",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Level fifty at everything is still level fifty. / That case wasn't meant for someone good at lots.",
+   "at": "ash",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "It was made for someone who'd done one thing ten thousand times.",
+   "at": "ash",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "I broke the glass. / It was a broom.",
+   "at": "hall",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "glass",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "My first swing, nothing. It wouldn't even move.",
+   "at": "hall",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castForward",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "Level ninety-seven wasn't enough.",
+   "at": "hall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "So I ran home and swept. / All night long.",
+   "at": "ashstreet",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Ding. Ding. Ding. / Level one hundred.",
+   "at": "ashstreet",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "ding",
+     "sound": "ding"
+    },
+    {
+     "word": "hundred",
+     "label": "Lv 100",
+     "face": "bigHappy",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "I ran back and swung the broom once. / Whoosh.",
+   "at": "ash",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castForward",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "whoosh",
+     "shake": "impact",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "The whole street came clean, from one end to the other. / Then the square. Then every roof in town.",
+   "at": "street",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "By sunset the ash was a grey hill outside the wall.",
+   "at": "after",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "The whole town just stood there, holding their shovels. / Then Thorne asked me to teach him.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "thorne",
+    "me"
+   ],
+   "face": "nervous",
+   "others": "smug",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Now I'm the town's Head Sweeper. / Thorne is level twelve at sweeping and very proud.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "thorne"
+   ],
+   "face": "bigHappy",
+   "gesture": "cheerLoop",
+   "events": [
+    {
+     "word": "twelve",
+     "label": "Lv 12 Sweep"
+    }
+   ]
+  },
+  {
+   "say": "I'm still level one at laundry. / Mom has noticed.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "nervous"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#gaming",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Chore Levels You Up ⬆️ #shorts",
+  "description": "In this world, every chore you do levels you up. I'm level one at everything except sweeping. Then the ash came.",
+  "tiktok_caption": "Every chore levels you up. I'm level one at almost everything, and ninety-seven at sweeping ⬆️",
+  "instagram_caption": "Level 97 at sweeping. Level 1 at everything else. ⬆️\n\nKids at school call me Dustpan. Then the sky went grey.",
+  "pinned_comment": "What chore would you actually be a high level at? Be honest."
+ }
+}

@@ -1,0 +1,744 @@
+{
+ "id": "ep012-midnight-door",
+ "title": "Never Open The Midnight Door 🚪",
+ "voice": "am_fenrir",
+ "music": "tense",
+ "names": [
+  "Tobin",
+  "Doorknob"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "beanie",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#c8282c",
+     "color2": "#2a1414"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#2a3a5a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "tobin": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "tufts",
+    "color": "#f2d27a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a5a3a",
+     "trim": "#c8a030"
+    },
+    "sleeves": {
+     "color": "#3a5a3a"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#5a3a20"
+    }
+   }
+  },
+  "captain": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#f2d27a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#6a6a7a",
+     "color2": "#3a3a4a"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "day": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, at midnight, something knocks on every door, three times, and you never open it.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "sound": "riser_fear",
+   "events": [
+    {
+     "word": "knocks",
+     "sound": "hit",
+     "shake": "tremble"
+    },
+    {
+     "word": "times",
+     "sound": "hit",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "You see, Grandma sleeps with a chair under the handle.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "deadpan",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Dad sleeps in earmuffs. / The baker nailed his door shut and uses the window.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "baker",
+     "who": "dad",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / Three knocks, no answer.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandpa"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / Some nights, only one house gets knocked.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "whip": true,
+   "events": [
+    {
+     "word": "knocked",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And by morning, that house is a mess. / A burst pipe. A fallen chimney. Everyone blames the knocker.",
+   "at": "day",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "worried",
+   "gesture": "shrugOut"
+  },
+  {
+   "say": "Nobody talks about it.",
+   "at": "day",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Me? I don't sleep much.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I sleep on the floor by our front door, with a notebook.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Every knock, every house, every night. / Four years of them.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "four",
+     "sound": "clock_tick"
+    }
+   ]
+  },
+  {
+   "say": "And the knocker always knocks exactly three times. / Never four.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "four",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "Kids at school say I'm cursed.",
+   "at": "square",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm"
+  },
+  {
+   "say": "Now everyone calls me Doorknob.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "doorknob",
+     "label": "Doorknob"
+    }
+   ]
+  },
+  {
+   "say": "Tobin, the guard captain's son, has never flinched at a knock in his life.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "tobin"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "armsUp"
+  },
+  {
+   "say": "Grandpa always says one thing. / If it wanted in, it wouldn't knock.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the night every door in town got knocked at once.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "knocked",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "And it didn't stop. / Bang, bang, bang. Every house. Over and over.",
+   "at": "street",
+   "shot": "reveal",
+   "who": [],
+   "events": [
+    {
+     "word": "bang",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "The whole town hid under their beds.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "scream"
+  },
+  {
+   "say": "Tobin's dad climbed out a window with a lantern. / The street was empty.",
+   "at": "street",
+   "shot": "walk",
+   "who": [
+    "captain"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "empty",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "Nobody looked up.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "scream"
+  },
+  {
+   "say": "Grandma pushed a second chair under the handle.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Tobin hid in a closet. / He wasn't flinching. He was shaking.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "tobin"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "shaking",
+     "face": "scream",
+     "shake": "tremble"
+    }
+   ]
+  },
+  {
+   "say": "I opened my notebook. Four years of knocks.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I read Grandpa's words again. / If it wanted in, it wouldn't knock.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "events": [
+    {
+     "word": "knock",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So why knock? / Every knocked house broke. It wanted them out. / Tonight, it wanted everyone out.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "So I did the one thing you never do. / I opened the door.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "door",
+     "sound": "riser"
+    }
+   ]
+  },
+  {
+   "say": "Nobody there. / Just smoke.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The hayfields were on fire, and the wind was blowing the smoke straight into town.",
+   "at": "field",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "flames",
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "fire",
+     "sound": "hit",
+     "shake": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "Nobody was getting out.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "I ran to the first house and knocked. Three times.",
+   "at": "street",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "knocked",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Nobody answered. Of course they didn't.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Three knocks, no answer. / But nobody ever made a rule about four.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Knock, knock, knock, knock.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "knock",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "The door opened. / Tobin.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "tobin",
+    "me"
+   ],
+   "face": "hollowShock",
+   "others": "grittedAngry",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "I knocked four times on every door in town. / Tobin took the other side of the street.",
+   "at": "street",
+   "shot": "run",
+   "who": [
+    "tobin"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "smoke"
+   ],
+   "crowd": "worried"
+  },
+  {
+   "say": "The whole town walked through the smoke in their socks, all the way to the river.",
+   "at": "field",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Behind us, the fire ate the fields and stopped at the water.",
+   "at": "field",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "flames",
+    "smoke"
+   ],
+   "crowd": "stunned",
+   "sound": "hiss"
+  },
+  {
+   "say": "Nobody said anything. / Then, from the empty town, three soft knocks. / Checking.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "me",
+    "tobin"
+   ],
+   "face": "hollowShock",
+   "others": "hollowShock",
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "knocks",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Now every door in town has a sign. / Knock four times.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "four",
+     "label": "Knock x4"
+    }
+   ]
+  },
+  {
+   "say": "The knocker still comes at midnight. / Now we open the door and say thank you.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "tobin"
+   ],
+   "face": "dotSmile",
+   "others": "happyArcs"
+  },
+  {
+   "say": "Grandma still sleeps with the chair. / She says it's for sitting.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "smug",
+   "talk": true
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#horrorstory",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Never Open The Midnight Door 🚪 #shorts",
+  "description": "In this world, something knocks on every door at midnight, and you never open it. I keep a notebook of every knock. Then every door in town got knocked at once.",
+  "tiktok_caption": "Three knocks at midnight, no answer. That's the rule 🚪 Then every door got knocked at once.",
+  "instagram_caption": "Three knocks at midnight. You never answer. 🚪\n\nI sleep by our front door with a notebook: every knock, every house, every night. Then one night the knocking didn't stop.",
+  "pinned_comment": "Three knocks at midnight. Are you really never opening that door?"
+ }
+}

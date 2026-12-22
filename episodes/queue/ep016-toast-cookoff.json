@@ -1,0 +1,715 @@
+{
+ "id": "ep016-toast-cookoff",
+ "title": "Every Argument Ends In A Cook-Off 🍳",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Celeste",
+  "Toast"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#f4f2ee",
+     "color2": "#e8a030",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#e8a030"
+    },
+    "legs": {
+     "color": "#6a4a2a",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "celeste": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#f2e2b0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#f4f2ee",
+     "trim": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#c8282c"
+    }
+   }
+  },
+  "queen": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "bun",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "chef": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "general": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#e8c040"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#8a4a2a",
+     "color2": "#4a2414"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "arena": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "camp": {
+   "set": "nightField",
+   "time": "dusk"
+  },
+  "final": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every argument is settled with a cook-off.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "cook-off",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "You see, my parents named our house plant with a lasagna.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "dad"
+   ],
+   "face": "smug",
+   "others": "angryFrown",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The two halves of town once argued about which way the river flows. / A soup decided it.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "presentPlate",
+   "crowd": "calm"
+  },
+  {
+   "say": "And whoever loses has to agree. / Out loud. With a smile.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "dotSmile",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / Carved into the old judging table, there's one line.",
+   "at": "arena",
+   "shot": "empty",
+   "who": [],
+   "whip": true
+  },
+  {
+   "say": "Taste it like you're six. / Nobody knows why.",
+   "at": "arena",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "mayor"
+   ],
+   "face": "deadpan",
+   "others": "blank",
+   "events": [
+    {
+     "word": "six",
+     "label": "Like You're 6"
+    }
+   ]
+  },
+  {
+   "say": "Me? I make toast.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Just toast. / I've made it every morning since I was four, for my whole family.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "happyArcs",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "I tried soup once. I set the soup on fire.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "fire",
+     "fx": "flame",
+     "sound": "whoosh",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "say": "I've lost every cook-off I ever entered. / Even against my little sister. She made ice.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My nickname is Toast. / It's also my whole menu.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "toast",
+     "label": "Toast"
+    }
+   ]
+  },
+  {
+   "say": "Celeste, the castle chef's daughter, has won two hundred cook-offs in a row.",
+   "at": "arena",
+   "shot": "medium",
+   "who": [
+    "celeste"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Her pies have their own guards.",
+   "at": "arena",
+   "shot": "close",
+   "who": [
+    "celeste"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Grandpa told me once, while I was burning the bread. / The best food tastes like somebody made it for you.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "nervous",
+   "talk": true,
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Then came the morning the army arrived.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "sound": "riser",
+   "crowd": "worried"
+  },
+  {
+   "say": "The kingdom over the mountains marched to our gate. / Their argument? This valley is theirs.",
+   "at": "camp",
+   "shot": "medium",
+   "who": [
+    "general"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "crowd": "worried"
+  },
+  {
+   "say": "No swords. Just a cook-off. / But if we lost, we'd have to agree.",
+   "at": "camp",
+   "shot": "close",
+   "who": [
+    "general"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "agree",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Their judge was their queen, a hundred years old, who hadn't smiled since she was crowned.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "queen"
+   ],
+   "face": "deadpan",
+   "crowd": "worried"
+  },
+  {
+   "say": "Celeste went first. / A seven-layer pie with gold on top.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "celeste"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "gold",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "The queen took one bite. / Fine, she said.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "queen"
+   ],
+   "face": "deadpan",
+   "talk": true
+  },
+  {
+   "say": "The baker made a cake shaped like the castle. / Too sweet.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "bigHappy",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "sweet",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The mayor made his famous soup. / She didn't pick up the spoon.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Their chef made a roast that took three days. / The queen nodded. / We were losing.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "chef"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate",
+   "crowd": "worried",
+   "events": [
+    {
+     "word": "losing",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "I was holding a plate of toast I'd made for my sister.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Then I read the table again. Taste it like you're six.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "six",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Six-year-olds don't want gold. / They want what somebody made them before school.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "And even a queen was six once.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I walked up to the table with my plate.",
+   "at": "final",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "crowd": "stunned"
+  },
+  {
+   "say": "My first try, I panicked and stuck Celeste's gold on it. / Too fancy.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "queen"
+   ],
+   "face": "deadpan",
+   "talk": true,
+   "events": [
+    {
+     "word": "fancy",
+     "face": "angryFrown"
+    }
+   ]
+  },
+  {
+   "say": "So I made one just for her. / Plain toast, a little burnt on one corner, butter right to the edges.",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The queen took one bite. / And stopped.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "queen"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Then she smiled. / For the first time in eighty years.",
+   "at": "final",
+   "shot": "close",
+   "who": [
+    "queen"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "smiled",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Is this for me? she asked. / Just me?",
+   "at": "final",
+   "shot": "medium",
+   "who": [
+    "queen"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "The whole courtyard went silent. / Then the army lined up for toast.",
+   "at": "final",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "They went home that night, full, and agreeing. / Out loud. With a smile.",
+   "at": "camp",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Now I make breakfast at the castle.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Celeste is learning toast. / She's burnt forty in a row.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "celeste",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "laugh",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Last week she beat me in a cook-off. With toast. / I had to agree. Out loud.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "celeste"
+   ],
+   "face": "deadpan",
+   "others": "smug",
+   "events": [
+    {
+     "word": "agree",
+     "label": "With A Smile"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#cooking",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Argument Ends In A Cook-Off 🍳 #shorts",
+  "description": "In this world, every argument is settled with a cook-off. I can only make toast. Then an army showed up with an argument.",
+  "tiktok_caption": "Every argument is a cook-off here. I can only make toast, and an army just showed up 🍳",
+  "instagram_caption": "An army wants our valley. I can only make toast. 🍳\n\nIn this world, every argument is settled with a cook-off, and whoever loses has to agree. Out loud. With a smile.",
+  "pinned_comment": "Your whole town depends on one dish. What are you cooking?"
+ }
+}

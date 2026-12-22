@@ -1,0 +1,804 @@
+{
+ "id": "ep010-lie-flames",
+ "title": "Every Lie Puts Out A Flame 🕯️",
+ "voice": "af_bella",
+ "music": "chill",
+ "names": [
+  "Pell",
+  "Too Much"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#e0662f"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#f2c94c",
+     "color2": "#7a3ea8",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a3ea8"
+    },
+    "legs": {
+     "color": "#2a2440",
+     "shoes": "#f2c94c"
+    }
+   }
+  },
+  "pell": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#5a6470",
+     "trim": "#2a2e36"
+    },
+    "sleeves": {
+     "color": "#5a6470"
+    },
+    "legs": {
+     "color": "#2a2e36",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "home": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "town": {
+   "set": "fireStreet",
+   "time": "dusk"
+  },
+  "fest": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "dark": {
+   "set": "fireStreet",
+   "time": "night"
+  },
+  "after": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, every time someone lies, the nearest flame goes out.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "fx": "flameout",
+     "sound": "pop",
+     "face": "deadpan"
+    }
+   ]
+  },
+  {
+   "say": "You see, when Dad says dinner is almost ready, the oven goes out.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "presentPlate",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "fx": "flameout",
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "say": "When the mayor gives a speech, the street lamps go dark, one by one.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "armsUp",
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "dark",
+     "sound": "pop"
+    },
+    {
+     "word": "one",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And there's only one rule. / Never lie near a fire.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / The lamp over the town hall has burned for three hundred years.",
+   "at": "square",
+   "shot": "empty",
+   "who": [],
+   "whip": true,
+   "crowd": "calm"
+  },
+  {
+   "say": "It only went out once. / Grandma won't say why.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "why",
+     "fx": "flameout",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Me? I can't lie. Not even small ones.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "If you ask how I'm doing, I tell you. / Everything.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "shrugOut",
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "everything",
+     "face": "bigHappy"
+    }
+   ]
+  },
+  {
+   "say": "I told my teacher her hat looked like a soup bowl.",
+   "at": "town",
+   "shot": "group",
+   "who": [
+    "me",
+    "teacher"
+   ],
+   "face": "dotSmile",
+   "others": "disgust",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "And I have never once said I'm fine. / When I'm sad, I say sad.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "My candle has never even flickered.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Kids stopped telling me secrets. Grown-ups stopped asking how I am.",
+   "at": "town",
+   "shot": "wide",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm"
+  },
+  {
+   "say": "Now everyone calls me Too Much.",
+   "at": "town",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "much",
+     "label": "Too Much"
+    }
+   ]
+  },
+  {
+   "say": "Pell from next door never says anything at all. / His candle is the tallest in town.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "pell"
+   ],
+   "face": "blank",
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / A true word is a match.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "Then came Lantern Night, the coldest night in a hundred years.",
+   "at": "fest",
+   "shot": "wide",
+   "who": [],
+   "sound": "riser",
+   "crowd": "cheer",
+   "whip": true
+  },
+  {
+   "say": "Two thousand people in the square, every lantern lit.",
+   "at": "fest",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "cheer",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "The mayor raised his cup and asked, is everyone alright?",
+   "at": "fest",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "armsUp",
+   "crowd": "calm"
+  },
+  {
+   "say": "The whole town smiled and said, fine.",
+   "at": "fest",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "fine",
+     "sound": "riser"
+    }
+   ]
+  },
+  {
+   "say": "Every flame went out. / Even the hall lamp.",
+   "at": "dark",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "out",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Lanterns. Ovens. Every candle in every window.",
+   "at": "dark",
+   "shot": "empty",
+   "who": []
+  },
+  {
+   "say": "The cold came in like water.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The guard struck a match and said, don't worry, it's fine. / Out.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "smug",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "fx": "flameout",
+     "face": "hollowShock",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The baker lit his oven and shouted, nobody panic, we're okay. / Out.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "armsUp",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "fx": "flameout",
+     "face": "scream",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The mayor raised a torch. Under control, he said. / Out.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "fx": "flameout",
+     "face": "nervous",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Pell's mom asked if he was alright. He nodded. / Out.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "pell"
+   ],
+   "face": "blank",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "out",
+     "fx": "flameout",
+     "face": "worried",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "By midnight, nobody could feel their fingers.",
+   "at": "dark",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "That's when Grandma's words made sense. A true word is a match.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "match",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Fine isn't a word. It's a lid. / The whole town had put it on at once.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "I climbed onto the fountain.",
+   "at": "dark",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "crowd": "worried"
+  },
+  {
+   "say": "My first try, I said, it's going to be okay. / Nothing. I didn't know that yet.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "nothing",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "So I said the truest thing I had. / I'm scared.",
+   "at": "dark",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "talk": true,
+   "events": [
+    {
+     "word": "scared",
+     "fx": "flame",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "A spark jumped up in my hand. / I'm cold. My feet hurt. And I am not fine.",
+   "at": "dark",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "fine",
+     "fx": "flame",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "The square went silent.",
+   "at": "fest",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Then the baker said, I burned every loaf this week. / His oven roared back.",
+   "at": "fest",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "events": [
+    {
+     "word": "roared",
+     "fx": "flame",
+     "sound": "whoosh",
+     "face": "bigHappy"
+    }
+   ]
+  },
+  {
+   "say": "The mayor said, I don't know what I'm doing. / Every lantern on the street lit up.",
+   "at": "fest",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried",
+   "talk": true,
+   "events": [
+    {
+     "word": "lit",
+     "fx": "flame",
+     "face": "happyArcs",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Then Pell, very quietly, said, I'm lonely. / His candle burned taller than ever.",
+   "at": "fest",
+   "shot": "close",
+   "who": [
+    "pell"
+   ],
+   "face": "worried",
+   "talk": true,
+   "events": [
+    {
+     "word": "taller",
+     "fx": "flame",
+     "face": "dotSmile"
+    }
+   ]
+  },
+  {
+   "say": "At sunrise, the hall lamp lit itself again.",
+   "at": "fest",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "cheer",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "say": "Now Lantern Night starts with one true thing from everybody. / The mayor's speech is three words long.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "pell"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile",
+   "crowd": "calm"
+  },
+  {
+   "say": "Dad still says dinner is almost ready. / We eat in the dark.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "smug",
+   "others": "deadpan",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "dark",
+     "fx": "flameout",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#mystery",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Lie Puts Out A Flame 🕯️ #shorts",
+  "description": "In this world, every lie puts out the nearest flame. I can't lie at all. Then two thousand people said one word at once.",
+  "tiktok_caption": "Every lie puts out the nearest flame. I can't lie, not even the small ones 🕯️ Then came Lantern Night.",
+  "instagram_caption": "Every lie puts out a flame. My candle has never even flickered. 🕯️\n\nI can't lie at all, so people stopped telling me secrets. Then came the coldest Lantern Night in a hundred years.",
+  "pinned_comment": "Your candle goes out every time you lie. Honestly, how long would yours last?"
+ }
+}

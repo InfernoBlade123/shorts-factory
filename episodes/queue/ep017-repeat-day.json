@@ -1,0 +1,676 @@
+{
+ "id": "ep017-repeat-day",
+ "title": "Bad Days Repeat Until Fixed 🔁",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Clementine",
+  "Again"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#7a3ea8"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#7a3ea8"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#7a3ea8"
+    }
+   }
+  },
+  "clem": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#c8282c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#f4f2ee",
+     "strip": "#c8282c",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "cuff": "#c8282c"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "ott": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "bun",
+    "color": "#a8a4a0"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "driver": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a3a",
+     "color2": "#1c3a1c"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "market": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "bridge": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "fall": {
+   "set": "waterCourtyard",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, a bad day repeats until you fix whatever went wrong.",
+   "at": "square",
+   "shot": "empty",
+   "who": [],
+   "events": [
+    {
+     "word": "repeats",
+     "sound": "clock_tick"
+    }
+   ]
+  },
+  {
+   "say": "You see, Mrs. Ott lived the same Tuesday nine times, until she said sorry to the mailman.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "ott"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "events": [
+    {
+     "word": "sorry",
+     "face": "dotSmile"
+    }
+   ]
+  },
+  {
+   "say": "The baker lived his burnt-cake day for a month. / Now he owns eleven timers.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Only the person stuck remembers. / Everyone else just has a normal day.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "But here's the weird part. / The big clock in the square sometimes ticks backwards. / Just for a second.",
+   "at": "square",
+   "shot": "empty",
+   "who": [],
+   "whip": true,
+   "events": [
+    {
+     "word": "backwards",
+     "sound": "clock_tick"
+    }
+   ]
+  },
+  {
+   "say": "Me? I'm eleven.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "But I mess up so much, I've lived about three thousand extra days.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "gesture": "shrugOut",
+   "events": [
+    {
+     "word": "thousand",
+     "label": "+3,000 Days"
+    }
+   ]
+  },
+  {
+   "say": "So on the inside, I'm basically nineteen.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I know what everyone will say before they say it. / I can juggle. / I know where every dropped coin in town is.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "gesture": "castUpBoth",
+   "events": [
+    {
+     "word": "coin",
+     "sound": "money"
+    }
+   ]
+  },
+  {
+   "say": "But I still spill the milk. Every single morning.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "milk",
+     "sound": "splash",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "My family calls me Again. / As in, oh no, not again.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "deadpan",
+   "others": "nervous",
+   "events": [
+    {
+     "word": "again",
+     "who": "me",
+     "label": "Again"
+    }
+   ]
+  },
+  {
+   "say": "Clementine from school has never repeated a day in her life. / Perfect grades. Perfect shoes.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "clem"
+   ],
+   "face": "smug",
+   "gesture": "wave"
+  },
+  {
+   "say": "Dad always says one thing, usually while mopping up my milk. / Fix the small thing first.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "nervous",
+   "talk": true
+  },
+  {
+   "say": "Then came the day the bridge fell.",
+   "at": "fall",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "fell",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "At noon, the old river bridge broke in half, with forty people on it.",
+   "at": "fall",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "half",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And I woke up. / Same morning. / Milk.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "milk",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "Loop two, I warned the mayor. / He laughed and gave me a sticker.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "laugh",
+   "talk": true
+  },
+  {
+   "say": "Loop nine, I put up a sign. / Forty people walked around it.",
+   "at": "bridge",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "crowd": "calm"
+  },
+  {
+   "say": "Loop forty, I tried to hold the bridge up myself. / I'm eleven.",
+   "at": "fall",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "events": [
+    {
+     "word": "eleven",
+     "face": "hollowShock",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Loop two hundred, I told everyone the truth. / They thought it was a play, and clapped.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Four hundred loops. / The bridge fell every time.",
+   "at": "fall",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "fell",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "On loop four hundred and one, I sat in the kitchen, staring at the milk.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Fix the small thing first. / I'd been fixing the bridge. The bridge was the big thing.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "events": [
+    {
+     "word": "first",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So I traced it back, minute by minute. / Every loop, the same chain.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I spill the milk. / Dad runs out to buy more. / He bumps into the cart driver.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "dad",
+    "driver"
+   ],
+   "face": "nervous",
+   "others": "angryFrown",
+   "events": [
+    {
+     "word": "bumps",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The driver drops his map and takes the wrong road. / At noon, his stone cart hits the old bridge.",
+   "at": "bridge",
+   "shot": "medium",
+   "who": [
+    "driver"
+   ],
+   "face": "worried",
+   "whip": true
+  },
+  {
+   "say": "Every loop, the bridge fell because of my milk.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "On loop four hundred and two, I picked up the jug. / Slowly.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "I got so careful, I dropped the cereal instead. / Dad ran out for cereal.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "scream",
+   "events": [
+    {
+     "word": "cereal",
+     "shake": "impact",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Loop four hundred and three. / Both hands. / Not one drop.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "drop",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Dad stayed home and read the paper.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "happyArcs"
+  },
+  {
+   "say": "At noon, forty people crossed the old bridge. / Nothing happened.",
+   "at": "bridge",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Nobody clapped. Nobody knew.",
+   "at": "bridge",
+   "shot": "group",
+   "who": [
+    "me",
+    "clem"
+   ],
+   "face": "dotSmile",
+   "others": "blank",
+   "crowd": "calm"
+  },
+  {
+   "say": "Then the square clock ticked forward, not back. / Tomorrow.",
+   "at": "square",
+   "shot": "empty",
+   "who": [],
+   "events": [
+    {
+     "word": "tomorrow",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Now I pour the milk every morning. Very slowly.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Clementine just had her first repeat. / It's a Tuesday. She's on day nine.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "clem",
+    "me"
+   ],
+   "face": "scream",
+   "others": "smug",
+   "events": [
+    {
+     "word": "nine",
+     "who": "clem",
+     "label": "Day 9"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#timeloop",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Bad Days Repeat Until Fixed 🔁 #shorts",
+  "description": "In this world, a bad day repeats until you fix whatever went wrong. I've lived three thousand extra days. Then came the day the bridge fell.",
+  "tiktok_caption": "Bad days repeat here until you fix what went wrong. I've had about three thousand extra 🔁",
+  "instagram_caption": "I'm eleven, but I've lived three thousand extra days. 🔁\n\nIn this world, a bad day repeats until you fix whatever went wrong. Then came the day the bridge fell.",
+  "pinned_comment": "Which day of yours would have repeated the longest, and what would you fix first?"
+ }
+}

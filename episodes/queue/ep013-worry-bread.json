@@ -1,0 +1,733 @@
+{
+ "id": "ep013-worry-bread",
+ "title": "Food Tastes Like Your Feelings 🍞",
+ "voice": "af_bella",
+ "music": "sad",
+ "names": [
+  "Sunny",
+  "Worry Loaf"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#6a3a1e"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#4a8a5a"
+    },
+    "sleeves": {
+     "color": "#4a8a5a"
+    },
+    "legs": {
+     "color": "#e8dcc0",
+     "shoes": "#6a3a1e"
+    }
+   }
+  },
+  "sunny": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#f2c94c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#f4f2ee",
+     "color2": "#f2a030",
+     "bands": 4
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#f2a030",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#c8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "town": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "market": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "fogdusk": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "fog": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "hill": {
+   "set": "nightField",
+   "time": "night"
+  },
+  "oven": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, food tastes like whatever the cook was feeling.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "neutralTalk",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "You see, Mom's pancakes taste like a Monday.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "monday",
+     "face": "disgust"
+    }
+   ]
+  },
+  {
+   "say": "The baker's buns taste like a birthday.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "bigHappy",
+   "gesture": "presentPlate",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Dad once made soup after losing at cards, and we all cried into our bowls.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dad",
+    "mom"
+   ],
+   "face": "worried",
+   "others": "worried"
+  },
+  {
+   "say": "And there's only one rule. / You can't fake it in the oven.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "But here's the weird part. / On the hill above town there's an old bakery where nobody bakes.",
+   "at": "hill",
+   "shot": "empty",
+   "who": [],
+   "whip": true
+  },
+  {
+   "say": "The sign is still on the door. / Worry Bread. Thursdays.",
+   "at": "town",
+   "shot": "medium",
+   "who": [
+    "grandma"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "thursdays",
+     "label": "Thursdays"
+    }
+   ]
+  },
+  {
+   "say": "Me? I worry about everything.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Rain. Bridges. / Whether Dad's okay, every second he's out in the fields.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "gesture": "shrugOut",
+   "events": [
+    {
+     "word": "fields",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "So my bread tastes like worry.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Like waiting by a window. Like a kettle going cold.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "People take one bite and suddenly need to call their mom.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "mom",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Sunny, the baker's daughter, makes bread that tastes like the first day of summer.",
+   "at": "market",
+   "shot": "medium",
+   "who": [
+    "sunny"
+   ],
+   "face": "bigHappy",
+   "gesture": "presentPlate",
+   "crowd": "cheer"
+  },
+  {
+   "say": "Her line goes around the block. / Nobody lines up for mine.",
+   "at": "market",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "deadpan",
+   "crowd": "cheer"
+  },
+  {
+   "say": "The whole market calls me Worry Loaf.",
+   "at": "market",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "loaf",
+     "label": "Worry Loaf"
+    }
+   ]
+  },
+  {
+   "say": "Grandma always says one thing. / Worry is just love with nowhere to go.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "blank",
+   "talk": true
+  },
+  {
+   "say": "Then came the fog.",
+   "at": "fogdusk",
+   "shot": "empty",
+   "who": [],
+   "sound": "riser_fear",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "It rolled down off the hills at dusk, thick as wool.",
+   "at": "fogdusk",
+   "shot": "reveal",
+   "who": [],
+   "fx": [
+    "smoke",
+    "clouds"
+   ]
+  },
+  {
+   "say": "By dark you couldn't see your own hand.",
+   "at": "fog",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Half the town was out that night, and nobody could find their way home.",
+   "at": "fog",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "People walked into walls. Into each other. Into the river, twice.",
+   "at": "fog",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "twice",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "say": "The guards rang the bell. / The fog swallowed the sound.",
+   "at": "fog",
+   "shot": "medium",
+   "who": [
+    "guard"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "swallowed",
+     "face": "hollowShock"
+    }
+   ]
+  },
+  {
+   "say": "The mayor lit torches on every corner. / The fog swallowed those too.",
+   "at": "fog",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "worried",
+   "fx": [
+    "smoke",
+    "handflame"
+   ],
+   "events": [
+    {
+     "word": "too",
+     "fx": "flameout"
+    }
+   ]
+  },
+  {
+   "say": "Sunny baked summer bread all night. / People wandered around happily, completely lost.",
+   "at": "fog",
+   "shot": "medium",
+   "who": [
+    "sunny"
+   ],
+   "face": "bigHappy",
+   "gesture": "presentPlate",
+   "fx": [
+    "smoke"
+   ],
+   "crowd": "calm"
+  },
+  {
+   "say": "And somewhere out there was Dad.",
+   "at": "fog",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "fx": [
+    "smoke"
+   ],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "That's when Grandma's words made sense. Worry is just love with nowhere to go.",
+   "at": "fog",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "go",
+     "face": "neutralTalk",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Grandma used to bake it on Thursdays, when Grandpa walked home late. / Worry smells like someone waiting up.",
+   "at": "fog",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Home, with the lights on.",
+   "at": "fog",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "I ran up the hill to the old bakery and lit the oven.",
+   "at": "hill",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true,
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "My first loaf, I tried to stay calm. / It tasted like nothing.",
+   "at": "oven",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "nothing",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "So I let myself worry. About Dad. About everyone.",
+   "at": "oven",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I baked all night, loaf after loaf, and opened every window.",
+   "at": "oven",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "gesture": "presentPlate",
+   "fx": [
+    "steam"
+   ],
+   "sound": "clock_tick"
+  },
+  {
+   "say": "The smell rolled down the hill into the fog.",
+   "at": "hill",
+   "shot": "wide",
+   "who": [],
+   "fx": [
+    "smoke",
+    "steam"
+   ]
+  },
+  {
+   "say": "At midnight, a shape walked out of the grey. / Dad.",
+   "at": "hill",
+   "shot": "walk",
+   "who": [
+    "dad"
+   ],
+   "face": "hollowShock",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "dad",
+     "face": "bigHappy",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Then the mayor. Then the guards. / Then everyone else, following their noses up the hill.",
+   "at": "hill",
+   "shot": "reveal",
+   "who": [],
+   "crowd": "calm",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Nobody said a word. They just ate.",
+   "at": "hill",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "worried",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Then Sunny took a bite of mine, and cried, and asked for the recipe.",
+   "at": "hill",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "me"
+   ],
+   "face": "worried",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Now the hill bakery is mine. / Worry Bread, Thursdays.",
+   "at": "after",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "gesture": "presentPlate",
+   "events": [
+    {
+     "word": "thursdays",
+     "label": "Thursdays"
+    }
+   ]
+  },
+  {
+   "say": "People buy a loaf before long trips, so they'll come back.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Sunny bakes next to me. / Mom's pancakes still taste like a Monday.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "sunny",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "deadpan"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#cozy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Food Tastes Like Your Feelings 🍞 #shorts",
+  "description": "In this world, food tastes like whatever the cook was feeling. My bread tastes like worry. Then the fog came and nobody could find their way home.",
+  "tiktok_caption": "Food tastes like whatever the cook was feeling. My bread tastes like worry 🍞 Nobody lines up for it.",
+  "instagram_caption": "My bread tastes like worry. 🍞\n\nMom's pancakes taste like a Monday. The baker's buns taste like a birthday. Mine never sold, until the fog came down.",
+  "pinned_comment": "If you baked a loaf today, what would it taste like?"
+ }
+}
