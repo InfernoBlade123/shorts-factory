@@ -1,0 +1,603 @@
+{
+ "id": "ep066-wedding-tears",
+ "title": "One Wedding Cry Can Marry You 💍",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Bastian",
+  "Odette"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "odette": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e87aa8",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#e87aa8"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "chairman": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#6a6e74"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#8a6a3a",
+     "color2": "#3a2a1c"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "groom": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "curly",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "yard": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  },
+  "dusk": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "fireCourtyard",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "My best man speech was about to marry two strangers.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "marry",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Where I live, if exactly two people cry at the same wedding, they're married at sunset.",
+   "at": "yard",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Even if they've never met. / Even if one of them only came for the free chairs.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Three people crying cancels it. / So weddings here have ushers who check for sniffles.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Funerals are fine. Everyone cries. / It's the small weddings you have to watch.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The bride and groom cry together, on purpose, at the vows. / Everybody else holds it in.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "groom"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "My one job today was the fire bowls.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "I'm not a great best man. / I'm a great fire bowl man.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "fx": [
+    "flames"
+   ]
+  },
+  {
+   "say": "Keep them lit. Never cover them. / A covered fire bowl fills the whole yard with smoke.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "smoke",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Then I gave my speech.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "crowd": "calm"
+  },
+  {
+   "say": "It was about the groom's grandad, who taught us both to swim. / I didn't plan for it to be good.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "talk": true
+  },
+  {
+   "say": "It was good.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The groom's mum had to bite her own sleeve.",
+   "at": "yard",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Odette started crying.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "odette"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "crying",
+     "label": "CRYING",
+     "sound": "drip"
+    }
+   ]
+  },
+  {
+   "say": "Odette, who I'd been trying to ask out since spring.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Then the man next to her, who only came for the free chairs, started crying too.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "chairman"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "crying",
+     "label": "CRYING",
+     "sound": "drip"
+    }
+   ]
+  },
+  {
+   "say": "Two people.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "The ushers turned around. Slowly.",
+   "at": "yard",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "One of them wrote both names on a little card.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The sun was about an hour from going down.",
+   "at": "dusk",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I needed a third person to cry. / Anybody.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I told the saddest story I knew. / People clapped.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "talk": true,
+   "crowd": "cheer"
+  },
+  {
+   "say": "I tried crying myself. / Nothing. I was too nervous to cry.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Odette and the chair man were holding hands now. / Sad hands. Wedding hands.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "odette",
+    "chairman"
+   ],
+   "face": "worried",
+   "others": "worried"
+  },
+  {
+   "say": "He was telling her about his chairs. / She was nodding. Through tears.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "chairman"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Then I looked at the fire bowls.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "fx": [
+    "flames"
+   ],
+   "events": [
+    {
+     "word": "bowls",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I took off my jacket. / My best one. My only one.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I threw it over the biggest bowl.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "threw",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Smoke.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ],
+   "events": [
+    {
+     "word": "smoke",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Two hundred guests, all crying at once.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Every wedding in that yard was cancelled. / Except the real one. That had already happened.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Even the ushers gave up and cried with everyone else.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "panic",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "Then the wind came, and blew the smoke away. / Mostly.",
+   "at": "dusk",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "In one corner, there was still a little cloud of it.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "And in it, exactly two people were still crying.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "mayor",
+    "chairman"
+   ],
+   "face": "worried",
+   "others": "worried",
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "The mayor. / And the chair man.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "chairman",
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "others": "worried",
+   "events": [
+    {
+     "word": "mayor",
+     "label": "CRYING"
+    }
+   ]
+  },
+  {
+   "say": "The sun went down.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "down",
+     "sound": "riser"
+    }
+   ]
+  },
+  {
+   "say": "My jacket did not survive.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Odette asked me to dance. / Smoky shirt and all.",
+   "at": "night",
+   "shot": "group",
+   "who": [
+    "odette",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy"
+  },
+  {
+   "say": "The mayor is married to the chair man now.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "She says she's keeping him. / He brought his own chair.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "chairman"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "chair",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#wedding",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "One Wedding Cry Can Marry You 💍 #shorts",
+  "description": "Where I live, if exactly two people cry at the same wedding, they're married at sunset. My best man speech was about to marry two strangers."
+ }
+}

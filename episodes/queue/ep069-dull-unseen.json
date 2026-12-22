@@ -1,0 +1,601 @@
+{
+ "id": "ep069-dull-unseen",
+ "title": "Boring People Can't Be Seen 👀",
+ "voice": "am_fenrir",
+ "music": "sad",
+ "names": [
+  "Wes",
+  "Imani"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#c9a878"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c9a878"
+    },
+    "sleeves": {
+     "color": "#c9a878"
+    },
+    "legs": {
+     "color": "#c9a878",
+     "shoes": "#8a6a3a"
+    }
+   }
+  },
+  "imani": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#e87aa8",
+     "strip": "#e8c040",
+     "trim": "#7ad0e0"
+    },
+    "sleeves": {
+     "color": "#e87aa8",
+     "cuff": "#e8c040"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "yard": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "cell": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "gate": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "The guards just locked my best friend in the mayor's yard. / For being fascinating.",
+   "at": "yard",
+   "shot": "medium",
+   "who": [
+    "imani"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "locked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Here, your eyes only land on the most interesting thing in sight.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Everything else just isn't there.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Magicians here only need one trick. / Be more interesting than your hands.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "When the volcano smokes, parents lose their own kids in the kitchen.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Dull people get walked into. / A lot.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "walked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I'm Wes. / I am the dullest person in town.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "dullest",
+     "label": "DULL"
+    }
+   ]
+  },
+  {
+   "say": "Doors close on me. / Waiters forget me while I'm still ordering.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My own mum calls me Whatsisname. / With love.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Everyone here carries a little hand flame, for the dark. / Doing tricks with it is showing off.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "fx": [
+    "handflame"
+   ]
+  },
+  {
+   "say": "I've never once shown off.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Imani is the opposite. / When she walks down a street, the street stops.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "imani"
+   ],
+   "face": "bigHappy",
+   "crowd": "cheer"
+  },
+  {
+   "say": "She's the only one who ever notices me. / On a good day.",
+   "at": "street",
+   "shot": "group",
+   "who": [
+    "imani",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile"
+  },
+  {
+   "say": "She saves me a seat at lunch. / She's the only reason I ever get lunch.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "The mayor's guards keep falling asleep. / So he locked Imani in his yard, to keep their eyes open.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "She can't leave. / Four guards watch her every second.",
+   "at": "yard",
+   "shot": "group",
+   "who": [
+    "imani",
+    "guard"
+   ],
+   "face": "worried",
+   "others": "blank"
+  },
+  {
+   "say": "But nobody watches me.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I walked straight past the guards, into the yard.",
+   "at": "yard",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Imani jumped.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "imani"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "jumped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Then she grinned, / and whispered, Whatsisname.",
+   "at": "yard",
+   "shot": "close",
+   "who": [
+    "imani"
+   ],
+   "face": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "We tried to make her boring.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "me",
+    "imani"
+   ],
+   "face": "worried",
+   "others": "worried"
+  },
+  {
+   "say": "She talked about carpets for ten minutes. / The guards took notes.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "imani"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "She's just interesting. / She can't help it.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "She tried yawning. / The guards leaned in to watch her yawn.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "So I'd have to be more interesting than her.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "interesting",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I lit both hands.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "handflames"
+   ],
+   "events": [
+    {
+     "word": "lit",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Both flames. In public. / My grandma would have fainted.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "handflames"
+   ]
+  },
+  {
+   "say": "And I danced. / Badly. With everything I had.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "fx": [
+    "handflames"
+   ],
+   "gesture": "cheerLoop"
+  },
+  {
+   "say": "Every eye in the yard swung to me.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "swung",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Even the mayor's. / He dropped his tea.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "dropped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And Imani, now the second most interesting thing in that yard, / was gone.",
+   "at": "dusk",
+   "shot": "close",
+   "who": [
+    "imani"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "She walked out of the gate. / Nobody saw her go.",
+   "at": "dusk",
+   "shot": "walk",
+   "who": [
+    "imani"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The guards locked the gate behind me.",
+   "at": "cell",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "locked",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I was the new act.",
+   "at": "cell",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "act",
+     "label": "NEW ACT"
+    }
+   ]
+  },
+  {
+   "say": "So I sat in the corner, and thought very hard about beige.",
+   "at": "cell",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Beige walls. Beige soup. / A long talk about beige.",
+   "at": "cell",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I stopped moving. / I stopped blinking much.",
+   "at": "cell",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Slowly, the guards stopped looking.",
+   "at": "cell",
+   "shot": "close",
+   "who": [
+    "guard"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "By morning, I walked straight out.",
+   "at": "gate",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Imani was waiting outside the gate.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "imani"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "She was looking for me. / Right past me.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "imani"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I'd made myself so boring, / even she can't find me now.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "She still waits there every evening. / I stand right next to her.",
+   "at": "gate",
+   "shot": "group",
+   "who": [
+    "imani",
+    "me"
+   ],
+   "face": "worried",
+   "others": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#sad",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Boring People Can't Be Seen 👀 #shorts",
+  "description": "Here, your eyes only land on the most interesting thing in sight. I am the dullest person in town. The guards just locked my best friend in the mayor's yard for being fascinating."
+ }
+}

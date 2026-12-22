@@ -1,0 +1,548 @@
+{
+ "id": "ep065-late-yawn",
+ "title": "Anything Not Yawning Isn't Human 🥱",
+ "voice": "af_heart",
+ "music": "tense",
+ "names": [
+  "Hattie",
+  "Ozzie"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a6a3a",
+     "trim": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#3a6a3a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "ozzie": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#7ad0e0"
+    },
+    "sleeves": {
+     "color": "#7ad0e0"
+    },
+    "legs": {
+     "color": "#7ad0e0",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "copy": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "tufts",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#7ad0e0"
+    },
+    "sleeves": {
+     "color": "#7ad0e0"
+    },
+    "legs": {
+     "color": "#7ad0e0",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "mum": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "kitchen": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "day": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "field": {
+   "set": "nightField",
+   "time": "night"
+  }
+ },
+ "beats": [
+  {
+   "say": "I was babysitting one little boy. / There were two of him in the kitchen.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "ozzie",
+    "copy"
+   ],
+   "face": "blank",
+   "others": "blank",
+   "events": [
+    {
+     "word": "two",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Same pyjamas. Same scab on the same knee. / Both of them knew his middle name.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "copy",
+    "ozzie"
+   ],
+   "face": "dotSmile",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Where I live, yawns are catching. / See someone yawn, and your mouth opens. You can't stop it.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "yawn",
+     "face": "eyesClosedTalk"
+    }
+   ]
+  },
+  {
+   "say": "Teachers yawn at the start of every test, to check the class is awake. / Long meetings are mostly a safety check.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Because only people catch a yawn. / Things that just look like people don't.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "don't",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "Nobody says what those things are. / You just yawn at strangers. Politely. Often.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "My nan says they come in when a house is warm, / and nobody is counting heads.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "And a yawn only catches by sight. / You have to see it happen.",
+   "at": "day",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Ozzie is six. He catches every yawn I do. / It's how I get him to bed.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "So I yawned at them.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "yawned",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Both of them yawned back. / At exactly the same time.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "ozzie",
+    "copy"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "eyesClosedTalk",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "So one of them was copying. / And copying fast.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I couldn't ask which one was real. / They'd both just say him.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "His parents were at a wedding two towns away. / Phones off.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I checked the back door. Locked. / I checked the window. Locked.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "So I smiled, and said, let's go outside and look for the moon.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "Both boys took my hands. / One hand was a little bit cold.",
+   "at": "field",
+   "shot": "group",
+   "who": [
+    "me",
+    "ozzie",
+    "copy"
+   ],
+   "face": "nervous",
+   "others": "blank",
+   "events": [
+    {
+     "word": "cold",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "In the dark field, I walked a few steps ahead of them.",
+   "at": "field",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I made sure they could both see my face, and nothing else.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Then I spun round, mid-yawn. / Big. No hand over my mouth.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "spun",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "The first boy yawned straight away. / He couldn't help it.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "ozzie"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "yawned",
+     "label": "REAL"
+    }
+   ]
+  },
+  {
+   "say": "The second boy was looking at the first boy.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "copy"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Waiting to see what he should do.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "copy"
+   ],
+   "face": "blank",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Then it yawned too. / One whole second late.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "copy"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "late",
+     "label": "LATE",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I picked up Ozzie and walked. / Not fast. Things like that chase fast things.",
+   "at": "field",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Behind us, it kept on yawning. / Over and over. Practising.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "copy"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "Getting a little bit faster each time.",
+   "at": "field",
+   "shot": "close",
+   "who": [
+    "copy"
+   ],
+   "face": "eyesClosedTalk",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "I locked the kitchen door and sat against it until his parents got home.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Ozzie fell asleep on my lap. / He'd yawned twice on the way. Real ones.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "His dad came in first. / He yawned. I yawned. Good.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "eyesClosedTalk"
+  },
+  {
+   "say": "Then his mum came in, smiling, and asked how the boys were.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "mum"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "events": [
+    {
+     "word": "boys",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "The boys.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Nobody had told her there were two.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I yawned at her. / Big. No hand.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "She kept smiling at me.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "mum"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Then, one second late, she opened her mouth.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "mum"
+   ],
+   "face": "dotSmile",
+   "events": [
+    {
+     "word": "mouth",
+     "face": "eyesClosedTalk",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#creepy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Anything Not Yawning Isn't Human 🥱 #shorts",
+  "description": "Where I live, yawns are catching, but only for people. I was babysitting one little boy. There were two of him in the kitchen."
+ }
+}

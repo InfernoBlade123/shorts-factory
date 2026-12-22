@@ -1,0 +1,591 @@
+{
+ "id": "ep068-copy-face",
+ "title": "Crushes Copy Your Whole Face 😳",
+ "voice": "af_heart",
+ "music": "chill",
+ "names": [
+  "Freya",
+  "Rafi",
+  "Anouk"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#e8c040",
+     "trim": "#3a2a1c"
+    },
+    "sleeves": {
+     "color": "#e8c040"
+    },
+    "legs": {
+     "color": "#2a4a8a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "rafi": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a4a8a",
+     "strip": "#f4f2ee",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a4a8a",
+     "cuff": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "anouk": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#7a6ac8",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#7a6ac8"
+    },
+    "legs": {
+     "color": "#3a3a50",
+     "shoes": "#c8382c"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "court": {
+   "set": "waterCourtyard",
+   "time": "day"
+  },
+  "class": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "dance": {
+   "set": "waterCourtyard",
+   "time": "golden"
+  },
+  "after": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "I just made the ugliest face of my life, in front of the whole school, with my eyes shut.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust",
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "ugliest",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And I was scared to open them.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "In this world, your face copies the face of whoever you like.",
+   "at": "class",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "They frown, you frown. / They sneeze, you sort of sneeze.",
+   "at": "class",
+   "shot": "group",
+   "who": [
+    "anouk",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "angryFrown"
+  },
+  {
+   "say": "Teachers know every crush in the class by nine in the morning.",
+   "at": "class",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Family photos are a nightmare. / Everybody's doing Grandma.",
+   "at": "class",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Nobody has secrets here. / Just faces.",
+   "at": "class",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Breakups are obvious. / One person just stops doing the other one's eyebrows.",
+   "at": "class",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I've been doing Rafi's eyebrows since September.",
+   "at": "class",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "eyebrows",
+     "label": "RAFI"
+    }
+   ]
+  },
+  {
+   "say": "When he's confused, I'm confused. / When he squints at the board, I squint at nothing.",
+   "at": "class",
+   "shot": "group",
+   "who": [
+    "rafi",
+    "me"
+   ],
+   "face": "angryFrown",
+   "others": "angryFrown"
+  },
+  {
+   "say": "Everyone knows. / Rafi knows.",
+   "at": "class",
+   "shot": "close",
+   "who": [
+    "rafi"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "He has never once mentioned it. / He's polite like that.",
+   "at": "class",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "But there's one thing you can't tell. / When two people like each other, neither face knows who's leading.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "They just move together. Like a mirror.",
+   "at": "court",
+   "shot": "group",
+   "who": [
+    "me",
+    "rafi"
+   ],
+   "face": "dotSmile",
+   "others": "dotSmile"
+  },
+  {
+   "say": "So nobody can tell who started it. / Not even them.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "The school dance was in an hour.",
+   "at": "dance",
+   "shot": "empty",
+   "who": [],
+   "crowd": "calm",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "And Anouk was about to ask Rafi to it.",
+   "at": "dance",
+   "shot": "medium",
+   "who": [
+    "anouk"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Anouk is funny, and tall, / and has never once done anybody's eyebrows.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "anouk"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I had to know if his face ever followed mine.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Because if he didn't like me back, / I'd let her ask him, and stop embarrassing myself.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "But every time I looked at him, mine was busy following his.",
+   "at": "dance",
+   "shot": "group",
+   "who": [
+    "me",
+    "rafi"
+   ],
+   "face": "blank",
+   "others": "blank"
+  },
+  {
+   "say": "I couldn't test it by looking. / So I stopped looking.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "stopped",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I walked into the middle of the courtyard.",
+   "at": "dance",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "crowd": "calm"
+  },
+  {
+   "say": "Everyone was there. / Including him.",
+   "at": "dance",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Someone was eating crisps. Loudly.",
+   "at": "dance",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "I shut my eyes.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Nothing to copy. / For the first time all year, my face was all mine.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "So I used it.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Nose up. Cheeks out. Tongue sideways. / The ugliest pig face a person can make.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust",
+   "events": [
+    {
+     "word": "pig",
+     "label": "PIG FACE",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The courtyard went silent.",
+   "at": "dance",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "Somebody dropped a cup.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "anouk"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "dropped",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "If it didn't work, / I'd be pig girl until the day I graduated.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust"
+  },
+  {
+   "say": "Anouk gasped.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "anouk"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "gasped",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "I opened one eye.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Rafi was making the same pig face.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "rafi"
+   ],
+   "face": "disgust",
+   "events": [
+    {
+     "word": "same",
+     "label": "PIG FACE",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Exactly the same. / Tongue and everything.",
+   "at": "dance",
+   "shot": "group",
+   "who": [
+    "rafi",
+    "me"
+   ],
+   "face": "disgust",
+   "others": "disgust"
+  },
+  {
+   "say": "Anouk went to the dance with someone else.",
+   "at": "dance",
+   "shot": "close",
+   "who": [
+    "anouk"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "We didn't go. / We couldn't.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust"
+  },
+  {
+   "say": "Because now we're stuck.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "rafi"
+   ],
+   "face": "disgust",
+   "others": "disgust"
+  },
+  {
+   "say": "Whatever he does, I do. / Whatever I do, he does.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "rafi",
+    "me"
+   ],
+   "face": "disgust",
+   "others": "disgust"
+  },
+  {
+   "say": "I copy him copying me copying him. / Nobody knows who's leading.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "rafi",
+    "me"
+   ],
+   "face": "disgust",
+   "others": "disgust"
+  },
+  {
+   "say": "It's been like this since Friday. / We're so happy.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust"
+  },
+  {
+   "say": "His mum thinks it's sweet. / My mum took a photo.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "disgust"
+  },
+  {
+   "say": "We cannot eat soup.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "rafi"
+   ],
+   "face": "disgust",
+   "events": [
+    {
+     "word": "soup",
+     "sound": "pop"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#crush",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Crushes Copy Your Whole Face 😳 #shorts",
+  "description": "In this world, your face copies the face of whoever you like. Everyone knows my crush. The only way to find out if he likes me back is to close my eyes."
+ }
+}

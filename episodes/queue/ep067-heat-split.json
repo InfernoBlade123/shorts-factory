@@ -1,0 +1,612 @@
+{
+ "id": "ep067-heat-split",
+ "title": "This Heatwave Splits You In Two 🔥",
+ "voice": "af_bella",
+ "music": "funny",
+ "names": [
+  "Thea"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#c8282c",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "me2": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#c8282c",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "me3": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#c8282c",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "me4": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "ponytail",
+    "color": "#e8c040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c8282c"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#c8282c",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "nb": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "curly",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a3a",
+     "color2": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "nb2": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "curly",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a3a",
+     "color2": "#e8dcc0"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "pool": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "gold": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  },
+  "late": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "By noon, there were four of everybody in the town square.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "four",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Standing in the sun. Smiling at nothing. / Completely stupid.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "nb",
+    "nb2"
+   ],
+   "face": "dotSmile",
+   "others": "dotSmile"
+  },
+  {
+   "say": "Here, when people get too hot, they split in two.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "split",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Two of you. / Each with half your brain.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Dads mow the lawn as a pair. / It takes them all day.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Nobody goes to the beach in July. / Nobody wants to come home in pieces.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "To join back up, you hug your other half. / Easy, if you can find them.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "But if you're still in pieces at midnight, / you stay that way. For good.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "events": [
+    {
+     "word": "midnight",
+     "sound": "clock_tick"
+    }
+   ]
+  },
+  {
+   "say": "I'm a lifeguard at the town pool.",
+   "at": "pool",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Mostly I don't save swimmers. / I save people who stood too long on the hot tiles.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "Every morning, I drill one thing. / Find two matching faces. Push them together. Hug.",
+   "at": "pool",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "reachForward"
+  },
+  {
+   "say": "I could do it in my sleep. / With half a brain.",
+   "at": "pool",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Then the heatwave came.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried",
+   "fx": [
+    "steam"
+   ],
+   "sound": "riser"
+  },
+  {
+   "say": "Then it got hotter.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned",
+   "fx": [
+    "steam"
+   ]
+  },
+  {
+   "say": "The halves split again. / Quarters of people, wandering around, hugging anybody.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "nb",
+    "nb2"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy"
+  },
+  {
+   "say": "A quarter of my neighbor hugged a quarter of the postman. / Nothing happened. Wrong faces.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "nb"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "A quarter of the mayor was giving a speech to a lamp post.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "nb2"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "I shouted at them to find their matches. / They all agreed with me, and wandered off.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "There were two thousand pieces of people in that square. / And one lifeguard.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "So I stopped standing in the shade.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I walked into the middle of the square, and stood in the sun.",
+   "at": "square",
+   "shot": "walk",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "fx": [
+    "steam"
+   ]
+  },
+  {
+   "say": "Pop. / Two of me.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "me",
+    "me2"
+   ],
+   "face": "blank",
+   "others": "blank",
+   "events": [
+    {
+     "word": "pop",
+     "shake": "impact",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "I stayed put. / Pop, pop. Four of me.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "me",
+    "me2",
+    "me3",
+    "me4"
+   ],
+   "face": "blank",
+   "others": "blank",
+   "events": [
+    {
+     "word": "Four",
+     "label": "x4",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Each of us had a quarter of a brain, and one thing in it.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "me3"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Matching faces. Push. Hug.",
+   "at": "square",
+   "shot": "group",
+   "who": [
+    "me",
+    "me2",
+    "me3",
+    "me4"
+   ],
+   "face": "grittedAngry",
+   "others": "grittedAngry",
+   "gesture": "reachForward",
+   "events": [
+    {
+     "word": "Hug",
+     "label": "HUG"
+    }
+   ]
+  },
+  {
+   "say": "We worked that square all afternoon.",
+   "at": "gold",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Grab a nose. Find the same nose. / Shove.",
+   "at": "gold",
+   "shot": "group",
+   "who": [
+    "me2",
+    "nb"
+   ],
+   "face": "grittedAngry",
+   "others": "hollowShock",
+   "gesture": "reachForward"
+  },
+  {
+   "say": "Quarter to quarter. Half to half. / Whole people, blinking, asking why their shirts were damp.",
+   "at": "gold",
+   "shot": "close",
+   "who": [
+    "nb"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "By sunset, the square was full of whole people again.",
+   "at": "gold",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer"
+  },
+  {
+   "say": "Then it was my turn.",
+   "at": "gold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Three of me found each other and hugged.",
+   "at": "gold",
+   "shot": "group",
+   "who": [
+    "me",
+    "me2",
+    "me3"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy",
+   "events": [
+    {
+     "word": "hugged",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "The fourth one wasn't there.",
+   "at": "gold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "She'd wandered off around three. / Following someone with an ice cream.",
+   "at": "gold",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I looked for her until midnight.",
+   "at": "late",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Midnight came.",
+   "at": "late",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none",
+   "events": [
+    {
+     "word": "Midnight",
+     "sound": "heartbeat"
+    }
+   ]
+  },
+  {
+   "say": "I was still holding the ice cream I'd bought to lure her back. / It had melted.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "So now I'm three quarters of me. / For good.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Nobody has noticed. / That's the part that stings.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Sometimes, at the end of our street, a girl in a lifeguard shirt waves at me.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "me4"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "waves",
+     "gesture": "wave"
+    }
+   ]
+  },
+  {
+   "say": "She looks so happy. / She has no idea who I am.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me4"
+   ],
+   "face": "dotSmile"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#summer",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "This Heatwave Splits You In Two 🔥 #shorts",
+  "description": "Here, when people get too hot, they split in two, each with half a brain. By noon there were four of everybody in the town square. And one lifeguard."
+ }
+}
