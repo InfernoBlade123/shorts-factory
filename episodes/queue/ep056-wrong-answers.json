@@ -84,7 +84,7 @@
    "time": "day"
   },
   "tower": {
-   "set": "aerialKingdoms",
+   "set": "fireCourtyard",
    "time": "day"
   },
   "after": {
@@ -94,7 +94,7 @@
  },
  "beats": [
   {
-   "say": "I got thrown out of my final exam with nine minutes left. / For humming.",
+   "say": "I got thrown out of my final exam with thirty minutes left. / For humming.",
    "at": "yard",
    "shot": "medium",
    "who": [
@@ -151,7 +151,7 @@
    "talk": true
   },
   {
-   "say": "Spelling tests are mostly safe. / Mostly. Our gym is still called the jim.",
+   "say": "Spelling tests are mostly safe. / Mostly. One kid spelled desk as duck. He still sits on it.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -225,7 +225,7 @@
    ]
   },
   {
-   "say": "He'd skipped one line. / Every answer was sitting one box too low.",
+   "say": "He held his copy up to the window. He'd skipped one line. / Every answer was sitting one box too low.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -234,7 +234,7 @@
    "face": "hollowShock"
   },
   {
-   "say": "The capital of our country was now seventeen.",
+   "say": "The capital of our country was about to be seventeen.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -243,7 +243,7 @@
    "face": "hollowShock"
   },
   {
-   "say": "The teacher's age was now the Middle Ages.",
+   "say": "The teacher's age was about to be the Middle Ages.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -252,7 +252,7 @@
    "face": "angryFrown"
   },
   {
-   "say": "Our town's population was now a small pond.",
+   "say": "Our town's population was about to be a small pond.",
    "at": "yard",
    "shot": "close",
    "who": [
@@ -464,7 +464,7 @@
    "face": "neutralTalk"
   },
   {
-   "say": "The teacher has asked me, very nicely, to be somewhere else.",
+   "say": "The teacher has asked me, very nicely, to hum somewhere else.",
    "at": "after",
    "shot": "close",
    "who": [
@@ -489,6 +489,9 @@
  ],
  "posts": {
   "youtube_title": "Wrong Exam Answers Come True 📝 #shorts",
-  "description": "At our school, wrong answers come true when the noon bell rings. The smartest kid in class just skipped one line. Every answer is one box too low."
+  "description": "At our school, wrong answers come true when the noon bell rings. The smartest kid in class just skipped one line. Every answer is one box too low.",
+  "tiktok_caption": "At our school, wrong answers come true at noon. Then the smartest kid skipped a line.",
+  "instagram_caption": "Wrong answers come true when the noon bell rings.\nThe best student just put every answer one box too low.",
+  "pinned_comment": "What wrong answer of yours would have caused the biggest disaster?"
  }
 }

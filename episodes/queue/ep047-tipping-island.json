@@ -146,7 +146,7 @@
   },
   {
    "say": "It has always been like this. / Nobody remembers why. We just walk around a lot.",
-   "at": "sky",
+   "at": "west",
    "shot": "close",
    "who": [
     "me"
@@ -155,7 +155,7 @@
   },
   {
    "say": "Twenty extra people on one side, and marbles start rolling. / A hundred, and people start rolling.",
-   "at": "sky",
+   "at": "west",
    "shot": "medium",
    "who": [
     "me"

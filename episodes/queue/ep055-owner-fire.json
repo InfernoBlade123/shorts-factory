@@ -128,7 +128,7 @@
  },
  "beats": [
   {
-   "say": "Seven houses on our street were on fire, and the fire brigade was just standing there. / Politely.",
+   "say": "Seven houses on our street were on fire. / The fire brigade just stood there. / Politely.",
    "at": "street",
    "shot": "wide",
    "who": [],
@@ -180,7 +180,7 @@
    ]
   },
   {
-   "say": "If the owner's out shopping, you wait. / Nobody here owns anything they can't run home to.",
+   "say": "If the owner's out shopping, you wait. / So smart people never buy a house they can't sprint home to.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -430,7 +430,7 @@
    ]
   },
   {
-   "say": "The families ran behind me with buckets, cheering every hiss.",
+   "say": "The families ran behind me with buckets, cheering every splash.",
    "at": "street",
    "shot": "wide",
    "who": [],
@@ -440,7 +440,7 @@
    ]
   },
   {
-   "say": "Then the next house. And the next. / My arms were shaking. My sock was on fire. A little.",
+   "say": "Then the next house. And the next. / My arms were shaking. My sock caught fire. / Luckily, it was my sock.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -480,7 +480,7 @@
    ]
   },
   {
-   "say": "Hiss. / Out.",
+   "say": "Splash. / Out.",
    "at": "street",
    "shot": "empty",
    "who": [],
@@ -522,7 +522,7 @@
    "face": "smug"
   },
   {
-   "say": "Mr. Gristle says it was a terrible deal. / Mr. Gristle shook on it.",
+   "say": "Mr. Gristle says it was a terrible deal. / He did shake on it, though.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -584,6 +584,9 @@
  ],
  "posts": {
   "youtube_title": "Burning Houses Only Obey Owners 🔥 #shorts",
-  "description": "Where I live, only the owner can put out a fire. Seven houses on our street were burning, and the man who owns them all wouldn't lift a bucket."
+  "description": "Where I live, only the owner can put out a fire. Seven houses on our street were burning, and the man who owns them all wouldn't lift a bucket.",
+  "tiktok_caption": "Seven houses burning and only the owner can put them out. He said let them burn.",
+  "instagram_caption": "Only the owner can put out a fire here.\nSeven houses are burning, and their owner won't lift a bucket.",
+  "pinned_comment": "You have seven coins and seven houses are burning. What do you offer Mr. Gristle?"
  }
 }

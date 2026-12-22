@@ -92,6 +92,10 @@
   "court": {
    "set": "fireCourtyard",
    "time": "golden"
+  },
+  "shoplate": {
+   "set": "kitchen",
+   "time": "golden"
   }
  },
  "beats": [
@@ -302,7 +306,7 @@
    "sound": "heartbeat"
   },
   {
-   "say": "So I bet him. / A race to the pawn shop.",
+   "say": "So I bet him. / First one to slap the pawn shop counter.",
    "at": "late",
    "shot": "close",
    "who": [
@@ -312,7 +316,7 @@
    "talk": true
   },
   {
-   "say": "Loser pays off whatever ticket is in his pocket.",
+   "say": "If I win, he pays off the ticket in his pocket. / If he wins, he gets my shoes.",
    "at": "late",
    "shot": "close",
    "who": [
@@ -383,7 +387,7 @@
    ]
   },
   {
-   "say": "He had no memory of ever falling for it. / So he turned around.",
+   "say": "He didn't know it was number sixty-two. / So he turned around.",
    "at": "late",
    "shot": "close",
    "who": [
@@ -393,7 +397,7 @@
   },
   {
    "say": "I slid under his arm and slapped the counter.",
-   "at": "shop",
+   "at": "shoplate",
    "shot": "medium",
    "who": [
     "me"
@@ -408,7 +412,7 @@
   },
   {
    "say": "He'd lost. / He paid off his ticket, grumbling. Three coins.",
-   "at": "shop",
+   "at": "shoplate",
    "shot": "group",
    "who": [
     "casper",
@@ -419,7 +423,7 @@
   },
   {
    "say": "Then his face changed.",
-   "at": "shop",
+   "at": "shoplate",
    "shot": "close",
    "who": [
     "casper"
@@ -429,7 +433,7 @@
   },
   {
    "say": "He remembered everything. The raft. The fight. / Every time I'd said, look, your mom's here.",
-   "at": "shop",
+   "at": "shoplate",
    "shot": "close",
    "who": [
     "casper"
@@ -448,7 +452,7 @@
    "others": "laugh"
   },
   {
-   "say": "We're friends again. / I gave the bike back.",
+   "say": "We're friends again. / I gave back the bike. And the truth.",
    "at": "court",
    "shot": "medium",
    "who": [
@@ -491,6 +495,9 @@
  ],
  "posts": {
   "youtube_title": "Never Pawn What You Love 🎟️ #shorts",
-  "description": "In this world, you can pawn anything you own, even a memory. After our fight, my best friend pawned every memory of me. Today is day seven."
+  "description": "In this world, you can pawn anything you own, even a memory. After our fight, my best friend pawned every memory of me. Today is day seven.",
+  "tiktok_caption": "My best friend pawned every memory of me. The shop shuts at sunset.",
+  "instagram_caption": "My best friend asked me who I was.\nHe pawned every memory of me, and today is the last day to get them back.",
+  "pinned_comment": "What memory would you pawn, and would you really buy it back?"
  }
 }

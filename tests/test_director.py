@@ -179,3 +179,17 @@ def test_a_label_for_someone_else_turns_a_tight_shot_to_them(episode):
     b0 = ranges[ep["beats"].index(beat)][0]
     shot = max((s for s in story["shots"] if s["cue"] <= b0 + 1), key=lambda s: s["cue"])
     assert any(v["type"] == "label" and v["text"] == "Day 9" for v in shot.get("vfx", []))
+
+
+def test_nobody_can_stand_on_the_map_set(episode):
+    # aerialKingdoms is a bird's-eye map with no people: a beat that puts someone there is an error
+    import copy
+    from pipeline.director import check_episode
+    ep = copy.deepcopy(episode)
+    ep["places"]["map"] = {"set": "aerialKingdoms", "time": "day"}
+    beat = next(b for b in ep["beats"] if b.get("who"))
+    beat["at"] = "map"
+    assert any("aerialKingdoms" in e for e in check_episode(ep))
+    beat["who"], beat["shot"] = [], "wide"
+    beat.pop("events", None)
+    assert not any("aerialKingdoms" in e for e in check_episode(ep))

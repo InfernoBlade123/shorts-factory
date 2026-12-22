@@ -1,6 +1,6 @@
 {
  "id": "ep058-ten-chimes",
- "title": "Never Trust The Town Clock 🕰️",
+ "title": "Ten Chimes And You Drop 🕰️",
  "voice": "am_fenrir",
  "music": "tense",
  "names": [
@@ -100,7 +100,7 @@
    "time": "day"
   },
   "tower": {
-   "set": "aerialKingdoms",
+   "set": "fireCourtyard",
    "time": "day"
   },
   "street": {
@@ -110,7 +110,7 @@
  },
  "beats": [
   {
-   "say": "In my town, our bodies obey the town clock.",
+   "say": "In my town, the clock chimes three times a day, and our bodies obey it.",
    "at": "square",
    "shot": "wide",
    "who": [],
@@ -123,7 +123,7 @@
    ]
   },
   {
-   "say": "Seven chimes, and everyone wakes up. / Noon, and everyone starts chewing, even with nothing in their mouth.",
+   "say": "Seven chimes, and everyone wakes up. / Twelve, and everyone starts chewing, even with nothing in their mouth.",
    "at": "square",
    "shot": "medium",
    "who": [
@@ -132,7 +132,7 @@
    "face": "neutralTalk"
   },
   {
-   "say": "Ten chimes, and you drop. Wherever you are. / Asleep until seven.",
+   "say": "Ten chimes, at night, and you drop. Wherever you are. / Asleep until seven.",
    "at": "square",
    "shot": "close",
    "who": [
@@ -279,7 +279,7 @@
    "talk": true
   },
   {
-   "say": "I dragged Grandma outside. / That took ten minutes. There were three hundred more people.",
+   "say": "I turned off her stove and dragged Grandma outside. / That took ten minutes. There were three hundred more people.",
    "at": "home",
    "shot": "group",
    "who": [
@@ -303,7 +303,7 @@
    "whip": true
   },
   {
-   "say": "The big hand was heavier than a door. / I pushed. It didn't budge.",
+   "say": "The hour hand was heavier than a door. / I pushed. It didn't budge.",
    "at": "tower",
    "shot": "close",
    "who": [
@@ -355,7 +355,7 @@
    "face": "grittedAngry"
   },
   {
-   "say": "My arms were screaming. / Somewhere below me, a pot was still smoking.",
+   "say": "My arms were screaming. / Somewhere below me, other pots were smoking.",
    "at": "tower",
    "shot": "close",
    "who": [
@@ -364,7 +364,7 @@
    "face": "worried"
   },
   {
-   "say": "The hand groaned. / It swung all the way round, to seven.",
+   "say": "The hand groaned. / It dropped, down from ten, to seven.",
    "at": "tower",
    "shot": "medium",
    "who": [
@@ -418,7 +418,7 @@
    "face": "bigHappy"
   },
   {
-   "say": "I set the clock right, and climbed down, still full of weights.",
+   "say": "I wound it back to the right time without a single chime, and climbed down.",
    "at": "square",
    "shot": "walk",
    "who": [
@@ -475,7 +475,7 @@
    "sound": "heartbeat"
   },
   {
-   "say": "He stood under a lamp and looked straight up at my window.",
+   "say": "He stood under a lamp, tapped the cotton in his ear, and looked straight up at my window.",
    "at": "street",
    "shot": "close",
    "who": [
@@ -509,7 +509,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Never Trust The Town Clock 🕰️ #shorts",
-  "description": "In my town, our bodies obey the town clock. Ten chimes, and you drop asleep wherever you are. Last Friday, just after one in the afternoon, the clock struck ten."
+  "youtube_title": "Ten Chimes And You Drop 🕰️ #shorts",
+  "description": "In my town, our bodies obey the town clock. Ten chimes, and you drop asleep wherever you are. Last Friday, just after one in the afternoon, the clock struck ten.",
+  "tiktok_caption": "Ten chimes and the whole town drops asleep. Today it happened at one in the afternoon.",
+  "instagram_caption": "In my town, ten chimes knock you out.\nLast Friday the clock struck ten just after lunch.",
+  "pinned_comment": "Who do you think the man under the lamp is, and what does he want?"
  }
 }

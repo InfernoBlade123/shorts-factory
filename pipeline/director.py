@@ -680,6 +680,8 @@ def check_episode(ep: dict) -> list[str]:
         for ch in beat.get("who", []):
             if ch not in ep.get("cast", {}):
                 errs.append(f"beat {n}: '{ch}' is not in the cast")
+        if beat.get("who") and ep.get("places", {}).get(beat.get("at"), {}).get("set") == "aerialKingdoms":
+            errs.append(f"beat {n}: aerialKingdoms is a bird's-eye map with no people; put {beat['who']} somewhere else")
         for ev in beat.get("events", []):
             if ev.get("who") and ev["who"] not in beat.get("who", []):
                 errs.append(f"beat {n}: event on '{ev.get('word')}' names '{ev['who']}', who is not in this beat")

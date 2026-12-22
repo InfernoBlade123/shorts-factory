@@ -1,6 +1,6 @@
 {
  "id": "ep057-festival-search",
- "title": "Searching Hides What You Lost 🔦",
+ "title": "Don't Look For What's Lost 🔦",
  "voice": "am_fenrir",
  "music": "chill",
  "names": [
@@ -128,14 +128,14 @@
  },
  "beats": [
   {
-   "say": "In this world, anything you look for hides from you. / Until you stop looking.",
+   "say": "In this world, your keys hide the second you look for them. / So does anything else you look for.",
    "at": "fest",
    "shot": "wide",
    "who": [],
    "crowd": "calm",
    "events": [
     {
-     "word": "hides",
+     "word": "hide",
      "sound": "pop"
     }
    ]
@@ -294,7 +294,7 @@
    "face": "blank"
   },
   {
-   "say": "The guard searched under every table. / Harder. Then even harder. / Worse.",
+   "say": "The guard checked the same table nine times. / Each time, Lotte got a little more lost.",
    "at": "night",
    "shot": "medium",
    "who": [
@@ -345,7 +345,7 @@
    "sound": "heartbeat"
   },
   {
-   "say": "Behind me, the band was packing up their drums.",
+   "say": "Behind me, the band was about to pack up their drums.",
    "at": "field",
    "shot": "close",
    "who": [
@@ -449,6 +449,16 @@
    "crowd": "cheer"
   },
   {
+   "say": "I was Noodling too, while I drummed. / I forgot my own name for a bit.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "laugh",
+   "gesture": "cheerLoop"
+  },
+  {
    "say": "Even the mayor. / She was crying and Noodling at the same time.",
    "at": "night",
    "shot": "close",
@@ -484,7 +494,7 @@
    "crowd": "stunned"
   },
   {
-   "say": "She'd been asleep behind the drums the whole time. / Three feet from where I'd been standing.",
+   "say": "She'd been asleep behind the drums the whole time. / Three feet behind my own hay bale.",
    "at": "night",
    "shot": "close",
    "who": [
@@ -504,7 +514,7 @@
    "others": "eyesClosedTalk"
   },
   {
-   "say": "Lotte asked who won the Noodle. / Nobody had any idea.",
+   "say": "Lotte asked who won the Noodle. / Nobody had been paying attention.",
    "at": "night",
    "shot": "close",
    "who": [
@@ -514,7 +524,7 @@
    "talk": true
   },
   {
-   "say": "The mayor kept Noodling, though. / With Lotte on her hip. For an hour. Just to be safe.",
+   "say": "The mayor kept Noodling, though. / With Lotte on her hip. For an hour. So nobody would start looking for anything.",
    "at": "night",
    "shot": "medium",
    "who": [
@@ -534,7 +544,10 @@
   "#fantasy"
  ],
  "posts": {
-  "youtube_title": "Searching Hides What You Lost 🔦 #shorts",
-  "description": "In this world, anything you look for hides from you until you stop looking. At the festival, I lost the mayor's daughter. Then three hundred people started searching."
+  "youtube_title": "Don't Look For What's Lost 🔦 #shorts",
+  "description": "In this world, anything you look for hides from you until you stop looking. At the festival, I lost the mayor's daughter. Then three hundred people started searching.",
+  "tiktok_caption": "Look for anything here and it hides harder. Now 300 people are searching for one kid.",
+  "instagram_caption": "Here, whatever you look for hides from you.\nI lost the mayor's daughter, and then the whole town started searching.",
+  "pinned_comment": "What would you think about to make yourself stop looking?"
  }
 }
