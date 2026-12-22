@@ -1,0 +1,573 @@
+{
+ "id": "ep034-quiet-kitchen",
+ "title": "Rooms Repeat Your Last Words 🏠",
+ "voice": "af_bella",
+ "music": "sad",
+ "names": [
+  "Juno",
+  "Max"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#c84a8a"
+    },
+    "sleeves": {
+     "color": "#c84a8a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#f4f2ee"
+    }
+   }
+  },
+  "max": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "tufts",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#e8c040",
+     "color2": "#c8282c",
+     "bands": 5
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "grandma": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "tufts",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#7a4a9a",
+     "color2": "#e8d8f0",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#7a4a9a"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "buyer": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a6a8a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a6a8a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  }
+ },
+ "places": {
+  "kitchen": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "dusk": {
+   "set": "waterStreet",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Nobody has said a word in our kitchen for a year.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "In this world, every room repeats the last thing said in it.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "repeats",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You see, our bathroom has been saying, who finished the paper, since March.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "The school gym still says, nobody touch the ball. / Nobody does.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "teacher"
+   ],
+   "face": "angryTalk"
+  },
+  {
+   "say": "And there's only one rule. / A room repeats its words until somebody says something new in there. / Then the old words are gone. For good.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "Our kitchen says, don't let it get... / and then the kettle whistles over the last word.",
+   "at": "kitchen",
+   "shot": "empty",
+   "who": [],
+   "fx": [
+    "steam"
+   ],
+   "events": [
+    {
+     "word": "whistles",
+     "sound": "riser"
+    }
+   ]
+  },
+  {
+   "say": "It's Grandma's voice.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "She moved to the old people's home by the coast last spring. / That was the last thing she said in here. / She doesn't remember it. We asked.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "dotSmile",
+   "talk": true
+  },
+  {
+   "say": "I'm Juno. I don't talk much.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I can cross our whole house without one creak. / And I do Grandma's voice. Badly.",
+   "at": "kitchen",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Grandma kept a list on the fridge of things she couldn't stand. / Burnt toast. Slow walkers. A quiet house. Wet towels.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "grandma"
+   ],
+   "face": "smug",
+   "gesture": "pointUp"
+  },
+  {
+   "say": "Nobody talks in our kitchen. One word, and she's gone. / We eat breakfast in hand signals.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "mom",
+    "dad"
+   ],
+   "face": "nervous",
+   "others": "nervous",
+   "gesture": "handUpQuick"
+  },
+  {
+   "say": "Dad once signed pass the butter, and got a hug.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "My cousin Max is the loudest person alive. / He's banned from the kitchen.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "max"
+   ],
+   "face": "bigHappy",
+   "talk": true,
+   "gesture": "armsUp",
+   "events": [
+    {
+     "word": "banned",
+     "label": "BANNED"
+    }
+   ]
+  },
+  {
+   "say": "In May, a sign went up outside our house. / Sold.",
+   "at": "dusk",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "sold",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The new family moves in Friday. / They talk a lot. Max checked. He lost.",
+   "at": "dusk",
+   "shot": "medium",
+   "who": [
+    "buyer"
+   ],
+   "face": "bigHappy",
+   "talk": true
+  },
+  {
+   "say": "One word from them in that kitchen, and Grandma's voice is gone.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Max tried to record it. / Rooms don't record. He recorded himself breathing.",
+   "at": "kitchen",
+   "shot": "medium",
+   "who": [
+    "max"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Dad guessed the last word. Cold? Messy? / He wouldn't say them in the kitchen. Just in case.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "worried",
+   "talk": true
+  },
+  {
+   "say": "Mom asked the new family to stay out of the kitchen. / They said, it's our kitchen.",
+   "at": "dusk",
+   "shot": "group",
+   "who": [
+    "mom",
+    "buyer"
+   ],
+   "face": "worried",
+   "others": "deadpan"
+  },
+  {
+   "say": "Friday morning, their cart turned into our street.",
+   "at": "street",
+   "shot": "empty",
+   "who": [],
+   "sound": "clock_tick"
+  },
+  {
+   "say": "I sat in the kitchen one last time. / Silent. Like always.",
+   "at": "kitchen",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Then I looked at the fridge. The list.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Burnt toast. Slow walkers. A quiet house.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "quiet",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Don't let it get quiet.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "For a whole year, we'd kept her voice by doing the one thing she asked us not to.",
+   "at": "kitchen",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "I opened my mouth. / Nothing came out.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "I tried her voice. / It came out like a goose.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "goose",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So I just talked. In my own voice. / Grandma stopped at the first word.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "events": [
+    {
+     "word": "stopped",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "About the year. About school. About Max. / About how the toast has been burnt since she left.",
+   "at": "kitchen",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk",
+   "talk": true
+  },
+  {
+   "say": "And the kitchen said, the toast has been burnt since she left.",
+   "at": "kitchen",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "The new family walked in. / The kitchen was talking. They liked that.",
+   "at": "kitchen",
+   "shot": "group",
+   "who": [
+    "buyer",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "dotSmile"
+  },
+  {
+   "say": "We moved near Grandma. She comes Sundays. / Our new kitchen says, Juno, that's burning.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "grandma",
+    "me"
+   ],
+   "face": "angryTalk",
+   "others": "nervous",
+   "talk": true,
+   "fx": [
+    "smoke"
+   ]
+  },
+  {
+   "say": "It's right.",
+   "at": "after",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "fx": [
+    "smoke"
+   ]
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#family",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Rooms Repeat Your Last Words 🏠 #shorts",
+  "description": "In this world, every room repeats the last thing said in it. Nobody has spoken in our kitchen for a year, to keep Grandma's voice. Then the house was sold.",
+  "tiktok_caption": "Rooms repeat the last thing said in them. Our kitchen still has Grandma's voice, so nobody talks 🏠",
+  "instagram_caption": "Nobody has spoken in our kitchen for a year. 🏠\n\nEvery room repeats the last thing said in it, and ours still sounds like Grandma. Now the house is sold, and the new family talks a lot.",
+  "pinned_comment": "If one room could keep one person's voice saying one thing, would you ever talk in there again?"
+ }
+}

@@ -1,0 +1,603 @@
+{
+ "id": "ep031-last-ting",
+ "title": "Unfinished Songs Never Stop 🎵",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Ollie",
+  "Lyra",
+  "Ting"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "curly",
+    "color": "#c86a2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "varsity",
+     "color": "#2a4a8a",
+     "strip": "#e8c040",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#2a4a8a",
+     "cuff": "#e8c040"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "lyra": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "long",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#c8282c",
+     "trim": "#1c1c22"
+    },
+    "sleeves": {
+     "color": "#c8282c"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "drummer": {
+   "skin": "#b98562",
+   "hair": {
+    "style": "beanie",
+    "color": "#3a6a3a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#1c1c22",
+     "color2": "#f4f2ee",
+     "bands": 6
+    },
+    "sleeves": {
+     "color": "#c8382c"
+    },
+    "legs": {
+     "color": "#2b3a67",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "street": {
+   "set": "waterStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "party": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "night": {
+   "set": "waterStreet",
+   "time": "night"
+  },
+  "attic": {
+   "set": "kitchen",
+   "time": "night"
+  },
+  "stage": {
+   "set": "tabletPlaza",
+   "time": "night"
+  },
+  "after": {
+   "set": "tabletPlaza",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, if a song starts and never finishes, it plays in everyone's head until somebody ends it.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "head",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "You see, the soup shop started a jingle in spring and never finished it. / Nobody slept until June.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "june",
+     "sound": "clock_tick"
+    }
+   ]
+  },
+  {
+   "say": "The catch? The ending only counts if it's played exactly as written. / No extra notes.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Great-gran wrote the town lullaby. Dad has the only copy. Somewhere. / On the last page, there's a little black smudge. / Dad says it's coffee.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "dad"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I'm Ollie. I play the triangle.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "One note per concert. Sometimes zero.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I count every bar while I wait. / Three hundred bars. Never early. Never late.",
+   "at": "stage",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "The whole orchestra calls me Ting.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "ting",
+     "label": "TING"
+    }
+   ]
+  },
+  {
+   "say": "Lyra plays violin. / If there's a gap anywhere in a song, she fills it with a solo.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "lyra"
+   ],
+   "face": "smug",
+   "gesture": "castForward"
+  },
+  {
+   "say": "She once played a solo during a moment of silence.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "lyra"
+   ],
+   "face": "bigHappy"
+  },
+  {
+   "say": "Dad gave me his old triangle. / It's bent. It still rings true.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "dad",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "dotSmile"
+  },
+  {
+   "say": "At my sister's birthday, Lyra played the lullaby.",
+   "at": "party",
+   "shot": "medium",
+   "who": [
+    "lyra"
+   ],
+   "face": "eyesClosedTalk",
+   "crowd": "calm",
+   "sound": "riser"
+  },
+  {
+   "say": "She stopped right before the end. / For applause.",
+   "at": "party",
+   "shot": "close",
+   "who": [
+    "lyra"
+   ],
+   "face": "smug",
+   "events": [
+    {
+     "word": "applause",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "And then nobody could remember the ending. / Not even Dad.",
+   "at": "party",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "hollowShock",
+   "crowd": "stunned"
+  },
+  {
+   "say": "By midnight, the lullaby was looping in every head in town.",
+   "at": "night",
+   "shot": "empty",
+   "who": [],
+   "events": [
+    {
+     "word": "looping",
+     "label": "NIGHT 1"
+    }
+   ]
+  },
+  {
+   "say": "An unfinished lullaby makes you very sleepy. / And it never lets you sleep.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "The drummer played every ending he knew. / Louder each time.",
+   "at": "stage",
+   "shot": "medium",
+   "who": [
+    "drummer"
+   ],
+   "face": "grittedAngry",
+   "gesture": "castUpBoth",
+   "events": [
+    {
+     "word": "louder",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The mayor hummed what he was sure was the ending. / It was the soup jingle.",
+   "at": "stage",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "eyesClosedTalk",
+   "talk": true
+  },
+  {
+   "say": "Lyra tried five grand endings. / Every one had a solo.",
+   "at": "stage",
+   "shot": "medium",
+   "who": [
+    "lyra"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "solo",
+     "label": "NIGHT 3"
+    }
+   ]
+  },
+  {
+   "say": "Night three. The baker was still humming into the same dough.",
+   "at": "night",
+   "shot": "close",
+   "who": [
+    "baker"
+   ],
+   "face": "eyesClosedTalk"
+  },
+  {
+   "say": "I found Dad's sheet music in the attic. / And I looked at the smudge.",
+   "at": "attic",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "It wasn't coffee. / It was a rest.",
+   "at": "attic",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "rest",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "A rest means play nothing. Just count.",
+   "at": "attic",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "The lullaby doesn't end on a note. / It ends on four bars of silence. / Then one ting.",
+   "at": "attic",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "Great-gran wrote the last note for a triangle.",
+   "at": "attic",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Nobody in town can play silence. / I do it all concert long.",
+   "at": "attic",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "We went to the square. Lyra played the last line, perfectly. / Then she had to stop.",
+   "at": "stage",
+   "shot": "group",
+   "who": [
+    "lyra",
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "others": "grittedAngry",
+   "crowd": "stunned"
+  },
+  {
+   "say": "Lyra has never survived a silence. / Her bow arm started shaking.",
+   "at": "stage",
+   "shot": "close",
+   "who": [
+    "lyra"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "I counted on my fingers. Four. Three. Two.",
+   "at": "stage",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "At one, she snuck in a note.",
+   "at": "stage",
+   "shot": "close",
+   "who": [
+    "lyra"
+   ],
+   "face": "nervous",
+   "events": [
+    {
+     "word": "note",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The whole song started over in every head in town.",
+   "at": "stage",
+   "shot": "wide",
+   "who": [],
+   "crowd": "worried"
+  },
+  {
+   "say": "Again. / She held her bow very, very still. / Her face went red.",
+   "at": "stage",
+   "shot": "close",
+   "who": [
+    "lyra"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Four. Three. Two. One.",
+   "at": "stage",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "eyesClosedTalk",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "Ting.",
+   "at": "stage",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "ting",
+     "label": "TING",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The whole town fell asleep. / In the street. Mid-sentence.",
+   "at": "night",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm"
+  },
+  {
+   "say": "Now Lyra practises being quiet. / Loudly.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "lyra",
+    "me"
+   ],
+   "face": "grittedAngry",
+   "others": "deadpan"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#music",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Unfinished Songs Never Stop 🎵 #shorts",
+  "description": "In this world, if a song never finishes, it plays in everyone's head until somebody ends it. I play the triangle. One note per concert.",
+  "tiktok_caption": "Leave a song unfinished here and the whole town hears it until someone ends it 🎵 I just play the triangle.",
+  "instagram_caption": "Never stop a song before the end. 🎵\n\nIn this world, an unfinished song plays in everyone's head until somebody ends it. Then Lyra paused the lullaby for applause, and nobody could remember the rest.",
+  "pinned_comment": "Which song would be the worst one to have stuck in the whole town's head?"
+ }
+}

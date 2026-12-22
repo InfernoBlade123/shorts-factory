@@ -1,0 +1,687 @@
+{
+ "id": "ep033-tomato-shirt",
+ "title": "Your Shirt Picks Your Job 👕",
+ "voice": "am_fenrir",
+ "music": "funny",
+ "names": [
+  "Kit",
+  "Elsie",
+  "Nothing"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#8a8a8a"
+    },
+    "sleeves": {
+     "color": "#8a8a8a"
+    },
+    "legs": {
+     "color": "#2a2a3a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "elsie": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bun",
+    "color": "#e8a030"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a4a8a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#2a4a8a"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#e8c040"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "momguard": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a3a3a",
+     "trim": "#e8c040"
+    },
+    "sleeves": {
+     "color": "#3a3a3a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "dad": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#2a6f6a",
+     "color2": "#143a38"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "dadlawyer": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#1c1a1a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "mayor": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "curly",
+    "color": "#5a3a26"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#3a2a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2a2430",
+     "shoes": "#141826"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  }
+ },
+ "places": {
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "gate": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "gatenight": {
+   "set": "fireCourtyard",
+   "time": "night"
+  },
+  "gateday": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "after": {
+   "set": "kitchen",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this world, your shirt is your job.",
+   "at": "street",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "job",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Put on a baker's shirt, and you're a baker. / You just know how.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "baker"
+   ],
+   "face": "smug",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "My dad borrowed a baker's shirt once. / He kneaded the cat.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "dad"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "cat",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Wear a mayor's shirt to a birthday party, and you'll give a speech. / About roads.",
+   "at": "square",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "neutralTalk",
+   "talk": true,
+   "gesture": "pointUp"
+  },
+  {
+   "say": "The fine print? Only you can take your shirt off. / And on the job, all you care about is the job.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "sound": "hit"
+  },
+  {
+   "say": "Guards don't sit, don't eat soup, and report in a clean shirt. / It's on the badge.",
+   "at": "gateday",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "deadpan",
+   "whip": true
+  },
+  {
+   "say": "My shirt is grey. No job. I'm Kit.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "I remember everybody's birthday. / And I spill on everything.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Soup. Juice. Once, a whole bucket of paint, on the mayor.",
+   "at": "square",
+   "shot": "close",
+   "who": [
+    "mayor"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "paint",
+     "sound": "splash",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Kids in bright shirts call me Nothing.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "nothing",
+     "label": "NOTHING"
+    }
+   ]
+  },
+  {
+   "say": "Elsie wears a tiny mayor shirt. / She gives speeches at lunch.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "elsie"
+   ],
+   "face": "smug",
+   "talk": true,
+   "gesture": "pointUp"
+  },
+  {
+   "say": "Mom and I have a secret handshake. / Two taps, a twist, a wiggle. / Only she knows the other half.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "bigHappy"
+  },
+  {
+   "say": "One night, the gate guard got sick, and Mom borrowed his shirt.",
+   "at": "gate",
+   "shot": "medium",
+   "who": [
+    "momguard"
+   ],
+   "face": "smug",
+   "sound": "riser"
+  },
+  {
+   "say": "Dad said, don't. Mom said, it's one shirt.",
+   "at": "gate",
+   "shot": "group",
+   "who": [
+    "momguard",
+    "dad"
+   ],
+   "face": "smug",
+   "others": "worried",
+   "talk": true
+  },
+  {
+   "say": "Just for one night, she said.",
+   "at": "gate",
+   "shot": "close",
+   "who": [
+    "momguard"
+   ],
+   "face": "dotSmile",
+   "talk": true
+  },
+  {
+   "say": "In the morning, she was still at the gate. / She didn't know who I was.",
+   "at": "gateday",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "sound": "heartbeat",
+   "events": [
+    {
+     "word": "was",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "She asked me for my papers.",
+   "at": "gateday",
+   "shot": "close",
+   "who": [
+    "momguard"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "I showed her my drawing of us. / She stamped it denied.",
+   "at": "gateday",
+   "shot": "group",
+   "who": [
+    "me",
+    "momguard"
+   ],
+   "face": "hollowShock",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "denied",
+     "label": "DENIED",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "She'd only take that shirt off if she wanted to. / And guards only want to guard.",
+   "at": "gateday",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "Dad put on a lawyer's shirt and argued for two hours. / She arrested him for loitering.",
+   "at": "gateday",
+   "shot": "group",
+   "who": [
+    "dadlawyer",
+    "momguard"
+   ],
+   "face": "angryTalk",
+   "others": "deadpan",
+   "events": [
+    {
+     "word": "loitering",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The mayor ordered her to go home. / She said, gates don't guard themselves.",
+   "at": "gateday",
+   "shot": "medium",
+   "who": [
+    "mayor"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "Elsie signed a very official paper. / Mom used it to wrap her sandwich.",
+   "at": "gateday",
+   "shot": "medium",
+   "who": [
+    "elsie"
+   ],
+   "face": "hollowShock",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "I tried asking nicely. / She asked me to stand behind the line.",
+   "at": "gateday",
+   "shot": "close",
+   "who": [
+    "momguard"
+   ],
+   "face": "angryTalk",
+   "talk": true
+  },
+  {
+   "say": "Three days. / Mom slept standing up at the gate.",
+   "at": "gatenight",
+   "shot": "medium",
+   "who": [
+    "momguard"
+   ],
+   "face": "eyesClosedTalk",
+   "sound": "clock_tick"
+  },
+  {
+   "say": "A spare guard shirt hung by the gate. / Clean.",
+   "at": "gatenight",
+   "shot": "empty",
+   "who": [],
+   "crowd": "none"
+  },
+  {
+   "say": "I brought her soup. / She didn't eat it.",
+   "at": "gatenight",
+   "shot": "group",
+   "who": [
+    "me",
+    "momguard"
+   ],
+   "face": "worried",
+   "others": "blank",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "Don't sit. Don't eat soup. / Report in a clean shirt.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "blank",
+   "events": [
+    {
+     "word": "clean",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "A guard in a dirty shirt has to go and change. / And between shirts, for one second, you're just you.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "And I spill on everything. / No shirt taught me that.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "I tipped one drop of soup on her sleeve. / She wiped it off.",
+   "at": "gatenight",
+   "shot": "medium",
+   "who": [
+    "momguard"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "drop",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So I tipped the whole pot.",
+   "at": "gatenight",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "events": [
+    {
+     "word": "pot",
+     "sound": "splash",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "Tomato. Everywhere.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "momguard"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "tomato",
+     "label": "TOMATO"
+    }
+   ]
+  },
+  {
+   "say": "She sighed, and pulled the shirt off over her head.",
+   "at": "gatenight",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "For one second, she was just Mom.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "I held out my hand. / Two taps. A twist. A wiggle.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "worried"
+  },
+  {
+   "say": "She did the other half.",
+   "at": "gatenight",
+   "shot": "group",
+   "who": [
+    "mom",
+    "me"
+   ],
+   "face": "bigHappy",
+   "others": "bigHappy",
+   "events": [
+    {
+     "word": "half",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "She didn't put the spare shirt on.",
+   "at": "gatenight",
+   "shot": "close",
+   "who": [
+    "mom"
+   ],
+   "face": "dotSmile"
+  },
+  {
+   "say": "Now I'm allowed one spill a day. / Dad wants to borrow me.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "dad"
+   ],
+   "face": "smug",
+   "others": "nervous"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#comedy",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Your Shirt Picks Your Job 👕 #shorts",
+  "description": "In this world, your shirt is your job, and only you can take it off. My shirt is grey. Then Mom borrowed a guard's shirt for one night.",
+  "tiktok_caption": "Your shirt is your job, and only you can take it off 👕 Mom borrowed a guard's shirt for one night.",
+  "instagram_caption": "Borrow a shirt, borrow the job. 👕\n\nMom put on a guard's shirt for one night. In the morning she was still at the gate, asking me for my papers.",
+  "pinned_comment": "If your shirt picked your job for one day, whose shirt would you borrow?"
+ }
+}

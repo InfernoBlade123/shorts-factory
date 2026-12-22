@@ -1,0 +1,648 @@
+{
+ "id": "ep030-last-crumb",
+ "title": "Every Punishment Comes True ⚖️",
+ "voice": "af_bella",
+ "music": "tense",
+ "names": [
+  "Wren",
+  "Bruno",
+  "Lawyer"
+ ],
+ "cast": {
+  "me": {
+   "skin": "#f0c8a0",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2a1c"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#6a8a3a",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#6a8a3a"
+    },
+    "legs": {
+     "color": "#2a2a2a",
+     "shoes": "#6a3414"
+    }
+   }
+  },
+  "bruno": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "sidePart",
+    "color": "#1c1c22"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee"
+    },
+    "legs": {
+     "color": "#1c1c22",
+     "shoes": "#1c1c22"
+    }
+   }
+  },
+  "judge": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#2a2420"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#1c1c22",
+     "trim": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#1c1c22"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "grandpa": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "bald",
+    "color": "#e6e2da"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plaid",
+     "color": "#3a6a8a",
+     "color2": "#1c3a4a"
+    },
+    "sleeves": {
+     "color": "#2a6f6a"
+    },
+    "legs": {
+     "color": "#2b2726"
+    }
+   }
+  },
+  "mom": {
+   "skin": "#d9a27a",
+   "hair": {
+    "style": "bob",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#e8b83a"
+    },
+    "sleeves": {
+     "color": "#e8b83a"
+    },
+    "legs": {
+     "color": "#4a4a58",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "baker": {
+   "skin": "#f0d0b0",
+   "hair": {
+    "style": "beanie",
+    "color": "#f4f2ee"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a"
+    }
+   }
+  },
+  "teacher": {
+   "skin": "#c68b59",
+   "hair": {
+    "style": "long",
+    "color": "#141414"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#f4f2ee"
+    },
+    "sleeves": {
+     "color": "#f4f2ee",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#6a5a4a",
+     "shoes": "#2a2420"
+    }
+   }
+  },
+  "guard": {
+   "skin": "#8a5a3a",
+   "hair": {
+    "style": "rainHat",
+    "color": "#2a3a5a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#2a3a5a",
+     "trim": "#e8c060"
+    },
+    "legs": {
+     "color": "#2b2726",
+     "shoes": "#141826"
+    }
+   }
+  }
+ },
+ "places": {
+  "square": {
+   "set": "tabletPlaza",
+   "time": "day"
+  },
+  "home": {
+   "set": "kitchen",
+   "time": "day"
+  },
+  "street": {
+   "set": "fireStreet",
+   "time": "day"
+  },
+  "court": {
+   "set": "fireCourtyard",
+   "time": "day"
+  },
+  "late": {
+   "set": "tabletPlaza",
+   "time": "dusk"
+  },
+  "courtdusk": {
+   "set": "fireCourtyard",
+   "time": "dusk"
+  },
+  "after": {
+   "set": "fireCourtyard",
+   "time": "golden"
+  }
+ },
+ "beats": [
+  {
+   "say": "Grandpa has been stuck in a chair for nine days.",
+   "at": "late",
+   "shot": "close",
+   "who": [
+    "grandpa"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "nine",
+     "label": "DAY 9"
+    }
+   ]
+  },
+  {
+   "say": "In this world, every punishment comes true. / Word for word.",
+   "at": "square",
+   "shot": "wide",
+   "who": [],
+   "crowd": "calm",
+   "events": [
+    {
+     "word": "word",
+     "sound": "hit",
+     "shake": "impact"
+    }
+   ]
+  },
+  {
+   "say": "You see, ground a kid, and their shoes stick to the floor. / My cousin eats dinner standing up.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "deadpan"
+  },
+  {
+   "say": "Tell someone to think about what they did, and they will. / Mr. Abel has been thinking since he was eleven.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "teacher"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "And once the judge says it, nobody can take it back. / It ends when the exact words are done. Not before.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "judge"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "sound": "hit"
+  },
+  {
+   "say": "Our judge naps between cases. / He wakes up, brushes off his collar, and says guilty.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "judge"
+   ],
+   "face": "smug",
+   "whip": true
+  },
+  {
+   "say": "I'm Wren. I read the fine print on cereal boxes.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "Mom once said, clean up this mess. / So I cleaned up exactly that mess. One sock.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "me",
+    "mom"
+   ],
+   "face": "smug",
+   "others": "angryFrown",
+   "events": [
+    {
+     "word": "sock",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Kids call me Lawyer. I've asked for it in writing.",
+   "at": "street",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "deadpan",
+   "events": [
+    {
+     "word": "lawyer",
+     "label": "LAWYER"
+    }
+   ]
+  },
+  {
+   "say": "The judge's son Bruno does exactly what he's told. / Somebody told him to stand up straight once. / He's still very straight.",
+   "at": "street",
+   "shot": "medium",
+   "who": [
+    "bruno"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Grandpa gave me a notebook for loopholes. / Two hundred pages. I've filled most of it.",
+   "at": "home",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "me"
+   ],
+   "face": "happyArcs",
+   "others": "smug"
+  },
+  {
+   "say": "Somebody ate the judge's pie.",
+   "at": "court",
+   "shot": "reveal",
+   "who": [],
+   "sound": "riser",
+   "events": [
+    {
+     "word": "pie",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "A whole cherry pie, gone from his windowsill overnight.",
+   "at": "court",
+   "shot": "wide",
+   "who": [],
+   "crowd": "stunned"
+  },
+  {
+   "say": "And Grandpa walked past the court that morning with crumbs on his shirt.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "grandpa"
+   ],
+   "face": "nervous"
+  },
+  {
+   "say": "The judge pointed at him. / Sit in that chair until the last crumb is returned.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "judge"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp",
+   "events": [
+    {
+     "word": "returned",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "So Grandpa sat. / In the square. For nine days.",
+   "at": "late",
+   "shot": "medium",
+   "who": [
+    "grandpa"
+   ],
+   "face": "deadpan",
+   "crowd": "worried"
+  },
+  {
+   "say": "Mom baked a brand-new cherry pie and returned that. / Wrong pie. Grandpa stayed stuck.",
+   "at": "late",
+   "shot": "medium",
+   "who": [
+    "mom"
+   ],
+   "face": "worried",
+   "gesture": "presentPlate"
+  },
+  {
+   "say": "The baker swore the crumbs on Grandpa's shirt were biscuit. / The judge said, crumbs are crumbs.",
+   "at": "court",
+   "shot": "group",
+   "who": [
+    "baker",
+    "judge"
+   ],
+   "face": "angryTalk",
+   "others": "smug",
+   "talk": true
+  },
+  {
+   "say": "Bruno searched the windowsill with a magnifying glass. / He found two ants.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "bruno"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "Grandpa missed his own birthday. / We sang to him in the square. He couldn't stand up to blow.",
+   "at": "late",
+   "shot": "group",
+   "who": [
+    "grandpa",
+    "mom"
+   ],
+   "face": "worried",
+   "others": "worried",
+   "sound": "heartbeat"
+  },
+  {
+   "say": "So I read the sentence again. Every word.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Until the last crumb is returned.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "neutralTalk"
+  },
+  {
+   "say": "Not every crumb. / The last one.",
+   "at": "home",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock",
+   "events": [
+    {
+     "word": "last",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And there was one man in town who brushed off his collar every time he woke up.",
+   "at": "home",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "blank"
+  },
+  {
+   "say": "He wakes up brushing / because he eats in his sleep.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "judge"
+   ],
+   "face": "eyesClosedTalk",
+   "events": [
+    {
+     "word": "sleep",
+     "label": "SLEEP SNACK",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "His own pie. A slice every nap.",
+   "at": "court",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "hollowShock"
+  },
+  {
+   "say": "I ran to the court. / The last crumb was right there, on his collar.",
+   "at": "court",
+   "shot": "run",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry",
+   "whip": true
+  },
+  {
+   "say": "He laughed, and brushed it off. / Into the gravel.",
+   "at": "court",
+   "shot": "medium",
+   "who": [
+    "judge"
+   ],
+   "face": "laugh",
+   "events": [
+    {
+     "word": "gravel",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Four thousand little stones. / Nobody would search them all.",
+   "at": "courtdusk",
+   "shot": "empty",
+   "who": [],
+   "sound": "heartbeat"
+  },
+  {
+   "say": "Unless they had to.",
+   "at": "courtdusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug"
+  },
+  {
+   "say": "So I called the judge a very rude word. / In court.",
+   "at": "courtdusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "crowd": "stunned",
+   "events": [
+    {
+     "word": "rude",
+     "shake": "impact",
+     "sound": "hit"
+    }
+   ]
+  },
+  {
+   "say": "Kneel there until you've searched every stone, he said.",
+   "at": "courtdusk",
+   "shot": "close",
+   "who": [
+    "judge"
+   ],
+   "face": "angryTalk",
+   "talk": true,
+   "gesture": "pointUp"
+  },
+  {
+   "say": "Thank you, I said.",
+   "at": "courtdusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "smug",
+   "talk": true
+  },
+  {
+   "say": "Now nobody could make me stop. Not even me.",
+   "at": "courtdusk",
+   "shot": "medium",
+   "who": [
+    "me"
+   ],
+   "face": "grittedAngry"
+  },
+  {
+   "say": "Stone two hundred and twelve. / Cherry. I gave it back.",
+   "at": "courtdusk",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "face": "bigHappy",
+   "events": [
+    {
+     "word": "cherry",
+     "label": "THE CRUMB",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "say": "Grandpa stood up for the first time in ten days. / The whole square clapped.",
+   "at": "late",
+   "shot": "wide",
+   "who": [],
+   "crowd": "cheer",
+   "events": [
+    {
+     "word": "clapped",
+     "sound": "bell_pop"
+    }
+   ]
+  },
+  {
+   "say": "Now Grandpa can stand. / I still have three thousand, seven hundred and eighty-eight stones to go. / Bruno helps. Slowly.",
+   "at": "after",
+   "shot": "group",
+   "who": [
+    "me",
+    "bruno"
+   ],
+   "face": "deadpan",
+   "others": "blank"
+  }
+ ],
+ "hashtags": [
+  "#story",
+  "#animation",
+  "#shorts",
+  "#storytime",
+  "#courtroom",
+  "#fantasy"
+ ],
+ "posts": {
+  "youtube_title": "Every Punishment Comes True ⚖️ #shorts",
+  "description": "In this world, every punishment comes true, word for word. Somebody ate the judge's pie, and Grandpa got the blame. I read the fine print.",
+  "tiktok_caption": "Grandpa has to sit in that chair until the last crumb of the judge's pie comes back ⚖️ Read the sentence carefully.",
+  "instagram_caption": "Every punishment comes true. Word for word. ⚖️\n\nSomebody ate the judge's pie, and Grandpa got the blame. He's been stuck in a chair for nine days. I'm the kid who reads the fine print.",
+  "pinned_comment": "What's a punishment you got that would be a disaster if it came true word for word?"
+ }
+}
